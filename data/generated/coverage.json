@@ -1,0 +1,445 @@
+{
+ "generatedAt": "2026-12-01T21:02:18.401Z",
+ "total": 457,
+ "byProvince": {
+  "AB": 189,
+  "BC": 268
+ },
+ "withCoordinates": 422,
+ "withHighConfidenceCoordinates": 266,
+ "withoutCoordinates": 35,
+ "indexable": 280,
+ "withPhotos": 0,
+ "withoutPhotos": 457,
+ "missingPhotoByCategory": {
+  "general": 457,
+  "tent-pads": 457,
+  "food-storage": 457,
+  "cooking-area": 457,
+  "fire": 457,
+  "toilet": 457,
+  "water": 457,
+  "layout": 457,
+  "shelter": 457
+ },
+ "photosTotal": 0,
+ "photoMatched": 0,
+ "withSiteCount": 182,
+ "facts": {
+  "tentPads": {
+   "known": 92,
+   "confirmed": 41,
+   "conflicting": 0
+  },
+  "tentPadSize": {
+   "known": 19,
+   "confirmed": 19,
+   "conflicting": 0
+  },
+  "bearStorage": {
+   "known": 211,
+   "confirmed": 167,
+   "conflicting": 5
+  },
+  "cookingArea": {
+   "known": 35,
+   "confirmed": 21,
+   "conflicting": 0
+  },
+  "cookingShelter": {
+   "known": 16,
+   "confirmed": 10,
+   "conflicting": 0
+  },
+  "picnicTables": {
+   "known": 43,
+   "confirmed": 29,
+   "conflicting": 0
+  },
+  "firePits": {
+   "known": 218,
+   "confirmed": 217,
+   "conflicting": 0
+  },
+  "firesNormallyAllowed": {
+   "known": 265,
+   "confirmed": 258,
+   "conflicting": 7
+  },
+  "firewoodSupplied": {
+   "known": 76,
+   "confirmed": 76,
+   "conflicting": 0
+  },
+  "toilets": {
+   "known": 279,
+   "confirmed": 251,
+   "conflicting": 1
+  },
+  "water": {
+   "known": 254,
+   "confirmed": 190,
+   "conflicting": 0
+  },
+  "groupSites": {
+   "known": 60,
+   "confirmed": 59,
+   "conflicting": 0
+  },
+  "shelterHut": {
+   "known": 27,
+   "confirmed": 23,
+   "conflicting": 0
+  }
+ },
+ "withFoodStorage": 211,
+ "withTentPads": 92,
+ "withCooking": 61,
+ "withFire": 267,
+ "withToilets": 279,
+ "withWater": 254,
+ "withBookingLink": 285,
+ "withOfficialUrl": 456,
+ "withExperiences": 62,
+ "withTripReports": 64,
+ "deepProfiles": 224,
+ "avgCompleteness": 0.48,
+ "conflicts": 1,
+ "mergedDuplicates": 0,
+ "byPark": [
+  {
+   "park": "Jasper National Park",
+   "slug": "jasper-national-park",
+   "province": "AB",
+   "campgrounds": 84,
+   "withPhotos": 0,
+   "avgCompleteness": 0.1
+  },
+  {
+   "park": "Bowron Lake Park",
+   "slug": "bowron-lake-park",
+   "province": "BC",
+   "campgrounds": 56,
+   "withPhotos": 0,
+   "avgCompleteness": 0.69
+  },
+  {
+   "park": "Banff National Park",
+   "slug": "banff-national-park",
+   "province": "AB",
+   "campgrounds": 53,
+   "withPhotos": 0,
+   "avgCompleteness": 0.1
+  },
+  {
+   "park": "Wells Gray Provincial Park",
+   "slug": "wells-gray-provincial-park",
+   "province": "BC",
+   "campgrounds": 29,
+   "withPhotos": 0,
+   "avgCompleteness": 0.51
+  },
+  {
+   "park": "Pacific Rim National Park Reserve",
+   "slug": "pacific-rim-national-park-reserve",
+   "province": "BC",
+   "campgrounds": 22,
+   "withPhotos": 0,
+   "avgCompleteness": 0.62
+  },
+  {
+   "park": "Strathcona Park",
+   "slug": "strathcona-park",
+   "province": "BC",
+   "campgrounds": 17,
+   "withPhotos": 0,
+   "avgCompleteness": 0.63
+  },
+  {
+   "park": "Lakeland Provincial Park",
+   "slug": "lakeland-provincial-park",
+   "province": "AB",
+   "campgrounds": 15,
+   "withPhotos": 0,
+   "avgCompleteness": 0.17
+  },
+  {
+   "park": "Valhalla Provincial Park",
+   "slug": "valhalla-provincial-park",
+   "province": "BC",
+   "campgrounds": 14,
+   "withPhotos": 0,
+   "avgCompleteness": 0.39
+  },
+  {
+   "park": "Stein Valley Nlaka'pamux Heritage Park",
+   "slug": "stein-valley-nlakapamux-heritage-park",
+   "province": "BC",
+   "campgrounds": 13,
+   "withPhotos": 0,
+   "avgCompleteness": 0.66
+  },
+  {
+   "park": "Cape Scott Park",
+   "slug": "cape-scott-park",
+   "province": "BC",
+   "campgrounds": 12,
+   "withPhotos": 0,
+   "avgCompleteness": 0.84
+  },
+  {
+   "park": "Golden Ears Provincial Park",
+   "slug": "golden-ears-provincial-park",
+   "province": "BC",
+   "campgrounds": 12,
+   "withPhotos": 0,
+   "avgCompleteness": 0.61
+  },
+  {
+   "park": "E.C. Manning Provincial Park",
+   "slug": "e-c-manning-provincial-park",
+   "province": "BC",
+   "campgrounds": 10,
+   "withPhotos": 0,
+   "avgCompleteness": 0.73
+  },
+  {
+   "park": "Garibaldi Provincial Park",
+   "slug": "garibaldi-provincial-park",
+   "province": "BC",
+   "campgrounds": 10,
+   "withPhotos": 0,
+   "avgCompleteness": 0.86
+  },
+  {
+   "park": "Gulf Islands National Park Reserve",
+   "slug": "gulf-islands-national-park-reserve",
+   "province": "BC",
+   "campgrounds": 10,
+   "withPhotos": 0,
+   "avgCompleteness": 0.75
+  },
+  {
+   "park": "Waterton Lakes National Park",
+   "slug": "waterton-lakes-national-park",
+   "province": "AB",
+   "campgrounds": 9,
+   "withPhotos": 0,
+   "avgCompleteness": 0.1
+  },
+  {
+   "park": "Desolation Sound Marine Park",
+   "slug": "desolation-sound-marine-park",
+   "province": "BC",
+   "campgrounds": 9,
+   "withPhotos": 0,
+   "avgCompleteness": 0.81
+  },
+  {
+   "park": "Mount Assiniboine Provincial Park",
+   "slug": "mount-assiniboine-provincial-park",
+   "province": "BC",
+   "campgrounds": 8,
+   "withPhotos": 0,
+   "avgCompleteness": 0.81
+  },
+  {
+   "park": "Mount Robson Provincial Park",
+   "slug": "mount-robson-provincial-park",
+   "province": "BC",
+   "campgrounds": 7,
+   "withPhotos": 0,
+   "avgCompleteness": 0.87
+  },
+  {
+   "park": "Peter Lougheed Provincial Park",
+   "slug": "peter-lougheed-provincial-park",
+   "province": "AB",
+   "campgrounds": 6,
+   "withPhotos": 0,
+   "avgCompleteness": 0.88
+  },
+  {
+   "park": "Juan de Fuca Park",
+   "slug": "juan-de-fuca-park",
+   "province": "BC",
+   "campgrounds": 6,
+   "withPhotos": 0,
+   "avgCompleteness": 0.78
+  },
+  {
+   "park": "Kootenay National Park",
+   "slug": "kootenay-national-park",
+   "province": "BC",
+   "campgrounds": 6,
+   "withPhotos": 0,
+   "avgCompleteness": 0.85
+  },
+  {
+   "park": "Yoho National Park",
+   "slug": "yoho-national-park",
+   "province": "BC",
+   "campgrounds": 6,
+   "withPhotos": 0,
+   "avgCompleteness": 0.88
+  },
+  {
+   "park": "Castle Wildland Provincial Park",
+   "slug": "castle-wildland-provincial-park",
+   "province": "AB",
+   "campgrounds": 4,
+   "withPhotos": 0,
+   "avgCompleteness": 0.55
+  },
+  {
+   "park": "Elbow-Sheep Wildland Provincial Park",
+   "slug": "elbow-sheep-wildland-provincial-park",
+   "province": "AB",
+   "campgrounds": 4,
+   "withPhotos": 0,
+   "avgCompleteness": 0.82
+  },
+  {
+   "park": "Spray Valley Provincial Park",
+   "slug": "spray-valley-provincial-park",
+   "province": "AB",
+   "campgrounds": 4,
+   "withPhotos": 0,
+   "avgCompleteness": 0.82
+  },
+  {
+   "park": "Whitehorse Wildland Provincial Park",
+   "slug": "whitehorse-wildland-provincial-park",
+   "province": "AB",
+   "campgrounds": 4,
+   "withPhotos": 0,
+   "avgCompleteness": 0.55
+  },
+  {
+   "park": "Bow Valley Provincial Park",
+   "slug": "bow-valley-provincial-park",
+   "province": "AB",
+   "campgrounds": 3,
+   "withPhotos": 0,
+   "avgCompleteness": 0.83
+  },
+  {
+   "park": "Cathedral Provincial Park",
+   "slug": "cathedral-provincial-park",
+   "province": "BC",
+   "campgrounds": 3,
+   "withPhotos": 0,
+   "avgCompleteness": 0.5
+  },
+  {
+   "park": "Don Getty Wildland Provincial Park",
+   "slug": "don-getty-wildland-provincial-park",
+   "province": "AB",
+   "campgrounds": 2,
+   "withPhotos": 0,
+   "avgCompleteness": 0.8
+  },
+  {
+   "park": "Bugaboo Provincial Park",
+   "slug": "bugaboo-provincial-park",
+   "province": "BC",
+   "campgrounds": 2,
+   "withPhotos": 0,
+   "avgCompleteness": 0.35
+  },
+  {
+   "park": "Copeland Islands Marine Park",
+   "slug": "copeland-islands-marine-park",
+   "province": "BC",
+   "campgrounds": 2,
+   "withPhotos": 0,
+   "avgCompleteness": 0.9
+  },
+  {
+   "park": "Elk Lakes Provincial Park",
+   "slug": "elk-lakes-provincial-park",
+   "province": "BC",
+   "campgrounds": 2,
+   "withPhotos": 0,
+   "avgCompleteness": 0.6
+  },
+  {
+   "park": "Glacier National Park",
+   "slug": "glacier-national-park",
+   "province": "BC",
+   "campgrounds": 2,
+   "withPhotos": 0,
+   "avgCompleteness": 0.8
+  },
+  {
+   "park": "Kokanee Glacier Provincial Park",
+   "slug": "kokanee-glacier-provincial-park",
+   "province": "BC",
+   "campgrounds": 2,
+   "withPhotos": 0,
+   "avgCompleteness": 0.85
+  },
+  {
+   "park": "Mount Revelstoke National Park",
+   "slug": "mount-revelstoke-national-park",
+   "province": "BC",
+   "campgrounds": 2,
+   "withPhotos": 0,
+   "avgCompleteness": 0.9
+  },
+  {
+   "park": "Top of the World Provincial Park",
+   "slug": "top-of-the-world-provincial-park",
+   "province": "BC",
+   "campgrounds": 2,
+   "withPhotos": 0,
+   "avgCompleteness": 0.35
+  },
+  {
+   "park": "Whitney Lakes Provincial Park",
+   "slug": "whitney-lakes-provincial-park",
+   "province": "AB",
+   "campgrounds": 1,
+   "withPhotos": 0,
+   "avgCompleteness": 0.8
+  },
+  {
+   "park": "Akamina-Kishinena Provincial Park",
+   "slug": "akamina-kishinena-provincial-park",
+   "province": "BC",
+   "campgrounds": 1,
+   "withPhotos": 0,
+   "avgCompleteness": 0.8
+  },
+  {
+   "park": "Height of the Rockies Provincial Park",
+   "slug": "height-of-the-rockies-provincial-park",
+   "province": "BC",
+   "campgrounds": 1,
+   "withPhotos": 0,
+   "avgCompleteness": 0.6
+  },
+  {
+   "park": "Joffre Lakes Provincial Park",
+   "slug": "joffre-lakes-provincial-park",
+   "province": "BC",
+   "campgrounds": 1,
+   "withPhotos": 0,
+   "avgCompleteness": 0.9
+  },
+  {
+   "park": "Whiteswan Lake Park",
+   "slug": "whiteswan-lake-park",
+   "province": "BC",
+   "campgrounds": 1,
+   "withPhotos": 0,
+   "avgCompleteness": 0.2
+  }
+ ],
+ "workstreams": [
+  "ab-provincial.json",
+  "bc-national.json",
+  "bc-provincial-coast.json",
+  "bc-provincial-mainland.json"
+ ]
+}

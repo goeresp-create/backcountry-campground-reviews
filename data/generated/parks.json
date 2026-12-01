@@ -1,0 +1,544 @@
+[
+ {
+  "slug": "akamina-kishinena-provincial-park",
+  "name": "Akamina-Kishinena Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 1,
+  "withPhotos": 0,
+  "regions": [
+   "Akamina Pass (from Waterton Lakes NP)"
+  ]
+ },
+ {
+  "slug": "banff-national-park",
+  "name": "Banff National Park",
+  "province": "AB",
+  "parkType": "national",
+  "manager": "Parks Canada",
+  "campgroundCount": 53,
+  "withPhotos": 0,
+  "regions": []
+ },
+ {
+  "slug": "bow-valley-provincial-park",
+  "name": "Bow Valley Provincial Park",
+  "province": "AB",
+  "parkType": "provincial",
+  "manager": "Alberta Parks (Government of Alberta)",
+  "campgroundCount": 3,
+  "withPhotos": 0,
+  "regions": [
+   "Kananaskis Country – Barrier Lake / Bow Valley",
+   "Kananaskis Country – Bow Valley"
+  ]
+ },
+ {
+  "slug": "bowron-lake-park",
+  "name": "Bowron Lake Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 56,
+  "withPhotos": 0,
+  "regions": [
+   "Bowron Lake Canoe Circuit (Cariboo)"
+  ]
+ },
+ {
+  "slug": "bugaboo-provincial-park",
+  "name": "Bugaboo Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 2,
+  "withPhotos": 0,
+  "regions": [
+   "Bugaboo Spires"
+  ]
+ },
+ {
+  "slug": "cape-scott-park",
+  "name": "Cape Scott Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 12,
+  "withPhotos": 0,
+  "regions": [
+   "North Coast Trail",
+   "Cape Scott Trail",
+   "Cape Scott Trail / North Coast Trail junction"
+  ]
+ },
+ {
+  "slug": "castle-wildland-provincial-park",
+  "name": "Castle Wildland Provincial Park",
+  "province": "AB",
+  "parkType": "wildland",
+  "manager": "Alberta Parks (Government of Alberta)",
+  "campgroundCount": 4,
+  "withPhotos": 0,
+  "regions": [
+   "Castle / Crowsnest"
+  ]
+ },
+ {
+  "slug": "cathedral-provincial-park",
+  "name": "Cathedral Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 3,
+  "withPhotos": 0,
+  "regions": [
+   "Cathedral core area",
+   "Cathedral core area (Ashnola)"
+  ]
+ },
+ {
+  "slug": "copeland-islands-marine-park",
+  "name": "Copeland Islands Marine Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 2,
+  "withPhotos": 0,
+  "regions": [
+   "Desolation Sound / Malaspina Inlet (marine)"
+  ]
+ },
+ {
+  "slug": "desolation-sound-marine-park",
+  "name": "Desolation Sound Marine Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 9,
+  "withPhotos": 0,
+  "regions": [
+   "Desolation Sound / Malaspina Inlet (marine)"
+  ]
+ },
+ {
+  "slug": "don-getty-wildland-provincial-park",
+  "name": "Don Getty Wildland Provincial Park",
+  "province": "AB",
+  "parkType": "wildland",
+  "manager": "Alberta Parks (Government of Alberta)",
+  "campgroundCount": 2,
+  "withPhotos": 0,
+  "regions": [
+   "Kananaskis Country – Elbow Valley"
+  ]
+ },
+ {
+  "slug": "e-c-manning-provincial-park",
+  "name": "E.C. Manning Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 10,
+  "withPhotos": 0,
+  "regions": [
+   "Heather Trail",
+   "Frosty Mountain Trail",
+   "Hope Pass Trail",
+   "Monument 78 / Pacific Crest Trail",
+   "Skyline II Trail",
+   "Pacific Crest Trail",
+   "Poland Lake",
+   "Lightning Lake Chain"
+  ]
+ },
+ {
+  "slug": "elbow-sheep-wildland-provincial-park",
+  "name": "Elbow-Sheep Wildland Provincial Park",
+  "province": "AB",
+  "parkType": "wildland",
+  "manager": "Alberta Parks (Government of Alberta)",
+  "campgroundCount": 4,
+  "withPhotos": 0,
+  "regions": [
+   "Kananaskis Country – Elbow Valley"
+  ]
+ },
+ {
+  "slug": "elk-lakes-provincial-park",
+  "name": "Elk Lakes Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 2,
+  "withPhotos": 0,
+  "regions": [
+   "Cadorna Creek watershed",
+   "Elk Lakes core (via Elk River FSR or Elk Pass from Kananaskis)"
+  ]
+ },
+ {
+  "slug": "garibaldi-provincial-park",
+  "name": "Garibaldi Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 10,
+  "withPhotos": 0,
+  "regions": [
+   "Cheakamus Lake (Whistler)",
+   "Diamond Head (Squamish)",
+   "Black Tusk / Garibaldi Lake",
+   "Cheakamus Lake / Helm Creek",
+   "Singing Pass (Whistler)",
+   "Wedgemount (north of Whistler)"
+  ]
+ },
+ {
+  "slug": "glacier-national-park",
+  "name": "Glacier National Park",
+  "province": "BC",
+  "parkType": "national",
+  "manager": "Parks Canada",
+  "campgroundCount": 2,
+  "withPhotos": 0,
+  "regions": [
+   "Rogers Pass",
+   "Rogers Pass / Illecillewaet"
+  ]
+ },
+ {
+  "slug": "golden-ears-provincial-park",
+  "name": "Golden Ears Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 12,
+  "withPhotos": 0,
+  "regions": [
+   "West Canyon / Golden Ears Trail",
+   "Alouette Lake (west shore)",
+   "East Canyon Trail",
+   "West Canyon Trail",
+   "Pitt Lake (east shore)",
+   "Golden Ears Trail"
+  ]
+ },
+ {
+  "slug": "gulf-islands-national-park-reserve",
+  "name": "Gulf Islands National Park Reserve",
+  "province": "BC",
+  "parkType": "national",
+  "manager": "Parks Canada",
+  "campgroundCount": 10,
+  "withPhotos": 0,
+  "regions": [
+   "Portland Island (Princess Margaret)",
+   "South Pender Island (Beaumont)",
+   "Cabbage Island (Tumbo area)",
+   "D'Arcy Island (ĆTESEU)",
+   "Rum Island",
+   "Prevost Island",
+   "Saturna Island",
+   "Pender Island"
+  ]
+ },
+ {
+  "slug": "height-of-the-rockies-provincial-park",
+  "name": "Height of the Rockies Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 1,
+  "withPhotos": 0,
+  "regions": [
+   "Beatty Lake"
+  ]
+ },
+ {
+  "slug": "jasper-national-park",
+  "name": "Jasper National Park",
+  "province": "AB",
+  "parkType": "national",
+  "manager": "Parks Canada",
+  "campgroundCount": 84,
+  "withPhotos": 0,
+  "regions": []
+ },
+ {
+  "slug": "joffre-lakes-provincial-park",
+  "name": "Joffre Lakes Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 1,
+  "withPhotos": 0,
+  "regions": [
+   "Duffey Lake Road (Hwy 99) / Pemberton"
+  ]
+ },
+ {
+  "slug": "juan-de-fuca-park",
+  "name": "Juan de Fuca Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 6,
+  "withPhotos": 0,
+  "regions": [
+   "Juan de Fuca Marine Trail"
+  ]
+ },
+ {
+  "slug": "kokanee-glacier-provincial-park",
+  "name": "Kokanee Glacier Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 2,
+  "withPhotos": 0,
+  "regions": [
+   "Kokanee Glacier core (Kaslo Lake)",
+   "Enterprise Creek side"
+  ]
+ },
+ {
+  "slug": "kootenay-national-park",
+  "name": "Kootenay National Park",
+  "province": "BC",
+  "parkType": "national",
+  "manager": "Parks Canada",
+  "campgroundCount": 6,
+  "withPhotos": 0,
+  "regions": [
+   "Rockwall Trail (south end)",
+   "Rockwall Trail (north end)",
+   "Ochre Creek / Rockwall north access",
+   "Rockwall Trail (middle)",
+   "Rockwall Trail (middle-north)"
+  ]
+ },
+ {
+  "slug": "lakeland-provincial-park",
+  "name": "Lakeland Provincial Park",
+  "province": "AB",
+  "parkType": "provincial",
+  "manager": "Alberta Parks (Government of Alberta)",
+  "campgroundCount": 15,
+  "withPhotos": 0,
+  "regions": [
+   "Lakeland / Lac La Biche"
+  ]
+ },
+ {
+  "slug": "mount-assiniboine-provincial-park",
+  "name": "Mount Assiniboine Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 8,
+  "withPhotos": 0,
+  "regions": [
+   "Core area (Lake Magog)",
+   "Non-core area (Ferro Pass / Mitchell River)",
+   "Core area (O’Brien Meadows)",
+   "Core area (Og Lake)",
+   "Citadel Pass / Golden Valley",
+   "Simpson River / Surprise Creek"
+  ]
+ },
+ {
+  "slug": "mount-revelstoke-national-park",
+  "name": "Mount Revelstoke National Park",
+  "province": "BC",
+  "parkType": "national",
+  "manager": "Parks Canada",
+  "campgroundCount": 2,
+  "withPhotos": 0,
+  "regions": [
+   "Meadows in the Sky / summit"
+  ]
+ },
+ {
+  "slug": "mount-robson-provincial-park",
+  "name": "Mount Robson Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 7,
+  "withPhotos": 0,
+  "regions": [
+   "Berg Lake Trail"
+  ]
+ },
+ {
+  "slug": "pacific-rim-national-park-reserve",
+  "name": "Pacific Rim National Park Reserve",
+  "province": "BC",
+  "parkType": "national",
+  "manager": "Parks Canada",
+  "campgroundCount": 22,
+  "withPhotos": 0,
+  "regions": [
+   "West Coast Trail",
+   "Broken Group Islands (Barkley Sound)",
+   "Cape Beale Headlands"
+  ]
+ },
+ {
+  "slug": "peter-lougheed-provincial-park",
+  "name": "Peter Lougheed Provincial Park",
+  "province": "AB",
+  "parkType": "provincial",
+  "manager": "Alberta Parks (Government of Alberta)",
+  "campgroundCount": 6,
+  "withPhotos": 0,
+  "regions": [
+   "Kananaskis Country – Kananaskis Lakes",
+   "Kananaskis Country – Elbow Pass / Hwy 40"
+  ]
+ },
+ {
+  "slug": "spray-valley-provincial-park",
+  "name": "Spray Valley Provincial Park",
+  "province": "AB",
+  "parkType": "provincial",
+  "manager": "Alberta Parks (Government of Alberta)",
+  "campgroundCount": 4,
+  "withPhotos": 0,
+  "regions": [
+   "Kananaskis Country – Kananaskis Valley",
+   "Kananaskis Country – Spray Valley"
+  ]
+ },
+ {
+  "slug": "stein-valley-nlakapamux-heritage-park",
+  "name": "Stein Valley Nlaka'pamux Heritage Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 13,
+  "withPhotos": 0,
+  "regions": [
+   "Stein Valley (east–west traverse, Lytton to Tundra Lake)"
+  ]
+ },
+ {
+  "slug": "strathcona-park",
+  "name": "Strathcona Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 17,
+  "withPhotos": 0,
+  "regions": [
+   "Phillips Ridge",
+   "Bedwell Lakes",
+   "Elk River Trail",
+   "Forbidden Plateau (Paradise Meadows)",
+   "Della Falls Trail",
+   "Buttle Lake / Upper Campbell Lake (marine sites)"
+  ]
+ },
+ {
+  "slug": "top-of-the-world-provincial-park",
+  "name": "Top of the World Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 2,
+  "withPhotos": 0,
+  "regions": [
+   "Coyote Creek",
+   "Fish Lake (Nicol Creek trail)"
+  ]
+ },
+ {
+  "slug": "valhalla-provincial-park",
+  "name": "Valhalla Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 14,
+  "withPhotos": 0,
+  "regions": [
+   "Slocan Lake west shore",
+   "Valhalla Range (east side, above Slocan Lake)",
+   "Valhalla Range alpine"
+  ]
+ },
+ {
+  "slug": "waterton-lakes-national-park",
+  "name": "Waterton Lakes National Park",
+  "province": "AB",
+  "parkType": "national",
+  "manager": "Parks Canada",
+  "campgroundCount": 9,
+  "withPhotos": 0,
+  "regions": []
+ },
+ {
+  "slug": "wells-gray-provincial-park",
+  "name": "Wells Gray Provincial Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 29,
+  "withPhotos": 0,
+  "regions": [
+   "Murtle Lake (canoe access)",
+   "Clearwater Lake / Azure Lake (boat access)",
+   "Trophy Mountain alpine"
+  ]
+ },
+ {
+  "slug": "whitehorse-wildland-provincial-park",
+  "name": "Whitehorse Wildland Provincial Park",
+  "province": "AB",
+  "parkType": "wildland",
+  "manager": "Alberta Parks (Government of Alberta)",
+  "campgroundCount": 4,
+  "withPhotos": 0,
+  "regions": [
+   "Cadomin / Coal Branch (near Jasper NP)"
+  ]
+ },
+ {
+  "slug": "whiteswan-lake-park",
+  "name": "Whiteswan Lake Park",
+  "province": "BC",
+  "parkType": "provincial",
+  "manager": "BC Parks",
+  "campgroundCount": 1,
+  "withPhotos": 0,
+  "regions": []
+ },
+ {
+  "slug": "whitney-lakes-provincial-park",
+  "name": "Whitney Lakes Provincial Park",
+  "province": "AB",
+  "parkType": "provincial",
+  "manager": "Alberta Parks (Government of Alberta)",
+  "campgroundCount": 1,
+  "withPhotos": 0,
+  "regions": [
+   "Elk Point / Lakeland region"
+  ]
+ },
+ {
+  "slug": "yoho-national-park",
+  "name": "Yoho National Park",
+  "province": "BC",
+  "parkType": "national",
+  "manager": "Parks Canada",
+  "campgroundCount": 6,
+  "withPhotos": 0,
+  "regions": [
+   "Lake O'Hara",
+   "Yoho Valley",
+   "Yoho Valley / Little Yoho Valley",
+   "Ottertail Valley",
+   "Yoho Pass / Yoho Lake"
+  ]
+ }
+]

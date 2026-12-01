@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-950: #13241c;
+  --color-forest-900: #1b3328;
+  --color-forest-800: #234334;
+  --color-forest-700: #2e5644;
+  --color-forest-600: #3d6b55;
+  --color-forest-100: #e3ebe5;
+  --color-cream-50: #fcfaf5;
+  --color-cream-100: #f6f1e6;
+  --color-cream-200: #ece4d3;
+  --color-stone-300: #d8d1c3;
+  --color-stone-400: #b3ab9b;
+  --color-stone-500: #857e70;
+  --color-stone-600: #5f594e;
+  --color-stone-700: #45413a;
+  --color-stone-900: #22201c;
+  --color-alpine-600: #3f6178;
+  --color-alpine-100: #e2eaf0;
+  --color-rust-600: #a5532a;
+  --color-rust-100: #f5e3d8;
+  --color-ochre-500: #c08a2e;
+  --color-ochre-100: #f4ead3;
+
+  --font-serif: var(--font-source-serif), ui-serif, Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-cream-50);
+  color: var(--color-stone-900);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+a { text-underline-offset: 3px; }
+
+:focus-visible {
+  outline: 2px solid var(--color-alpine-600);
+  outline-offset: 2px;
+}
+
+/* Subtle topographic texture used on the hero and section breaks */
+.topo-bg {
+  background-color: var(--color-forest-900);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.07' stroke-width='1.2'%3E%3Cpath d='M-20 120 C 80 60 160 180 260 120 S 460 40 620 110'/%3E%3Cpath d='M-20 160 C 90 100 170 220 270 160 S 470 80 620 150'/%3E%3Cpath d='M-20 200 C 100 140 180 260 280 200 S 480 120 620 190'/%3E%3Cpath d='M-20 330 C 60 290 150 390 250 340 S 430 260 620 320'/%3E%3Cpath d='M-20 370 C 70 330 160 430 260 380 S 440 300 620 360'/%3E%3Cpath d='M-20 410 C 80 370 170 470 270 420 S 450 340 620 400'/%3E%3Cpath d='M-20 520 C 90 480 200 570 300 520 S 480 450 620 510'/%3E%3Cellipse cx='420' cy='250' rx='60' ry='28'/%3E%3Cellipse cx='420' cy='250' rx='100' ry='50'/%3E%3Cellipse cx='120' cy='460' rx='45' ry='20'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 600px 600px;
+}
+
+.leaflet-container { font-family: var(--font-sans); }
+.leaflet-popup-content-wrapper { border-radius: 4px; }
+
+@media print {
+  header, footer, .no-print { display: none !important; }
+  body { background: white; }
+}
