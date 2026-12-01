@@ -1,0 +1,10 @@
+{
+  "overrides": [
+    {
+      "slug": "verdant-creek-campground",
+      "set": {
+        "notes": "Listed in Parks Canada's open-data Facilities layer, but not on the current Kootenay backcountry campground list we reviewed in December 2026. It may be decommissioned. Confirm with Parks Canada before planning a trip."
+      }
+    }
+  ]
+}

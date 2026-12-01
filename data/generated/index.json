@@ -1,6 +1,6 @@
 [
  {
-  "s": "allenby-junction-campground",
+  "s": "banff-allenby-junction",
   "n": "Allenby Junction Campground",
   "a": [
    "Br17"
@@ -8,22 +8,51 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Bryant Creek",
   "lat": 50.917993,
   "lon": -115.55394,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Br17"
+  "c": 0.8,
+  "k": "Bryant Creek | Br17"
  },
  {
-  "s": "aylmer-canyon-campground",
+  "s": "banff-aylmer-canyon",
   "n": "Aylmer Canyon Campground",
   "a": [
    "Lm9"
@@ -31,22 +60,56 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Lake Minnewanka",
   "lat": 51.279424,
   "lon": -115.408368,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike",
+   "bike"
+  ],
+  "d": 9,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": "Lm9"
+  "lk": true,
+  "c": 1,
+  "k": "Lake Minnewanka | Lake Minnewanka day-use area | Lm9"
  },
  {
-  "s": "aylmer-pass-junction-campground",
+  "s": "banff-aylmer-pass-junction",
   "n": "Aylmer Pass Junction Campground",
   "a": [
    "Lm8"
@@ -54,22 +117,56 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Lake Minnewanka",
   "lat": 51.276155,
   "lon": -115.426983,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike",
+   "bike"
+  ],
+  "d": 7.8,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": "Lm8"
+  "lk": true,
+  "c": 1,
+  "k": "Lake Minnewanka | Aylmer Pass | Aylmer Lookout | Lake Minnewanka | Lake Minnewanka day-use area | Lm8"
  },
  {
-  "s": "badger-pass-junction-campground",
+  "s": "banff-badger-pass-junction",
   "n": "Badger Pass Junction Campground",
   "a": [
    "Jo29"
@@ -77,66 +174,155 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Johnston Creek / Sawback",
   "lat": 51.388504,
   "lon": -115.94366,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Jo29"
+  "c": 0.8,
+  "k": "Johnston Creek / Sawback | Jo29"
  },
  {
-  "s": "baker-lake-campground",
+  "s": "banff-baker-lake",
   "n": "Baker Lake Campground",
   "a": [
-   "SK11"
+   "Sk11"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Skoki",
   "lat": 51.494124,
   "lon": -116.033789,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike"
+  ],
+  "d": 13.1,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 2,
   "lk": false,
-  "c": 0.1,
-  "k": "SK11"
+  "c": 0.9,
+  "k": "Skoki | Baker Lake | Ptarmigan Lake | Skoki Lodge | Boulder Pass | Fish Creek trailhead (near Lake Louise ski area) | Sk11"
  },
  {
-  "s": "ball-pass-junction-campground",
+  "s": "banff-ball-pass-junction",
   "n": "Ball Pass Junction Campground",
-  "a": [],
+  "a": [
+   "Re21"
+  ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Egypt Lake / Redearth",
   "lat": 51.135594,
   "lon": -115.969272,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Egypt Lake / Redearth | Re21"
  },
  {
-  "s": "big-springs-campground",
+  "s": "banff-big-springs",
   "n": "Big Springs Campground",
   "a": [
    "Br9"
@@ -144,22 +330,51 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Bryant Creek",
   "lat": 50.876138,
   "lon": -115.477896,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Br9"
+  "c": 0.8,
+  "k": "Bryant Creek | Br9"
  },
  {
-  "s": "birdwood-campground",
+  "s": "banff-birdwood",
   "n": "Birdwood Campground",
   "a": [
    "Us15"
@@ -167,22 +382,52 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Upper Spray",
   "lat": 50.792081,
   "lon": -115.430698,
-  "m": [],
+  "m": [
+   "hike",
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Us15"
+  "c": 0.8,
+  "k": "Upper Spray | Us15"
  },
  {
-  "s": "block-lakes-junction-campground",
+  "s": "banff-block-lakes-junction",
   "n": "Block Lakes Junction Campground",
   "a": [
    "Cr37"
@@ -190,43 +435,103 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Cascade Valley",
   "lat": 51.389553,
   "lon": -115.830846,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Cr37"
+  "c": 0.8,
+  "k": "Cascade Valley | Cr37"
  },
  {
-  "s": "bow-river-canoe-campground",
-  "n": "Bow River Canoe Campground",
-  "a": [],
+  "s": "banff-bow-river",
+  "n": "Bow River Campground",
+  "a": [
+   "Bo1c"
+  ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
-  "lat": 51.241189,
-  "lon": -115.853098,
-  "m": [],
+  "r": "Bow River (river access only)",
+  "lat": 51.24146,
+  "lon": -115.853,
+  "m": [
+   "paddle"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Bow River (river access only) | Bo1c"
  },
  {
-  "s": "brewster-creek-campground",
+  "s": "banff-brewster-creek",
   "n": "Brewster Creek Campground",
   "a": [
    "Bw10"
@@ -234,22 +539,52 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Bryant Creek / Brewster Creek",
   "lat": 51.086837,
   "lon": -115.654875,
-  "m": [],
+  "m": [
+   "hike",
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Bw10"
+  "c": 0.8,
+  "k": "Bryant Creek / Brewster Creek | Bw10"
  },
  {
-  "s": "burstall-campground",
+  "s": "banff-burstall",
   "n": "Burstall Campground",
   "a": [
    "Us18"
@@ -257,22 +592,51 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Upper Spray",
   "lat": 50.762009,
   "lon": -115.414277,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Us18"
+  "c": 0.8,
+  "k": "Upper Spray | Us18"
  },
  {
-  "s": "cascade-bridge-campground",
+  "s": "banff-cascade-bridge",
   "n": "Cascade Bridge Campground",
   "a": [
    "Cr6"
@@ -280,45 +644,98 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Cascade Valley",
   "lat": 51.287959,
   "lon": -115.533816,
-  "m": [],
+  "m": [
+   "hike",
+   "bike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Cr6"
+  "c": 0.8,
+  "k": "Cascade Valley | Cr6"
  },
  {
-  "s": "cockscomb-campground",
-  "n": "Cockscomb Campground",
+  "s": "banff-castleguard",
+  "n": "Castleguard Campground",
   "a": [
-   "Fm10"
+   "Cs"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
-  "lat": 51.233708,
-  "lon": -115.678476,
-  "m": [],
+  "r": "Icefields Parkway / Castleguard",
+  "lat": 52.07707,
+  "lon": -117.21229,
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Fm10"
+  "c": 0.7,
+  "k": "Icefields Parkway / Castleguard | Cs"
  },
  {
-  "s": "egypt-lake-campground",
+  "s": "banff-egypt-lake",
   "n": "Egypt Lake Campground",
   "a": [
    "E13"
@@ -326,89 +743,160 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Egypt Lake / Sunshine",
   "lat": 51.108232,
   "lon": -115.897668,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike"
+  ],
+  "d": 12.4,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 15,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 2,
   "lk": false,
-  "c": 0.1,
-  "k": "E13"
+  "c": 0.9,
+  "k": "Egypt Lake / Sunshine | Scarab Lake | Mummy Lake | Pharaoh Lake | Healy Pass | Whistling Pass | Sunshine Village parking lot (Healy Creek trailhead) | Shadow Lake Campground | E13"
  },
  {
-  "s": "elk-lake-summit-campground",
-  "n": "Elk Lake Summit Campground",
+  "s": "banff-elk-summit",
+  "n": "Elk Summit Campground",
   "a": [
    "Ek13"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Cascade / Elk Lake",
   "lat": 51.283687,
   "lon": -115.634605,
-  "m": [],
+  "m": [
+   "hike",
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Ek13"
+  "c": 0.8,
+  "k": "Cascade / Elk Lake | Ek13"
  },
  {
-  "s": "elk-summit-campground",
-  "n": "Elk Summit Campground",
-  "a": [],
-  "p": "Banff National Park",
-  "ps": "banff-national-park",
-  "pv": "AB",
-  "lat": 51.283687,
-  "lon": -115.634605,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
-  "ph": 0,
-  "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
- },
- {
-  "s": "fish-lakes-campground",
+  "s": "banff-fish-lakes",
   "n": "Fish Lakes Campground",
   "a": [
-   "MO18"
+   "Mo18"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Icefields Parkway / North Molar Pass",
   "lat": 51.644774,
   "lon": -116.196348,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "MO18"
+  "c": 0.8,
+  "k": "Icefields Parkway / North Molar Pass | Mo18"
  },
  {
-  "s": "flints-park-campground",
+  "s": "banff-flints-park",
   "n": "Flint's Park Campground",
   "a": [
    "Cr31"
@@ -416,22 +904,51 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Cascade Valley",
   "lat": 51.409384,
   "lon": -115.762832,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Cr31"
+  "c": 0.8,
+  "k": "Cascade Valley | Cr31"
  },
  {
-  "s": "ghost-lakes-campground",
+  "s": "banff-ghost-lakes",
   "n": "Ghost Lakes Campground",
   "a": [
    "Lm31"
@@ -439,45 +956,107 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Lake Minnewanka",
   "lat": 51.250933,
   "lon": -115.267113,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Lm31"
+  "c": 0.8,
+  "k": "Lake Minnewanka | Lm31"
  },
  {
-  "s": "glacier-lake-campground",
+  "s": "banff-glacier-lake",
   "n": "Glacier Lake Campground",
   "a": [
-   "GL9"
+   "Gl9"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Icefields Parkway / Howse River",
   "lat": 51.927152,
   "lon": -116.835219,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike"
+  ],
+  "d": 8.9,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": "GL9"
+  "lk": true,
+  "c": 1,
+  "k": "Icefields Parkway / Howse River | Glacier Lake trailhead (Icefields Parkway, N of Saskatchewan Crossing) | Gl9"
  },
  {
-  "s": "healy-creek-campground",
+  "s": "banff-healy-creek",
   "n": "Healy Creek Campground",
   "a": [
    "E5"
@@ -485,19 +1064,48 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Egypt Lake / Sunshine",
   "lat": 51.09365,
   "lon": -115.824229,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "E5"
+  "c": 0.8,
+  "k": "Egypt Lake / Sunshine | E5"
  },
  {
   "s": "hector-lake-campground",
@@ -523,30 +1131,59 @@
   "k": "HE5"
  },
  {
-  "s": "hidden-lake-campground",
+  "s": "banff-hidden-lake",
   "n": "Hidden Lake Campground",
   "a": [
-   "SK5"
+   "Sk5"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Skoki",
   "lat": 51.476737,
   "lon": -116.100711,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike"
+  ],
+  "d": 7.2,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "SK5"
+  "c": 0.9,
+  "k": "Skoki | Hidden Lake | Ptarmigan Lake | Boulder Pass | Fish Creek trailhead | Sk5"
  },
  {
-  "s": "howard-douglas-lake-campground",
+  "s": "banff-howard-douglas-lake",
   "n": "Howard Douglas Lake Campground",
   "a": [
    "Su8"
@@ -554,45 +1191,98 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Sunshine Meadows",
   "lat": 51.037097,
   "lon": -115.746795,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Su8"
+  "c": 0.8,
+  "k": "Sunshine Meadows | Sunshine Meadows | Citadel Pass | Rock Isle Lake | Su8"
  },
  {
-  "s": "inglismaldie-campground",
-  "n": "Inglismaldie Campground",
+  "s": "banff-isabella-lake",
+  "n": "Isabella Lake Campground",
   "a": [
-   "Lm11"
+   "Is23"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
-  "lat": 51.276823,
-  "lon": -115.387237,
-  "m": [],
+  "r": "Icefields Parkway / Dolomite Pass",
+  "lat": 51.79467,
+  "lon": -116.42758,
+  "m": [
+   "hike",
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Lm11"
+  "c": 0.7,
+  "k": "Icefields Parkway / Dolomite Pass | Is23"
  },
  {
-  "s": "johnston-creek-campground",
+  "s": "banff-johnston-creek",
   "n": "Johnston Creek Campground",
   "a": [
    "Jo18"
@@ -600,22 +1290,51 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Johnston Creek / Sawback",
   "lat": 51.344342,
   "lon": -115.898878,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Jo18"
+  "c": 0.8,
+  "k": "Johnston Creek / Sawback | Jo18"
  },
  {
-  "s": "larrys-camp",
+  "s": "banff-larrys-camp",
   "n": "Larry's Camp",
   "a": [
    "Jo9"
@@ -623,22 +1342,51 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Johnston Creek / Sawback",
   "lat": 51.294759,
   "lon": -115.823985,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Jo9"
+  "c": 0.8,
+  "k": "Johnston Creek / Sawback | Jo9"
  },
  {
-  "s": "lost-horse-creek-campground",
+  "s": "banff-lost-horse-creek",
   "n": "Lost Horse Creek Campground",
   "a": [
    "Re6"
@@ -646,22 +1394,52 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Redearth Creek",
   "lat": 51.190846,
   "lon": -115.878527,
-  "m": [],
+  "m": [
+   "hike",
+   "bike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Re6"
+  "c": 0.8,
+  "k": "Redearth Creek | Re6"
  },
  {
-  "s": "luellen-lake-campground",
+  "s": "banff-luellen-lake",
   "n": "Luellen Lake Campground",
   "a": [
    "Jo19"
@@ -669,22 +1447,51 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Johnston Creek / Sawback",
   "lat": 51.341558,
   "lon": -115.904932,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Jo19"
+  "c": 0.8,
+  "k": "Johnston Creek / Sawback | Jo19"
  },
  {
-  "s": "marvel-lake-campground",
+  "s": "banff-marvel-lake",
   "n": "Marvel Lake Campground",
   "a": [
    "Br13"
@@ -692,22 +1499,51 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Bryant Creek",
   "lat": 50.892229,
   "lon": -115.515764,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Br13"
+  "c": 0.8,
+  "k": "Bryant Creek | Marvel Lake | Wonder Pass | Lake Magog (Mount Assiniboine PP) | Br13"
  },
  {
-  "s": "mcbrides-camp",
+  "s": "banff-mcbrides-camp",
   "n": "McBride's Camp",
   "a": [
    "Br14"
@@ -715,112 +1551,260 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Bryant Creek",
   "lat": 50.901266,
   "lon": -115.520625,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Br14"
+  "c": 0.8,
+  "k": "Bryant Creek | Br14"
  },
  {
-  "s": "merlin-meadows-campground",
+  "s": "banff-merlin-meadows",
   "n": "Merlin Meadows Campground",
   "a": [
-   "SK18"
+   "Sk18"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Skoki",
   "lat": 51.529947,
   "lon": -116.086199,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike"
+  ],
+  "d": 8.1,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 1,
   "lk": false,
-  "c": 0.1,
-  "k": "SK18"
+  "c": 0.9,
+  "k": "Skoki | Skoki Lodge NHS | Merlin Lake | Deception Pass | Baker Lake Campground | Fish Creek trailhead | Sk18"
  },
  {
-  "s": "molar-creek-campground",
+  "s": "banff-molar-creek",
   "n": "Molar Creek Campground",
   "a": [
-   "MO16"
+   "Mo16"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Icefields Parkway / Molar Pass",
   "lat": 51.586927,
   "lon": -116.198919,
-  "m": [],
+  "m": [
+   "hike",
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "MO16"
+  "c": 0.8,
+  "k": "Icefields Parkway / Molar Pass | Mo16"
  },
  {
-  "s": "mosquito-creek-campground",
+  "s": "banff-mosquito-creek",
   "n": "Mosquito Creek Campground",
   "a": [
-   "MO5"
+   "Mo5"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Icefields Parkway / Mosquito Creek",
   "lat": 51.664912,
   "lon": -116.30165,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "MO5"
+  "c": 0.8,
+  "k": "Icefields Parkway / Mosquito Creek | Mo5"
  },
  {
-  "s": "mount-cockscomb-campground",
+  "s": "banff-mount-cockscomb",
   "n": "Mount Cockscomb Campground",
-  "a": [],
+  "a": [
+   "Fm10"
+  ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Forty Mile Creek",
   "lat": 51.233708,
   "lon": -115.678476,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Forty Mile Creek | Fm10"
  },
  {
-  "s": "mount-costigan-campground",
+  "s": "banff-mount-costigan",
   "n": "Mount Costigan Campground",
   "a": [
    "Lm20"
@@ -828,43 +1812,109 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Lake Minnewanka",
   "lat": 51.245429,
   "lon": -115.301421,
-  "m": [],
+  "m": [
+   "hike",
+   "bike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Lm20"
+  "c": 0.8,
+  "k": "Lake Minnewanka | Lm20"
  },
  {
-  "s": "mount-inglismaldie-campground",
+  "s": "banff-mount-inglismaldie",
   "n": "Mount Inglismaldie Campground",
-  "a": [],
+  "a": [
+   "Lm11"
+  ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Lake Minnewanka",
   "lat": 51.276055,
   "lon": -115.387033,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike",
+   "bike"
+  ],
+  "d": 11.1,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 1,
+  "k": "Lake Minnewanka | Lake Minnewanka day-use area | Lm11"
  },
  {
-  "s": "mount-rundle-campground",
+  "s": "banff-mount-rundle",
   "n": "Mount Rundle Campground",
   "a": [
    "Sp6"
@@ -872,22 +1922,52 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Spray River",
   "lat": 51.124467,
   "lon": -115.528567,
-  "m": [],
+  "m": [
+   "hike",
+   "bike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Sp6"
+  "c": 0.8,
+  "k": "Spray River | Sp6"
  },
  {
-  "s": "mystic-junction-campground",
+  "s": "banff-mystic-junction",
   "n": "Mystic Junction Campground",
   "a": [
    "Fm19"
@@ -895,22 +1975,51 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Forty Mile Creek / Sawback",
   "lat": 51.298135,
   "lon": -115.715635,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Fm19"
+  "c": 0.8,
+  "k": "Forty Mile Creek / Sawback | Fm19"
  },
  {
-  "s": "mystic-valley-campground",
+  "s": "banff-mystic-valley",
   "n": "Mystic Valley Campground",
   "a": [
    "Mi22"
@@ -918,68 +2027,157 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Mystic Valley / Sawback",
   "lat": 51.285047,
   "lon": -115.735245,
-  "m": [],
+  "m": [
+   "hike",
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Mi22"
+  "c": 0.8,
+  "k": "Mystic Valley / Sawback | Mi22"
  },
  {
-  "s": "norman-lake-campground",
+  "s": "banff-norman-lake",
   "n": "Norman Lake Campground",
   "a": [
-   "NO5"
+   "No5"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Icefields Parkway / Sunset Pass",
   "lat": 52.083967,
   "lon": -116.896675,
-  "m": [],
+  "m": [
+   "hike",
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "NO5"
+  "c": 0.8,
+  "k": "Icefields Parkway / Sunset Pass | No5"
  },
  {
-  "s": "paradise-valley-campground",
+  "s": "banff-paradise-valley",
   "n": "Paradise Valley Campground",
   "a": [
-   "PA10"
+   "Pa10"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Moraine Lake / Paradise Valley",
   "lat": 51.356751,
   "lon": -116.250331,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "PA10"
+  "c": 0.8,
+  "k": "Moraine Lake / Paradise Valley | Lake Annette | Giant Steps | Sentinel Pass | Pa10"
  },
  {
-  "s": "pharaoh-creek-campground",
+  "s": "banff-pharaoh-creek",
   "n": "Pharaoh Creek Campground",
   "a": [
    "Re16"
@@ -987,45 +2185,103 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Egypt Lake / Redearth",
   "lat": 51.147256,
   "lon": -115.910114,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Re16"
+  "c": 0.8,
+  "k": "Egypt Lake / Redearth | Re16"
  },
  {
-  "s": "red-deer-lakes-campground",
+  "s": "banff-red-deer-lakes",
   "n": "Red Deer Lakes Campground",
   "a": [
-   "SK19"
+   "Sk19"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Skoki / Red Deer River",
   "lat": 51.537939,
   "lon": -116.043461,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "SK19"
+  "c": 0.8,
+  "k": "Skoki / Red Deer River | Sk19"
  },
  {
-  "s": "sawback-lake-campground",
+  "s": "banff-sawback-lake",
   "n": "Sawback Lake Campground",
   "a": [
    "Fm29"
@@ -1033,22 +2289,52 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Forty Mile Creek / Sawback",
   "lat": 51.358697,
   "lon": -115.755465,
-  "m": [],
+  "m": [
+   "hike",
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Fm29"
+  "c": 0.8,
+  "k": "Forty Mile Creek / Sawback | Fm29"
  },
  {
-  "s": "shadow-lake-campground",
+  "s": "banff-shadow-lake",
   "n": "Shadow Lake Campground",
   "a": [
    "Re14"
@@ -1056,43 +2342,98 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Redearth Creek / Shadow Lake",
   "lat": 51.168555,
   "lon": -115.944407,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike"
+  ],
+  "d": 12.9,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 1,
   "lk": false,
-  "c": 0.1,
-  "k": "Re14"
+  "c": 0.9,
+  "k": "Redearth Creek / Shadow Lake | Shadow Lake | Shadow Lake Lodge | Gibbon Pass | Ball Pass Junction | Redearth Creek trailhead (Trans-Canada Hwy) | Re14"
  },
  {
-  "s": "siffleur-river-campground-sf",
-  "n": "Siffleur River Campground (SF)",
-  "a": [],
+  "s": "banff-siffleur-river",
+  "n": "Siffleur River Campground",
+  "a": [
+   "Sf"
+  ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Siffleur Valley",
   "lat": 51.765398,
   "lon": -116.359809,
-  "m": [],
+  "m": [
+   "hike",
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Siffleur Valley | Sf"
  },
  {
-  "s": "stoney-creek-campground",
+  "s": "banff-stoney-creek",
   "n": "Stoney Creek Campground",
   "a": [
    "Cr15"
@@ -1100,45 +2441,105 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Cascade Valley",
   "lat": 51.348646,
   "lon": -115.599641,
-  "m": [],
+  "m": [
+   "hike",
+   "bike",
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Cr15"
+  "c": 0.8,
+  "k": "Cascade Valley | Cr15"
  },
  {
-  "s": "taylor-lake-campground",
+  "s": "banff-taylor-lake",
   "n": "Taylor Lake Campground",
   "a": [
-   "TA6"
+   "Ta6"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Bow Valley / Taylor Lake",
   "lat": 51.298084,
   "lon": -116.088875,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "TA6"
+  "c": 0.8,
+  "k": "Bow Valley / Taylor Lake | Ta6"
  },
  {
-  "s": "the-narrows-campground",
+  "s": "banff-the-narrows",
   "n": "The Narrows Campground",
   "a": [
    "Lm22"
@@ -1146,22 +2547,52 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Lake Minnewanka",
   "lat": 51.252857,
   "lon": -115.280454,
-  "m": [],
+  "m": [
+   "hike",
+   "bike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Lm22"
+  "c": 0.8,
+  "k": "Lake Minnewanka | Lm22"
  },
  {
-  "s": "twin-lakes-campground",
+  "s": "banff-twin-lakes",
   "n": "Twin Lakes Campground",
   "a": [
    "Tw7"
@@ -1169,42 +2600,100 @@
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Bow Valley / Twin Lakes",
   "lat": 51.215009,
   "lon": -115.979698,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "Tw7"
+  "c": 0.8,
+  "k": "Bow Valley / Twin Lakes | Tw7"
  },
  {
-  "s": "wildflower-creek-campground",
+  "s": "banff-wildflower-creek",
   "n": "Wildflower Creek Campground",
   "a": [
-   "BA15"
+   "Ba15"
   ],
   "p": "Banff National Park",
   "ps": "banff-national-park",
   "pv": "AB",
+  "r": "Skoki / Baker Creek",
   "lat": 51.44973,
   "lon": -116.012799,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": "BA15"
+  "c": 0.8,
+  "k": "Skoki / Baker Creek | Ba15"
  },
  {
   "s": "jewell-bay",
@@ -1835,1768 +3324,4298 @@
   "k": "Kananaskis Country – Elbow Valley | Elbow Pass Day Use Area"
  },
  {
-  "s": "adolphus-campground",
-  "n": "Adolphus Campground",
+  "s": "elk-island-oster-lake",
+  "n": "Oster Lake Backcountry Campground",
   "a": [],
+  "p": "Elk Island National Park",
+  "ps": "elk-island-national-park",
+  "pv": "AB",
+  "r": "Elk Island (Tawayik / Shirley Lake)",
+  "lat": 53.62662,
+  "lon": -112.92241,
+  "m": [
+   "hike"
+  ],
+  "d": 4,
+  "e": null,
+  "rt": "reservation-required",
+  "sc": 5,
+  "f": {
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "per-site"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "per-site"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firewoodSupplied": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "groupSites": {
+    "s": "reported"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.8,
+  "k": "Elk Island (Tawayik / Shirley Lake) | Oster Lake | Shirley Lake | Tawayik parking lot"
+ },
+ {
+  "s": "jasper-adolphus-hiker",
+  "n": "Adolphus (Hiker) Campground",
+  "a": [
+   "#81"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary Trail",
   "lat": 53.183285,
   "lon": -119.114154,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1681,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "North Boundary Trail | #81"
  },
  {
-  "s": "adolphus-horse-campground",
+  "s": "jasper-adolphus-horse",
   "n": "Adolphus Horse Campground",
-  "a": [],
+  "a": [
+   "#82"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary",
   "lat": 53.190431,
   "lon": -119.108682,
-  "m": [],
+  "m": [
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "bearStorage": {
+    "s": "reported",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.6,
+  "k": "North Boundary | #82"
  },
  {
-  "s": "amethyst-campground",
+  "s": "jasper-amethyst",
   "n": "Amethyst Campground",
-  "a": [],
+  "a": [
+   "#46"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Tonquin Valley",
   "lat": 52.703919,
   "lon": -118.266061,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 20.1,
+  "e": 1985,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.9,
+  "cl": true,
+  "k": "Tonquin Valley | Amethyst Lake | The Ramparts | Eremite Valley | Moat Lake | Wates-Gibson Hut (ACC) | Astoria trailhead (Cavell Road) – currently closed | Portal Creek trailhead (Marmot Road) | #46"
  },
  {
-  "s": "ancient-wall-campground",
+  "s": "jasper-ancient-wall",
   "n": "Ancient Wall Campground",
-  "a": [],
+  "a": [
+   "#86"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Little Heaven loop",
   "lat": 53.376322,
   "lon": -118.763543,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1707,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "not_available"
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "cl": true,
+  "k": "Little Heaven loop | #86"
  },
  {
-  "s": "astoria-campground",
-  "n": "Astoria Campground",
-  "a": [],
+  "s": "jasper-arete",
+  "n": "Arete Campground",
+  "a": [
+   "#99"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "South Boundary Trail",
+  "lat": 52.46998,
+  "lon": -116.90212,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": 1647,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.8,
+  "k": "South Boundary Trail | #99"
+ },
+ {
+  "s": "jasper-astoria",
+  "n": "Astoria Campground",
+  "a": [
+   "#42"
+  ],
+  "p": "Jasper National Park",
+  "ps": "jasper-national-park",
+  "pv": "AB",
+  "r": "Tonquin Valley",
   "lat": 52.682255,
   "lon": -118.144391,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 7.1,
+  "e": 1690,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "cl": true,
+  "k": "Tonquin Valley | Astoria trailhead (Cavell Road) – currently closed | #42"
  },
  {
-  "s": "athabasca-crossing-campground",
+  "s": "jasper-athabasca-crossing",
   "n": "Athabasca Crossing Campground",
-  "a": [],
+  "a": [
+   "#50"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Chaba / Fortress Lake trail",
   "lat": 52.419489,
   "lon": -117.658222,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike",
+   "bike"
+  ],
+  "d": 14.8,
+  "e": 1365,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Chaba / Fortress Lake trail | Sunwapta Falls | #50"
  },
  {
-  "s": "athabasca-island-campground",
+  "s": "jasper-athabasca-island",
   "n": "Athabasca Island Campground",
-  "a": [],
+  "a": [
+   "#11"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Athabasca River (Athabasca Island)",
   "lat": 53.064189,
   "lon": -118.078471,
-  "m": [],
-  "d": null,
+  "m": [
+   "paddle"
+  ],
+  "d": 3.5,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 2,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firewoodSupplied": {
+    "s": "not_available",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "k": "Athabasca River (Athabasca Island) | 12 Mile Bridge | #11"
  },
  {
-  "s": "athabasca-pass-campground",
+  "s": "jasper-athabasca-pass",
   "n": "Athabasca Pass Campground",
-  "a": [],
+  "a": [
+   "#61"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Athabasca Pass",
   "lat": 52.384501,
   "lon": -118.190099,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1764,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Athabasca Pass | #61"
  },
  {
-  "s": "avalanche-campground",
+  "s": "jasper-avalanche",
   "n": "Avalanche Campground",
-  "a": [],
+  "a": [
+   "#100"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Maligne Pass",
   "lat": 52.48837,
   "lon": -117.409309,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 2082,
+  "rt": "reservation-required",
+  "sc": 1,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   },
+   "groupSites": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Maligne Pass | #100"
  },
  {
-  "s": "big-bend-campground",
+  "s": "jasper-big-bend",
   "n": "Big Bend Campground",
-  "a": [],
+  "a": [
+   "#49"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Chaba / Fortress Lake trail",
   "lat": 52.484395,
   "lon": -117.656818,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike",
+   "bike"
+  ],
+  "d": 6.3,
+  "e": 1330,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Chaba / Fortress Lake trail | Sunwapta Falls | #49"
  },
  {
-  "s": "blue-creek-campground",
+  "s": "jasper-blue-creek",
   "n": "Blue Creek Campground",
-  "a": [],
+  "a": [
+   "#70"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary Trail",
   "lat": 53.331458,
   "lon": -118.635819,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1520,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "cl": true,
+  "k": "North Boundary Trail | #70"
  },
  {
-  "s": "boulder-creek-campground",
+  "s": "jasper-boulder-creek",
   "n": "Boulder Creek Campground",
-  "a": [],
+  "a": [
+   "#15"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Brazeau Loop",
   "lat": 52.261249,
   "lon": -117.103136,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 10.7,
+  "e": 2036,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "k": "Brazeau Loop | Nigel Creek trailhead (Icefields Parkway) | #15"
  },
  {
-  "s": "brazeau-lake-campground",
+  "s": "jasper-brazeau-lake",
   "n": "Brazeau Lake Campground",
-  "a": [],
+  "a": [
+   "#21"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Brazeau Loop",
   "lat": 52.400677,
   "lon": -117.035438,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 18.1,
+  "e": 1816,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
-  "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "ex": 2,
+  "lk": true,
+  "c": 0.9,
+  "k": "Brazeau Loop | Four Point Campground | #21"
  },
  {
-  "s": "brazeau-river-campground",
-  "n": "Brazeau River Campground",
-  "a": [],
+  "s": "jasper-brazeau-meadows-horse",
+  "n": "Brazeau Meadows Horse Campground",
+  "a": [
+   "#20"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Brazeau",
+  "lat": 52.39421,
+  "lon": -116.98541,
+  "m": [
+   "horse"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "reservation-required",
+  "sc": null,
+  "f": {
+   "bearStorage": {
+    "s": "reported",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Brazeau | #20"
+ },
+ {
+  "s": "jasper-brazeau-river",
+  "n": "Brazeau River Campground",
+  "a": [
+   "#19"
+  ],
+  "p": "Jasper National Park",
+  "ps": "jasper-national-park",
+  "pv": "AB",
+  "r": "Brazeau Loop",
   "lat": 52.39357,
   "lon": -117.005776,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 15.5,
+  "e": 1737,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "k": "Brazeau Loop | Four Point Campground | #19"
  },
  {
-  "s": "brussels-campground",
+  "s": "jasper-brussels",
   "n": "Brussels Campground",
-  "a": [],
+  "a": [
+   "#35"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Fryatt Valley",
   "lat": 52.532523,
   "lon": -117.857011,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1715,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Fryatt Valley | #35"
  },
  {
-  "s": "byng-campground",
+  "s": "jasper-byng",
   "n": "Byng Campground",
-  "a": [],
+  "a": [
+   "#74"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary Trail",
   "lat": 53.361183,
   "lon": -119.024395,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1803,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "cl": true,
+  "k": "North Boundary Trail | #74"
  },
  {
-  "s": "cairn-pass-campground",
+  "s": "jasper-cairn-pass",
   "n": "Cairn Pass Campground",
-  "a": [],
+  "a": [
+   "#95"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "South Boundary Trail",
   "lat": 52.7073,
   "lon": -117.101387,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 2074,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "South Boundary Trail | #95"
  },
  {
-  "s": "cairn-river-campground",
+  "s": "jasper-cairn-river",
   "n": "Cairn River Campground",
-  "a": [],
+  "a": [
+   "#96"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "South Boundary Trail",
   "lat": 52.656552,
   "lon": -116.958931,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1673,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "South Boundary Trail | #96"
  },
  {
-  "s": "celestine-lake-campground",
+  "s": "jasper-celestine",
   "n": "Celestine Lake Campground",
-  "a": [],
+  "a": [
+   "#41"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Celestine Lake / North Boundary (Celestine Lake to Rock Lake)",
   "lat": 53.187833,
   "lon": -118.057538,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1273,
+  "rt": "reservation-required",
+  "sc": 6,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.8,
+  "k": "Celestine Lake / North Boundary (Celestine Lake to Rock Lake) | #41"
  },
  {
-  "s": "chown-creek-horse-campground",
-  "n": "Chown Creek Horse Campground",
-  "a": [],
+  "s": "jasper-chown-creek-hiker",
+  "n": "Chown Creek (Hiker) Campground",
+  "a": [
+   "#77"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary Trail",
+  "lat": 53.338864,
+  "lon": -119.264866,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": 1441,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.8,
+  "cl": true,
+  "k": "North Boundary Trail | #77"
+ },
+ {
+  "s": "jasper-chown-creek-horse",
+  "n": "Chown Creek Horse Campground",
+  "a": [
+   "#78"
+  ],
+  "p": "Jasper National Park",
+  "ps": "jasper-national-park",
+  "pv": "AB",
+  "r": "North Boundary",
   "lat": 53.34035,
   "lon": -119.26852,
-  "m": [],
+  "m": [
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "bearStorage": {
+    "s": "reported",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.6,
+  "cl": true,
+  "k": "North Boundary | #78"
  },
  {
-  "s": "clitheroe-campground",
+  "s": "jasper-clitheroe",
   "n": "Clitheroe Campground",
-  "a": [],
+  "a": [
+   "#44"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Tonquin Valley",
   "lat": 52.693793,
   "lon": -118.239991,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 16.9,
+  "e": 2080,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "cl": true,
+  "k": "Tonquin Valley | Eremite Valley | The Ramparts | Amethyst Lake | Astoria trailhead (Cavell Road) – currently closed | #44"
  },
  {
-  "s": "coronet-creek-campground",
+  "s": "jasper-coronet-creek",
   "n": "Coronet Creek Campground",
-  "a": [],
+  "a": [
+   "#14"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Maligne Lake (paddle)",
   "lat": 52.596254,
   "lon": -117.423182,
-  "m": [],
-  "d": null,
+  "m": [
+   "paddle"
+  ],
+  "d": 21.3,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.9,
+  "k": "Maligne Lake (paddle) | Maligne Lake launch | #14"
  },
  {
-  "s": "curator-campground",
+  "s": "jasper-curator",
   "n": "Curator Campground",
-  "a": [],
+  "a": [
+   "#30"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Skyline Trail",
   "lat": 52.786654,
   "lon": -117.857666,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 2070,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 1,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Skyline Trail | Curator Lake (1.2 km) | Big Shovel Pass | The Notch | Maligne Lake (Skyline south) trailhead | #30"
  },
  {
-  "s": "donaldson-creek-campground",
+  "s": "jasper-donaldson-creek",
   "n": "Donaldson Creek Campground",
-  "a": [],
+  "a": [
+   "#76"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary Trail",
   "lat": 53.37576,
   "lon": -119.218592,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1400,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "cl": true,
+  "k": "North Boundary Trail | #76"
  },
  {
-  "s": "evelyn-creek-campground",
+  "s": "jasper-evelyn-creek",
   "n": "Evelyn Creek Campground",
-  "a": [],
+  "a": [
+   "#27"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Skyline Trail",
   "lat": 52.734841,
   "lon": -117.703789,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 4.8,
+  "e": 1824,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "stream"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 1,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "k": "Skyline Trail | Maligne Lake (Skyline south) trailhead | #27"
  },
  {
-  "s": "fishermans-bay-campground",
-  "n": "Fisherman's Bay Campground",
-  "a": [],
+  "s": "jasper-fishermans-bay",
+  "n": "Fisherman’s Bay Campground",
+  "a": [
+   "#13"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Maligne Lake (paddle)",
   "lat": 52.653585,
   "lon": -117.503252,
-  "m": [],
-  "d": null,
+  "m": [
+   "paddle"
+  ],
+  "d": 13,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.9,
+  "k": "Maligne Lake (paddle) | Maligne Lake launch | #13"
  },
  {
-  "s": "four-point-campground",
+  "s": "jasper-four-point",
   "n": "Four Point Campground",
-  "a": [],
+  "a": [
+   "#16"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Brazeau Loop",
   "lat": 52.280509,
   "lon": -117.076678,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 13.9,
+  "e": 1935,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "reported",
+    "v": "river"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 2,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "k": "Brazeau Loop | Nigel Creek trailhead (Icefields Parkway) | #16"
  },
  {
-  "s": "hidden-cove-campground",
-  "n": "Hidden Cove Campground",
-  "a": [],
+  "s": "jasper-headwall",
+  "n": "Headwall Campground",
+  "a": [
+   "#36"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Fryatt Valley",
+  "lat": 52.5094,
+  "lon": -117.87691,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "reservation-required",
+  "sc": null,
+  "f": {
+   "bearStorage": {
+    "s": "reported",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Fryatt Valley | #36"
+ },
+ {
+  "s": "jasper-hidden-cove",
+  "n": "Hidden Cove Campground",
+  "a": [
+   "#12"
+  ],
+  "p": "Jasper National Park",
+  "ps": "jasper-national-park",
+  "pv": "AB",
+  "r": "Maligne Lake (paddle)",
   "lat": 52.702643,
   "lon": -117.613578,
-  "m": [],
-  "d": null,
+  "m": [
+   "paddle"
+  ],
+  "d": 4,
   "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "cookingShelter": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "reported"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.9,
+  "k": "Maligne Lake (paddle) | Maligne Lake launch | #12"
  },
  {
-  "s": "horseshoe-campground",
+  "s": "jasper-horseshoe",
   "n": "Horseshoe Campground",
-  "a": [],
+  "a": [
+   "#65"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Celestine Lake / North Boundary (Celestine Lake to Rock Lake)",
   "lat": 53.358356,
   "lon": -118.322994,
-  "m": [],
+  "m": [
+   "horse"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1367,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Celestine Lake / North Boundary (Celestine Lake to Rock Lake) | #65"
  },
  {
-  "s": "icefield-centre-rv-campground",
-  "n": "Icefield Centre RV Campground",
-  "a": [],
-  "p": "Jasper National Park",
-  "ps": "jasper-national-park",
-  "pv": "AB",
-  "lat": 52.220111,
-  "lon": -117.229392,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
-  "ph": 0,
-  "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
- },
- {
-  "s": "isaac-creek-campground",
+  "s": "jasper-isaac-creek",
   "n": "Isaac Creek Campground",
-  "a": [],
+  "a": [
+   "#98"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "South Boundary Trail",
   "lat": 52.55914,
   "lon": -116.902939,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1605,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "South Boundary Trail | #98"
  },
  {
-  "s": "jacques-lake-campground",
+  "s": "jasper-jacques-lake",
   "n": "Jacques Lake Campground",
-  "a": [],
+  "a": [
+   "#38"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Jacques Lake",
   "lat": 52.933288,
   "lon": -117.745791,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 12.2,
+  "e": 1495,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Jacques Lake | Jacques Lake trailhead (Maligne Lake Road, south end Medicine Lake) | #38"
  },
  {
-  "s": "john-john-campground",
-  "n": "John-John Campground",
-  "a": [],
+  "s": "jasper-john-john-creek",
+  "n": "John-John Creek Campground",
+  "a": [
+   "#22"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
-  "lat": 52.381779,
-  "lon": -117.118064,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "r": "Brazeau Loop",
+  "lat": 52.38177,
+  "lon": -117.11805,
+  "m": [
+   "hike"
+  ],
+  "d": 8.9,
+  "e": 2012,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "stream"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 1,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "k": "Brazeau Loop | Brazeau Lake Campground | #22"
  },
  {
-  "s": "jonas-cutoff-campground",
+  "s": "jasper-jonas-cutoff",
   "n": "Jonas Cutoff Campground",
-  "a": [],
+  "a": [
+   "#23"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Brazeau Loop",
   "lat": 52.395519,
   "lon": -117.207367,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 16.2,
+  "e": 2094,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "reported",
+    "v": true
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "stream"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 2,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "k": "Brazeau Loop | Brazeau Lake Campground | #23"
  },
  {
-  "s": "kane-meadows-campground",
+  "s": "jasper-kane-meadows",
   "n": "Kane Meadows Campground",
-  "a": [],
+  "a": [
+   "#60"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Athabasca Pass",
   "lat": 52.431402,
   "lon": -118.19709,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1602,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Athabasca Pass | #60"
  },
  {
-  "s": "la-grace-campground",
+  "s": "jasper-la-grace",
   "n": "La Grace Campground",
-  "a": [],
+  "a": [
+   "#94"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "South Boundary Trail",
   "lat": 52.763811,
   "lon": -117.199924,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1940,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "South Boundary Trail | #94"
  },
  {
-  "s": "little-heaven-campground",
+  "s": "jasper-little-heaven",
   "n": "Little Heaven Campground",
-  "a": [],
+  "a": [
+   "#84"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Little Heaven loop",
   "lat": 53.394459,
   "lon": -118.552859,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1720,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "cl": true,
+  "k": "Little Heaven loop | #84"
  },
  {
-  "s": "little-shovel-campground",
+  "s": "jasper-little-shovel",
   "n": "Little Shovel Campground",
-  "a": [],
+  "a": [
+   "#28"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Skyline Trail",
   "lat": 52.734759,
   "lon": -117.729999,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 8.3,
+  "e": 2233,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 1,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "k": "Skyline Trail | Little Shovel Pass | Maligne Lake views | Bald Hills | Maligne Lake (Skyline south) trailhead | #28"
  },
  {
-  "s": "lower-fryatt-campground",
+  "s": "jasper-lower-fryatt",
   "n": "Lower Fryatt Campground",
-  "a": [],
+  "a": [
+   "#34"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Fryatt Valley",
   "lat": 52.575515,
   "lon": -117.818935,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike",
+   "bike"
+  ],
+  "d": 11.6,
+  "e": 1280,
+  "rt": "reservation-required",
+  "sc": 6,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Fryatt Valley | Fryatt trailhead (Geraldine Road) | #34"
  },
  {
-  "s": "maccarib-campground",
+  "s": "jasper-maccarib",
   "n": "Maccarib Campground",
-  "a": [],
+  "a": [
+   "#47"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Tonquin Valley",
   "lat": 52.729901,
   "lon": -118.265273,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 19.6,
+  "e": 2012,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "cl": true,
+  "k": "Tonquin Valley | Portal Creek trailhead (Marmot Road) | #47"
  },
  {
-  "s": "mary-vaux-campground",
+  "s": "jasper-mary-vaux",
   "n": "Mary Vaux Campground",
-  "a": [],
+  "a": [
+   "#101"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Maligne Pass",
   "lat": 52.540564,
   "lon": -117.481051,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 2002,
+  "rt": "reservation-required",
+  "sc": 1,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   },
+   "groupSites": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Maligne Pass | #101"
  },
  {
-  "s": "mccready-horse-campground",
-  "n": "McCready - Horse Campground",
-  "a": [],
+  "s": "jasper-mccready-horse",
+  "n": "McCready Horse Campground",
+  "a": [
+   "#24"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Poboktan",
   "lat": 52.40428,
   "lon": -117.225091,
-  "m": [],
+  "m": [
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.5,
+  "k": "Poboktan | #24"
  },
  {
-  "s": "mccready-campground",
-  "n": "McCready Campground",
-  "a": [],
+  "s": "jasper-medicine-tent-hiker",
+  "n": "Medicine Tent (Hiker) Campground",
+  "a": [
+   "#92"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
-  "lat": 52.40428,
-  "lon": -117.225091,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
-  "ph": 0,
-  "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
- },
- {
-  "s": "medicine-tent-campground",
-  "n": "Medicine Tent Campground",
-  "a": [],
-  "p": "Jasper National Park",
-  "ps": "jasper-national-park",
-  "pv": "AB",
+  "r": "South Boundary Trail",
   "lat": 52.815949,
   "lon": -117.285035,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1721,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "South Boundary Trail | #92"
  },
  {
-  "s": "medicine-tent-horse-campground",
-  "n": "Medicine Tent Horse Campground",
-  "a": [],
+  "s": "jasper-medicine-tent-horse",
+  "n": "Medicine Tent (Horse) Campground",
+  "a": [
+   "#93"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "South Boundary Trail",
   "lat": 52.792288,
   "lon": -117.253056,
-  "m": [],
+  "m": [
+   "horse"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1773,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "not_available"
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "South Boundary Trail | #93"
  },
  {
-  "s": "middle-forks-campground",
+  "s": "jasper-middle-forks",
   "n": "Middle Forks Campground",
-  "a": [],
+  "a": [
+   "#58"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Athabasca Pass",
   "lat": 52.543372,
   "lon": -118.06743,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1362,
+  "rt": "reservation-required",
+  "sc": 2,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Athabasca Pass | #58"
  },
  {
-  "s": "minnow-lake-campground",
+  "s": "jasper-minnow-lake",
   "n": "Minnow Lake Campground",
-  "a": [],
+  "a": [
+   "#39"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Saturday Night Lake Loop",
   "lat": 52.889622,
   "lon": -118.221335,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1405,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Saturday Night Lake Loop | #39"
  },
  {
-  "s": "natural-arch-campground",
+  "s": "jasper-natural-arch",
   "n": "Natural Arch Campground",
-  "a": [],
+  "a": [
+   "#87"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Little Heaven loop",
   "lat": 53.418449,
   "lon": -118.864683,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1795,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "cl": true,
+  "k": "Little Heaven loop | #87"
  },
  {
-  "s": "oatmeal-campground",
+  "s": "jasper-oatmeal",
   "n": "Oatmeal Campground",
-  "a": [],
+  "a": [
+   "#73"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary Trail",
   "lat": 53.280368,
   "lon": -118.925763,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1768,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "cl": true,
+  "k": "North Boundary Trail | #73"
  },
  {
-  "s": "poboktan-campground",
+  "s": "jasper-poboktan",
   "n": "Poboktan Campground",
-  "a": [],
+  "a": [
+   "#26"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Poboktan / Jonas Pass",
   "lat": 52.468057,
   "lon": -117.350556,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1773,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Poboktan / Jonas Pass | #26"
  },
  {
-  "s": "portal-campground",
+  "s": "jasper-portal",
   "n": "Portal Campground",
-  "a": [],
+  "a": [
+   "#48"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Tonquin Valley",
   "lat": 52.733844,
   "lon": -118.159208,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 8.7,
+  "e": 1979,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "stream"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "cl": true,
+  "k": "Tonquin Valley | Portal Creek trailhead (Marmot Road) | #48"
  },
  {
-  "s": "rocky-forks-horse-campground",
-  "n": "Rocky Forks Horse Campground",
-  "a": [],
+  "s": "jasper-rocky-forks",
+  "n": "Rocky Forks Campground",
+  "a": [
+   "#90"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "South Boundary",
   "lat": 52.831009,
   "lon": -117.398894,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "bearStorage": {
+    "s": "reported",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.6,
+  "k": "South Boundary | #90"
  },
  {
-  "s": "saturday-night-lake-campground",
-  "n": "Saturday Night Lake Campground",
-  "a": [],
+  "s": "jasper-rocky-forks-horse",
+  "n": "Rocky Forks Horse Campground",
+  "a": [
+   "#91"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "South Boundary",
+  "lat": 52.8435,
+  "lon": -117.39455,
+  "m": [
+   "horse"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "reservation-required",
+  "sc": null,
+  "f": {
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "South Boundary | #91"
+ },
+ {
+  "s": "jasper-saturday-night-lake",
+  "n": "Saturday Night Lake Campground",
+  "a": [
+   "#40"
+  ],
+  "p": "Jasper National Park",
+  "ps": "jasper-national-park",
+  "pv": "AB",
+  "r": "Saturday Night Lake Loop",
   "lat": 52.892483,
   "lon": -118.179083,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1420,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Saturday Night Lake Loop | #40"
  },
  {
-  "s": "schaffer-campground",
+  "s": "jasper-schaffer",
   "n": "Schäffer Campground",
-  "a": [],
+  "a": [
+   "#102"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Maligne Pass",
   "lat": 52.604986,
   "lon": -117.574084,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1804,
+  "rt": "reservation-required",
+  "sc": 1,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   },
+   "groupSites": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Maligne Pass | #102"
  },
  {
-  "s": "scott-camp",
+  "s": "jasper-scott-camp",
   "n": "Scott Camp",
-  "a": [],
+  "a": [
+   "#59"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Athabasca Pass",
   "lat": 52.479613,
   "lon": -118.118809,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1405,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Athabasca Pass | #59"
  },
  {
-  "s": "second-geraldine-campground",
-  "n": "Second Geraldine Campground",
-  "a": [],
+  "s": "jasper-second-geraldine-lake",
+  "n": "Second Geraldine Lake Campground",
+  "a": [
+   "#37"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Geraldine Lakes",
   "lat": 52.587623,
   "lon": -117.944792,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1890,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Geraldine Lakes | #37"
  },
  {
-  "s": "seldom-inn-campground",
-  "n": "Seldom Inn Campground",
-  "a": [],
+  "s": "jasper-seldom-inn-hiker",
+  "n": "Seldom Inn (Hiker) Campground",
+  "a": [
+   "#63"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Celestine Lake / North Boundary (Celestine Lake to Rock Lake)",
   "lat": 53.28699,
   "lon": -118.258924,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1294,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Celestine Lake / North Boundary (Celestine Lake to Rock Lake) | #63"
  },
  {
-  "s": "seldom-inn-horse-campground",
+  "s": "jasper-seldom-inn-horse",
   "n": "Seldom Inn Horse Campground",
-  "a": [],
+  "a": [
+   "#64"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary",
   "lat": 53.299507,
   "lon": -118.281851,
-  "m": [],
+  "m": [
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.5,
+  "k": "North Boundary | #64"
  },
  {
-  "s": "shalebanks-campground",
+  "s": "jasper-shalebanks",
   "n": "Shalebanks Campground",
-  "a": [],
+  "a": [
+   "#62"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Celestine Lake / North Boundary (Celestine Lake to Rock Lake)",
   "lat": 53.239507,
   "lon": -118.198675,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1258,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Celestine Lake / North Boundary (Celestine Lake to Rock Lake) | #62"
  },
  {
-  "s": "signal-campground",
+  "s": "jasper-signal",
   "n": "Signal Campground",
-  "a": [],
+  "a": [
+   "#32"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Skyline Trail",
   "lat": 52.871567,
   "lon": -117.981452,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 2014,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 1,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Skyline Trail | Signal trailhead (Maligne Road km 8) | #32"
  },
  {
-  "s": "slide-creek-campground",
+  "s": "jasper-slide-creek",
   "n": "Slide Creek Campground",
-  "a": [],
+  "a": [
+   "#52"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
-  "lat": 53.072271,
-  "lon": -117.641557,
-  "m": [],
+  "r": "Fiddle River",
+  "lat": 53.065432,
+  "lon": -117.619489,
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1614,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Fiddle River | #52"
  },
  {
-  "s": "snowbowl-campground",
-  "n": "Snowbowl Campground",
-  "a": [],
+  "s": "jasper-slide-creek-horse",
+  "n": "Slide Creek Horse Campground",
+  "a": [
+   "#53"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Fiddle River",
+  "lat": 53.06543,
+  "lon": -117.61947,
+  "m": [
+   "horse"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "reservation-required",
+  "sc": null,
+  "f": {
+   "bearStorage": {
+    "s": "reported",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Fiddle River | #53"
+ },
+ {
+  "s": "jasper-snowbowl",
+  "n": "Snowbowl Campground",
+  "a": [
+   "#29"
+  ],
+  "p": "Jasper National Park",
+  "ps": "jasper-national-park",
+  "pv": "AB",
+  "r": "Skyline Trail",
   "lat": 52.746811,
   "lon": -117.77798,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 12.2,
+  "e": 2094,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "tentPads": {
+    "s": "confirmed",
+    "v": "mixed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "reported",
+    "v": "stream"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 2,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 1,
+  "k": "Skyline Trail | Maligne Lake (Skyline south) trailhead | #29"
  },
  {
-  "s": "southesk-campground",
+  "s": "jasper-southesk",
   "n": "Southesk Campground",
-  "a": [],
+  "a": [
+   "#97"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "South Boundary Trail",
   "lat": 52.65411,
   "lon": -116.858202,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1590,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "South Boundary Trail | #97"
  },
  {
-  "s": "southesk-river-campground",
-  "n": "Southesk River Campground",
-  "a": [],
-  "p": "Jasper National Park",
-  "ps": "jasper-national-park",
-  "pv": "AB",
-  "lat": 52.65411,
-  "lon": -116.858202,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
-  "ph": 0,
-  "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
- },
- {
-  "s": "spruce-tree-campground",
+  "s": "jasper-spruce-tree",
   "n": "Spruce Tree Campground",
-  "a": [],
+  "a": [
+   "#85"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary / Glacier Pass",
   "lat": 53.436321,
   "lon": -118.675531,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.5,
+  "cl": true,
+  "k": "North Boundary / Glacier Pass | #85"
  },
  {
-  "s": "surprise-point-campground",
+  "s": "jasper-surprise-point",
   "n": "Surprise Point Campground",
-  "a": [],
+  "a": [
+   "#45"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Tonquin Valley",
   "lat": 52.679622,
   "lon": -118.249212,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 19.1,
+  "e": 1978,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "cl": true,
+  "k": "Tonquin Valley | Eremite Valley | The Ramparts | Amethyst Lake | Astoria trailhead (Cavell Road) – currently closed | #45"
  },
  {
-  "s": "switchback-campground",
+  "s": "jasper-switchback",
   "n": "Switchback Campground",
-  "a": [],
+  "a": [
+   "#43"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Tonquin Valley",
   "lat": 52.678425,
   "lon": -118.201052,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 13.6,
+  "e": 2067,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "cl": true,
+  "k": "Tonquin Valley | Astoria trailhead (Cavell Road) – currently closed | #43"
  },
  {
-  "s": "tekarra-campground",
+  "s": "jasper-tekarra",
   "n": "Tekarra Campground",
-  "a": [],
+  "a": [
+   "#31"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Skyline Trail",
   "lat": 52.847329,
   "lon": -117.921049,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 2062,
+  "rt": "reservation-required",
+  "sc": 8,
+  "f": {
+   "tentPads": {
+    "s": "confirmed",
+    "v": "mixed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "reported",
+    "v": true
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "stream"
+   }
+  },
   "ph": 0,
-  "ex": 0,
+  "ex": 2,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "k": "Skyline Trail | #31"
  },
  {
-  "s": "three-slides-campground",
+  "s": "jasper-three-slides",
   "n": "Three Slides Campground",
-  "a": [],
+  "a": [
+   "#72"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary Trail",
   "lat": 53.283361,
   "lon": -118.795418,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1600,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "not_available"
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "cl": true,
+  "k": "North Boundary Trail | #72"
  },
  {
-  "s": "tie-camp",
+  "s": "jasper-tie-camp",
   "n": "Tie Camp",
-  "a": [],
+  "a": [
+   "#56"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Athabasca Pass",
   "lat": 52.601939,
   "lon": -118.035689,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1245,
+  "rt": "reservation-required",
+  "sc": 2,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Athabasca Pass | #56"
  },
  {
-  "s": "timothy-slide-campground",
-  "n": "Timothy Slide Campground",
-  "a": [],
+  "s": "jasper-timothy-slide-horse",
+  "n": "Timothy Slide Horse Campground",
+  "a": [
+   "#79"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary",
   "lat": 53.310338,
   "lon": -119.25621,
-  "m": [],
+  "m": [
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "bearStorage": {
+    "s": "reported",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.6,
+  "cl": true,
+  "k": "North Boundary | #79"
  },
  {
-  "s": "timothy-slides-horse-campground",
-  "n": "Timothy Slides Horse Campground",
-  "a": [],
-  "p": "Jasper National Park",
-  "ps": "jasper-national-park",
-  "pv": "AB",
-  "lat": 53.310338,
-  "lon": -119.25621,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
-  "ph": 0,
-  "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
- },
- {
-  "s": "trapper-creek-campground",
+  "s": "jasper-trapper-creek",
   "n": "Trapper Creek Campground",
-  "a": [],
+  "a": [
+   "#103"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Maligne Pass",
   "lat": 52.689404,
   "lon": -117.6238,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1724,
+  "rt": "reservation-required",
+  "sc": 1,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   },
+   "groupSites": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Maligne Pass | #103"
  },
  {
-  "s": "twintree-campground",
+  "s": "jasper-twintree",
   "n": "Twintree Campground",
-  "a": [],
+  "a": [
+   "#75"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary Trail",
   "lat": 53.406554,
   "lon": -119.144771,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1563,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "cl": true,
+  "k": "North Boundary Trail | #75"
  },
  {
-  "s": "utopia-campground",
+  "s": "jasper-utopia",
   "n": "Utopia Campground",
-  "a": [],
+  "a": [
+   "#51"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Fiddle River",
   "lat": 53.101011,
   "lon": -117.717383,
-  "m": [],
-  "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "m": [
+   "hike"
+  ],
+  "d": 6.5,
+  "e": 1444,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Fiddle River | Miette Hot Springs | #51"
  },
  {
-  "s": "watchtower-campground",
+  "s": "jasper-watchtower",
   "n": "Watchtower Campground",
-  "a": [],
+  "a": [
+   "#33"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Watchtower / Skyline",
   "lat": 52.811061,
   "lon": -117.81834,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "bearStorage": {
+    "s": "reported",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "other"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.6,
+  "k": "Watchtower / Skyline | #33"
  },
  {
-  "s": "waterfalls-campground",
+  "s": "jasper-waterfalls",
   "n": "Waterfalls Campground",
-  "a": [],
+  "a": [
+   "#25"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Poboktan / Jonas Pass",
   "lat": 52.446757,
   "lon": -117.302317,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1916,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "Poboktan / Jonas Pass | #25"
  },
  {
-  "s": "welbourne-campground",
-  "n": "Welbourne Campground",
-  "a": [],
+  "s": "jasper-welbourne-hiker",
+  "n": "Welbourne (Hiker) Campground",
+  "a": [
+   "#68"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary Trail",
   "lat": 53.339586,
   "lon": -118.495716,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1440,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "cl": true,
+  "k": "North Boundary Trail | #68"
  },
  {
-  "s": "welbourne-horse-campground",
+  "s": "jasper-welbourne-horse",
   "n": "Welbourne Horse Campground",
-  "a": [],
+  "a": [
+   "#69"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary",
   "lat": 53.340208,
   "lon": -118.491125,
-  "m": [],
+  "m": [
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "bearStorage": {
+    "s": "reported",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.6,
+  "cl": true,
+  "k": "North Boundary | #69"
  },
  {
-  "s": "whirlpool-campground",
+  "s": "jasper-whirlpool",
   "n": "Whirlpool Campground",
-  "a": [],
+  "a": [
+   "#55"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Athabasca Pass",
   "lat": 52.626991,
   "lon": -117.993464,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1241,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Athabasca Pass | #55"
  },
  {
-  "s": "whitehorse-campground",
+  "s": "jasper-whitehorse",
   "n": "Whitehorse Campground",
-  "a": [],
+  "a": [
+   "#54"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Fiddle River",
   "lat": 53.039395,
   "lon": -117.559815,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1789,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.7,
+  "k": "Fiddle River | #54"
  },
  {
-  "s": "willow-creek-campground",
-  "n": "Willow Creek Campground",
-  "a": [],
+  "s": "jasper-willow-creek-hiker",
+  "n": "Willow Creek (Hiker) Campground",
+  "a": [
+   "#66"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Celestine Lake / North Boundary (Celestine Lake to Rock Lake)",
   "lat": 53.373355,
   "lon": -118.343625,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1360,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "cl": true,
+  "k": "Celestine Lake / North Boundary (Celestine Lake to Rock Lake) | #66"
  },
  {
-  "s": "wolverine-north-campground",
-  "n": "Wolverine North Campground",
-  "a": [],
+  "s": "jasper-willow-creek-horse",
+  "n": "Willow Creek Horse Campground",
+  "a": [
+   "#67"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "North Boundary",
+  "lat": 53.3402,
+  "lon": -118.4911,
+  "m": [
+   "horse"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "reservation-required",
+  "sc": null,
+  "f": {
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "cl": true,
+  "k": "North Boundary | #67"
+ },
+ {
+  "s": "jasper-wolverine-north",
+  "n": "Wolverine North Campground",
+  "a": [
+   "#80"
+  ],
+  "p": "Jasper National Park",
+  "ps": "jasper-national-park",
+  "pv": "AB",
+  "r": "North Boundary Trail",
   "lat": 53.2572,
   "lon": -119.19712,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
-  "e": null,
-  "rt": "unknown",
-  "sc": null,
-  "f": {},
+  "e": 1525,
+  "rt": "reservation-required",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "bear-poles"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firePits": {
+    "s": "reported",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.8,
+  "k": "North Boundary Trail | #80"
  },
  {
-  "s": "wolverine-south-horse-campground",
+  "s": "jasper-wolverine-south-horse",
   "n": "Wolverine South Horse Campground",
-  "a": [],
+  "a": [
+   "#18"
+  ],
   "p": "Jasper National Park",
   "ps": "jasper-national-park",
   "pv": "AB",
+  "r": "Brazeau",
   "lat": 52.327847,
   "lon": -117.027602,
-  "m": [],
+  "m": [
+   "horse"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "bearStorage": {
+    "s": "reported",
+    "v": [
+     "hanging-cables"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.6,
+  "k": "Brazeau | #18"
  },
  {
   "s": "lakeland-blackett-east-island",
@@ -4488,193 +8507,571 @@
   "k": "Kananaskis Country – Spray Valley | Rummel Lake | Rummel Pass | Mount Galatea | Rummel Lake trailhead near Mount Engadine Lodge (Smith-Dorrien/Spray Trail, Hwy 742)"
  },
  {
-  "s": "alderson-lake-campground",
+  "s": "waterton-alderson-lake",
   "n": "Alderson Lake Campground",
   "a": [],
   "p": "Waterton Lakes National Park",
   "ps": "waterton-lakes-national-park",
   "pv": "AB",
+  "r": "Waterton Lakes",
   "lat": 49.031965,
   "lon": -113.97315,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "tentPadSize": {
+    "s": "confirmed",
+    "v": "2.7 m x 2.7 m"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.8,
+  "k": "Waterton Lakes | Cameron Falls (Waterton townsite)"
  },
  {
-  "s": "bertha-bay-campground",
+  "s": "waterton-bertha-bay",
   "n": "Bertha Bay Campground",
   "a": [],
   "p": "Waterton Lakes National Park",
   "ps": "waterton-lakes-national-park",
   "pv": "AB",
+  "r": "Waterton Lakes",
   "lat": 49.028566,
   "lon": -113.910538,
-  "m": [],
+  "m": [
+   "hike",
+   "boat",
+   "paddle"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "tentPadSize": {
+    "s": "confirmed",
+    "v": "2.7 m x 2.7 m"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.8,
+  "k": "Waterton Lakes | Bertha trailhead (townsite)"
  },
  {
-  "s": "bertha-lake-campground",
+  "s": "waterton-bertha-lake",
   "n": "Bertha Lake Campground",
   "a": [],
   "p": "Waterton Lakes National Park",
   "ps": "waterton-lakes-national-park",
   "pv": "AB",
+  "r": "Waterton Lakes",
   "lat": 49.030901,
   "lon": -113.936859,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike"
+  ],
+  "d": 5.2,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "tentPadSize": {
+    "s": "confirmed",
+    "v": "2.7 m x 2.7 m"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.9,
+  "k": "Waterton Lakes | Bertha trailhead (Evergreen Ave, Waterton townsite)"
  },
  {
-  "s": "boundary-bay-campground",
+  "s": "waterton-boundary-bay",
   "n": "Boundary Bay Campground",
   "a": [],
   "p": "Waterton Lakes National Park",
   "ps": "waterton-lakes-national-park",
   "pv": "AB",
+  "r": "Waterton Lakes",
   "lat": 48.998798,
   "lon": -113.906781,
-  "m": [],
+  "m": [
+   "hike",
+   "boat",
+   "paddle"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "tentPadSize": {
+    "s": "confirmed",
+    "v": "2.7 m x 2.7 m"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.8,
+  "k": "Waterton Lakes | Bertha trailhead (townsite)"
  },
  {
-  "s": "crandell-lake-campground",
+  "s": "waterton-crandell-lake",
   "n": "Crandell Lake Campground",
   "a": [],
   "p": "Waterton Lakes National Park",
   "ps": "waterton-lakes-national-park",
   "pv": "AB",
+  "r": "Waterton Lakes",
   "lat": 49.088899,
   "lon": -113.96729,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike"
+  ],
+  "d": 1.8,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "tentPadSize": {
+    "s": "confirmed",
+    "v": "2.7 m x 2.7 m"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.9,
+  "k": "Waterton Lakes | Crandell Lake trailhead (Akamina Parkway)"
  },
  {
-  "s": "goat-lake-campground",
+  "s": "waterton-goat-lake",
   "n": "Goat Lake Campground",
   "a": [],
   "p": "Waterton Lakes National Park",
   "ps": "waterton-lakes-national-park",
   "pv": "AB",
+  "r": "Waterton Lakes",
   "lat": 49.164553,
   "lon": -114.091364,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike"
+  ],
+  "d": 7,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "tentPadSize": {
+    "s": "confirmed",
+    "v": "2.7 m x 2.7 m"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.9,
+  "k": "Waterton Lakes | Red Rock Canyon (via Snowshoe trail)"
  },
  {
-  "s": "lone-lake-campground",
+  "s": "waterton-lone-lake",
   "n": "Lone Lake Campground",
   "a": [],
   "p": "Waterton Lakes National Park",
   "ps": "waterton-lakes-national-park",
   "pv": "AB",
+  "r": "Waterton Lakes",
   "lat": 49.089782,
   "lon": -114.130747,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike",
+   "horse"
+  ],
+  "d": 14,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "tentPadSize": {
+    "s": "confirmed",
+    "v": "2.7 m x 2.7 m"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.9,
+  "k": "Waterton Lakes | Red Rock Canyon (Blakiston Valley)"
  },
  {
-  "s": "snowshoe-campground",
+  "s": "waterton-snowshoe",
   "n": "Snowshoe Campground",
   "a": [],
   "p": "Waterton Lakes National Park",
   "ps": "waterton-lakes-national-park",
   "pv": "AB",
+  "r": "Waterton Lakes",
   "lat": 49.144648,
   "lon": -114.124005,
-  "m": [],
-  "d": null,
+  "m": [
+   "hike",
+   "horse"
+  ],
+  "d": 8.2,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "tentPadSize": {
+    "s": "confirmed",
+    "v": "2.7 m x 2.7 m"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "stream"
+   },
+   "shelterHut": {
+    "s": "reported"
+   }
+  },
   "ph": 0,
   "ex": 0,
   "lk": false,
-  "c": 0.1,
-  "k": ""
+  "c": 0.9,
+  "k": "Waterton Lakes | Red Rock Canyon upper parking lot"
  },
  {
-  "s": "waterton-lakes-twin-lakes-campground",
+  "s": "waterton-twin-lakes",
   "n": "Twin Lakes Campground",
   "a": [],
   "p": "Waterton Lakes National Park",
   "ps": "waterton-lakes-national-park",
   "pv": "AB",
+  "r": "Waterton Lakes",
   "lat": 49.134643,
   "lon": -114.154825,
-  "m": [],
+  "m": [
+   "hike"
+  ],
   "d": null,
   "e": null,
-  "rt": "unknown",
+  "rt": "reservation-required",
   "sc": null,
-  "f": {},
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "tentPadSize": {
+    "s": "confirmed",
+    "v": "2.7 m x 2.7 m"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-lockers"
+    ]
+   },
+   "cookingArea": {
+    "s": "confirmed",
+    "v": "communal"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "not_available",
+    "v": "none"
+   },
+   "firesNormallyAllowed": {
+    "s": "confirmed",
+    "v": false
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "pit-privy"
+   },
+   "water": {
+    "s": "confirmed",
+    "v": "lake"
+   }
+  },
   "ph": 0,
   "ex": 0,
-  "lk": false,
-  "c": 0.1,
-  "k": ""
+  "lk": true,
+  "c": 0.8,
+  "k": "Waterton Lakes | Red Rock Canyon"
  },
  {
   "s": "whitehorse-fiddle",

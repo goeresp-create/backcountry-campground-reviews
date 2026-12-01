@@ -233,17 +233,6 @@
    "officialUrl": "https://parks.canada.ca/pn-np/ab/jasper/activ/arrierepays-backcountry"
   },
   {
-   "name": "Icefield Centre RV",
-   "code": null,
-   "park": "Jasper National Park",
-   "province": "AB",
-   "lat": 52.220111,
-   "lon": -117.229392,
-   "sourceUrl": "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Facilities_Installations_Point_OpenData/FeatureServer/0/527",
-   "layer": "pc-facilities",
-   "officialUrl": "https://parks.canada.ca/pn-np/ab/jasper/activ/arrierepays-backcountry"
-  },
-  {
    "name": "Spruce Tree",
    "code": null,
    "park": "Jasper National Park",

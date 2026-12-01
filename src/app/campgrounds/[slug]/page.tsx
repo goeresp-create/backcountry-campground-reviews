@@ -170,6 +170,13 @@ export default async function CampgroundPage({ params }: PageProps<"/campgrounds
         </div>
       </section>
 
+      {c.status === "closed" ? (
+        <div className="border-b border-rust-600/30 bg-rust-100">
+          <p className="mx-auto max-w-6xl px-4 py-3 text-sm text-rust-600 sm:px-6">
+            <strong className="font-medium">Reported closed</strong> by {c.manager || "the managing agency"} when this page was compiled ({c.checkedAt}). Check the official site for current status.
+          </p>
+        </div>
+      ) : null}
       {c.notes ? (
         <div className="border-b border-ochre-500/30 bg-ochre-100">
           <p className="mx-auto max-w-6xl px-4 py-3 text-sm text-stone-700 sm:px-6">

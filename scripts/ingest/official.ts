@@ -120,7 +120,7 @@ const cleanName = (s: string) =>
 /** "Paradise Valley Campground (PA10)" → "PA10" */
 const codeInName = (s: string) => s.match(/\(([A-Z]{1,3}\d{1,3})\)\s*$/i)?.[1] ?? null;
 /** Huts, shelters and cabins are not campgrounds (separate reservations, different product). */
-const notCampground = (s: string) => /shelter|\bhut\b|cabin|lodge|closed/i.test(s);
+const notCampground = (s: string) => /shelter|\bhut\b|cabin|lodge|closed|\bRV\b/i.test(s);
 
 function parksCanada(): OfficialPoint[] {
   const bounds = readJson(path.join(RAW, "parks-canada/pc_np_boundaries_ab_bc.geojson")).features as any[];

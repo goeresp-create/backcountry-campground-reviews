@@ -17,9 +17,41 @@
   "province": "AB",
   "parkType": "national",
   "manager": "Parks Canada",
-  "campgroundCount": 53,
+  "campgroundCount": 52,
   "withPhotos": 0,
-  "regions": []
+  "regions": [
+   "Bryant Creek",
+   "Lake Minnewanka",
+   "Johnston Creek / Sawback",
+   "Skoki",
+   "Egypt Lake / Redearth",
+   "Upper Spray",
+   "Cascade Valley",
+   "Bow River (river access only)",
+   "Bryant Creek / Brewster Creek",
+   "Icefields Parkway / Castleguard",
+   "Egypt Lake / Sunshine",
+   "Cascade / Elk Lake",
+   "Icefields Parkway / North Molar Pass",
+   "Icefields Parkway / Howse River",
+   "Sunshine Meadows",
+   "Icefields Parkway / Dolomite Pass",
+   "Redearth Creek",
+   "Icefields Parkway / Molar Pass",
+   "Icefields Parkway / Mosquito Creek",
+   "Forty Mile Creek",
+   "Spray River",
+   "Forty Mile Creek / Sawback",
+   "Mystic Valley / Sawback",
+   "Icefields Parkway / Sunset Pass",
+   "Moraine Lake / Paradise Valley",
+   "Skoki / Red Deer River",
+   "Redearth Creek / Shadow Lake",
+   "Siffleur Valley",
+   "Bow Valley / Taylor Lake",
+   "Bow Valley / Twin Lakes",
+   "Skoki / Baker Creek"
+  ]
  },
  {
   "slug": "bow-valley-provincial-park",
@@ -165,6 +197,18 @@
   ]
  },
  {
+  "slug": "elk-island-national-park",
+  "name": "Elk Island National Park",
+  "province": "AB",
+  "parkType": "national",
+  "manager": "Parks Canada",
+  "campgroundCount": 1,
+  "withPhotos": 0,
+  "regions": [
+   "Elk Island (Tawayik / Shirley Lake)"
+  ]
+ },
+ {
   "slug": "elk-lakes-provincial-park",
   "name": "Elk Lakes Provincial Park",
   "province": "BC",
@@ -261,9 +305,34 @@
   "province": "AB",
   "parkType": "national",
   "manager": "Parks Canada",
-  "campgroundCount": 84,
+  "campgroundCount": 87,
   "withPhotos": 0,
-  "regions": []
+  "regions": [
+   "North Boundary Trail",
+   "North Boundary",
+   "Tonquin Valley",
+   "Little Heaven loop",
+   "South Boundary Trail",
+   "Chaba / Fortress Lake trail",
+   "Athabasca River (Athabasca Island)",
+   "Athabasca Pass",
+   "Maligne Pass",
+   "Brazeau Loop",
+   "Brazeau",
+   "Fryatt Valley",
+   "Celestine Lake / North Boundary (Celestine Lake to Rock Lake)",
+   "Maligne Lake (paddle)",
+   "Skyline Trail",
+   "Jacques Lake",
+   "Poboktan",
+   "Saturday Night Lake Loop",
+   "Poboktan / Jonas Pass",
+   "South Boundary",
+   "Geraldine Lakes",
+   "Fiddle River",
+   "North Boundary / Glacier Pass",
+   "Watchtower / Skyline"
+  ]
  },
  {
   "slug": "joffre-lakes-provincial-park",
@@ -475,7 +544,9 @@
   "manager": "Parks Canada",
   "campgroundCount": 9,
   "withPhotos": 0,
-  "regions": []
+  "regions": [
+   "Waterton Lakes"
+  ]
  },
  {
   "slug": "wells-gray-provincial-park",

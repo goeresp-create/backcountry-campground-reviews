@@ -96,6 +96,15 @@ function inCanadaWest(lat: number | null, lon: number | null) {
   return lat !== null && lon !== null && lat > 48 && lat < 60.1 && lon > -139.5 && lon < -109.9;
 }
 
+/** Research notes mix visitor-relevant info with internal method notes; only the former are shown publicly. */
+const INTERNAL = /schema|enum|\bUTM\b|WGS ?84|convert|grid reference|OSM (node|way)|overpass|nominatim|coordinate|coordSource|confidence|geocod|unnamed .*node|bbox|mirror|spot-check|this record|research(er)?\b|agent/i;
+function splitNotes(text: string): { notes?: string; researchNotes?: string } {
+  const sentences = text.replace(/\s+/g, " ").trim().split(/(?<=[.!?])\s+(?=[A-Z(])/).filter(Boolean);
+  const pub = sentences.filter((x) => !INTERNAL.test(x));
+  const internal = sentences.filter((x) => INTERNAL.test(x));
+  return { notes: pub.join(" ") || undefined, researchNotes: internal.join(" ") || undefined };
+}
+
 function normalize(r: Raw, workstream: string, checkedAt: string): Campground | null {
   if (!r || typeof r.name !== "string" || !r.name.trim()) return null;
   const province = r.province === "BC" || r.province === "AB" ? r.province : null;
@@ -194,7 +203,8 @@ function normalize(r: Raw, workstream: string, checkedAt: string): Campground | 
     tripReports,
     nearby: Array.isArray(r.nearby) ? r.nearby.filter((x: unknown) => typeof x === "string") : [],
     sources,
-    notes: typeof r.notes === "string" && r.notes.trim() ? r.notes.trim() : undefined,
+    ...splitNotes(typeof r.notes === "string" ? r.notes : ""),
+    status: r.status === "closed" || r.status === "open" ? r.status : /\bclosed\b/i.test(String(r.status ?? "")) ? "closed" : undefined,
     photos: [],
     completeness: 0,
     indexable: false,
@@ -354,7 +364,7 @@ function applyOfficial(merged: Campground[]) {
     const pk = parkKey(p.park);
     const candidates = merged.filter((c) => c.province === p.province && parkKey(c.park) === pk);
     const pt = { lat: p.lat, lon: p.lon } as Campground;
-    let c =
+    const c =
       (p.code && candidates.find((x) => x.officialCode && x.officialCode.toLowerCase() === p.code.toLowerCase())) ||
       candidates.find((x) => nameMatches(x, p.name) && (x.lat === null || distKm(x, pt) < 3)) ||
       candidates.find((x) => nameMatches(x, p.name) && x.lat === null);
@@ -370,6 +380,13 @@ function applyOfficial(merged: Campground[]) {
       if (!c.officialCode && p.code) c.officialCode = p.code;
       if (!c.officialUrl && p.officialUrl) c.officialUrl = p.officialUrl;
       if (!c.sources.some((s) => s.url === ref.url)) c.sources.push(ref);
+      continue;
+    }
+    // A second official point at (nearly) the same position as an existing campground is the same place
+    // under a different label (the two Parks Canada layers name things differently) — don't duplicate it.
+    const near = [...candidates, ...added_].find((x) => x.lat !== null && distKm(x, pt) < 0.3);
+    if (near) {
+      conflicts.push({ type: "official-point-near-existing", slug: near.slug, officialName: p.name, source: p.sourceUrl });
       continue;
     }
     // Same-name duplicates inside the official data itself
@@ -515,24 +532,6 @@ function main() {
     console.log(`  ${f}: ${n} records`);
   }
 
-  // Manual overrides: shallow-merge by slug
-  if (fs.existsSync(MANUAL)) {
-    for (const f of fs.readdirSync(MANUAL).filter((x) => x.endsWith(".json"))) {
-      const j = readJson(path.join(MANUAL, f));
-      for (const o of j?.overrides ?? []) {
-        const c = all.find((x) => x.slug === o.slug);
-        if (!c) continue;
-        if (o.exclude) {
-          all.splice(all.indexOf(c), 1);
-          conflicts.push({ type: "excluded", slug: o.slug, reason: o.reason });
-          continue;
-        }
-        Object.assign(c, o.set ?? {});
-        for (const [k, v] of Object.entries(o.facts ?? {})) c.facts[k as FactKey] = normFact(v);
-      }
-    }
-  }
-
   // Deduplicate: same official code within a park, or same normalized name in same park,
   // or same normalized name within 1 km.
   const merged: Campground[] = [];
@@ -549,6 +548,25 @@ function main() {
 
   applyOfficial(merged);
   canonicalizeParks(merged);
+
+  // Manual overrides: shallow-merge by slug
+  if (fs.existsSync(MANUAL)) {
+    for (const f of fs.readdirSync(MANUAL).filter((x) => x.endsWith(".json"))) {
+      const j = readJson(path.join(MANUAL, f));
+      for (const o of j?.overrides ?? []) {
+        const c = merged.find((x) => x.slug === o.slug);
+        if (!c) continue;
+        if (o.exclude) {
+          merged.splice(merged.indexOf(c), 1);
+          conflicts.push({ type: "excluded", slug: o.slug, reason: o.reason });
+          continue;
+        }
+        Object.assign(c, o.set ?? {});
+        for (const [k, v] of Object.entries(o.facts ?? {})) c.facts[k as FactKey] = normFact(v);
+      }
+    }
+  }
+
 
   // Unique slugs
   const seen = new Map<string, number>();
@@ -661,6 +679,7 @@ function main() {
       ex: c.experience.length + c.tripReports.length,
       lk: c.lakeside,
       c: c.completeness,
+      cl: c.status === "closed" || undefined,
       k: [c.region, ...c.nearby, ...c.access.routes.map((r) => r.trailhead), c.officialCode].filter(Boolean).join(" | "),
     };
   });

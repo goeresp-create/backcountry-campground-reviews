@@ -15,7 +15,7 @@ function load<T>(file: string, fallback: T): T {
 
 let _cgs: Campground[] | null = null;
 export function getCampgrounds(): Campground[] {
-  if (!_cgs) _cgs = load<Campground[]>("campgrounds.json", []);
+  if (!_cgs || process.env.NODE_ENV === "development") _cgs = load<Campground[]>("campgrounds.json", []);
   return _cgs;
 }
 

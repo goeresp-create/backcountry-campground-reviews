@@ -57,6 +57,10 @@ const VALUE_LABEL: Record<string, string> = {
   spring: "Spring",
   seasonal: "Seasonal source",
   ocean: "Ocean (not drinkable)",
+  "treated-well": "Treated well water",
+  other: "Other (see note)",
+  "food-cache": "Food cache",
+  "bear-boxes": "Food lockers",
 };
 
 export function humanize(v: unknown): string {
@@ -74,7 +78,7 @@ export function humanize(v: unknown): string {
 export function factSummary(f: Fact | undefined): string {
   if (!f || f.status === "unknown") return "Unknown";
   if (f.status === "not_available") return f.value !== undefined && f.value !== false ? humanize(f.value) : "None";
-  if (f.value === undefined) return STATUS_LABEL[f.status];
+  if (f.value === undefined) return f.status === "conflicting" ? STATUS_LABEL[f.status] : "Present";
   return humanize(f.value);
 }
 

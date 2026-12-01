@@ -1,119 +1,120 @@
 {
- "generatedAt": "2026-12-01T21:02:18.401Z",
- "total": 457,
+ "generatedAt": "2026-12-01T21:05:49.756Z",
+ "total": 460,
  "byProvince": {
-  "AB": 189,
+  "AB": 192,
   "BC": 268
  },
- "withCoordinates": 422,
- "withHighConfidenceCoordinates": 266,
+ "withCoordinates": 425,
+ "withHighConfidenceCoordinates": 264,
  "withoutCoordinates": 35,
- "indexable": 280,
+ "indexable": 428,
  "withPhotos": 0,
- "withoutPhotos": 457,
+ "withoutPhotos": 460,
  "missingPhotoByCategory": {
-  "general": 457,
-  "tent-pads": 457,
-  "food-storage": 457,
-  "cooking-area": 457,
-  "fire": 457,
-  "toilet": 457,
-  "water": 457,
-  "layout": 457,
-  "shelter": 457
+  "general": 460,
+  "tent-pads": 460,
+  "food-storage": 460,
+  "cooking-area": 460,
+  "fire": 460,
+  "toilet": 460,
+  "water": 460,
+  "layout": 460,
+  "shelter": 460
  },
  "photosTotal": 0,
  "photoMatched": 0,
- "withSiteCount": 182,
+ "withSiteCount": 306,
  "facts": {
   "tentPads": {
-   "known": 92,
-   "confirmed": 41,
+   "known": 154,
+   "confirmed": 103,
    "conflicting": 0
   },
   "tentPadSize": {
-   "known": 19,
-   "confirmed": 19,
+   "known": 28,
+   "confirmed": 28,
    "conflicting": 0
   },
   "bearStorage": {
-   "known": 211,
-   "confirmed": 167,
+   "known": 350,
+   "confirmed": 293,
    "conflicting": 5
   },
   "cookingArea": {
-   "known": 35,
-   "confirmed": 21,
+   "known": 183,
+   "confirmed": 167,
    "conflicting": 0
   },
   "cookingShelter": {
-   "known": 16,
-   "confirmed": 10,
+   "known": 17,
+   "confirmed": 11,
    "conflicting": 0
   },
   "picnicTables": {
-   "known": 43,
-   "confirmed": 29,
+   "known": 55,
+   "confirmed": 39,
    "conflicting": 0
   },
   "firePits": {
-   "known": 218,
-   "confirmed": 217,
+   "known": 326,
+   "confirmed": 247,
    "conflicting": 0
   },
   "firesNormallyAllowed": {
-   "known": 265,
-   "confirmed": 258,
+   "known": 371,
+   "confirmed": 364,
    "conflicting": 7
   },
   "firewoodSupplied": {
-   "known": 76,
-   "confirmed": 76,
+   "known": 78,
+   "confirmed": 77,
    "conflicting": 0
   },
   "toilets": {
-   "known": 279,
-   "confirmed": 251,
+   "known": 427,
+   "confirmed": 399,
    "conflicting": 1
   },
   "water": {
-   "known": 254,
-   "confirmed": 190,
+   "known": 355,
+   "confirmed": 288,
    "conflicting": 0
   },
   "groupSites": {
-   "known": 60,
-   "confirmed": 59,
+   "known": 65,
+   "confirmed": 63,
    "conflicting": 0
   },
   "shelterHut": {
-   "known": 27,
-   "confirmed": 23,
+   "known": 30,
+   "confirmed": 25,
    "conflicting": 0
   }
  },
- "withFoodStorage": 211,
- "withTentPads": 92,
- "withCooking": 61,
- "withFire": 267,
- "withToilets": 279,
- "withWater": 254,
- "withBookingLink": 285,
- "withOfficialUrl": 456,
- "withExperiences": 62,
- "withTripReports": 64,
- "deepProfiles": 224,
- "avgCompleteness": 0.48,
- "conflicts": 1,
+ "withFoodStorage": 350,
+ "withTentPads": 154,
+ "withCooking": 209,
+ "withFire": 376,
+ "withToilets": 427,
+ "withWater": 355,
+ "withBookingLink": 433,
+ "withOfficialUrl": 459,
+ "withExperiences": 69,
+ "withTripReports": 78,
+ "deepProfiles": 81,
+ "richFacilityProfiles": 367,
+ "avgCompleteness": 0.7,
+ "conflicts": 9,
  "mergedDuplicates": 0,
  "byPark": [
   {
    "park": "Jasper National Park",
    "slug": "jasper-national-park",
    "province": "AB",
-   "campgrounds": 84,
+   "campgrounds": 87,
    "withPhotos": 0,
-   "avgCompleteness": 0.1
+   "avgCompleteness": 0.76
   },
   {
    "park": "Bowron Lake Park",
@@ -127,9 +128,9 @@
    "park": "Banff National Park",
    "slug": "banff-national-park",
    "province": "AB",
-   "campgrounds": 53,
+   "campgrounds": 52,
    "withPhotos": 0,
-   "avgCompleteness": 0.1
+   "avgCompleteness": 0.81
   },
   {
    "park": "Wells Gray Provincial Park",
@@ -225,7 +226,7 @@
    "province": "AB",
    "campgrounds": 9,
    "withPhotos": 0,
-   "avgCompleteness": 0.1
+   "avgCompleteness": 0.86
   },
   {
    "park": "Desolation Sound Marine Park",
@@ -396,6 +397,14 @@
    "avgCompleteness": 0.35
   },
   {
+   "park": "Elk Island National Park",
+   "slug": "elk-island-national-park",
+   "province": "AB",
+   "campgrounds": 1,
+   "withPhotos": 0,
+   "avgCompleteness": 0.8
+  },
+  {
    "park": "Whitney Lakes Provincial Park",
    "slug": "whitney-lakes-provincial-park",
    "province": "AB",
@@ -437,6 +446,7 @@
   }
  ],
  "workstreams": [
+  "ab-national.json",
   "ab-provincial.json",
   "bc-national.json",
   "bc-provincial-coast.json",

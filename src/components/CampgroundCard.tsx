@@ -42,6 +42,7 @@ export function CampgroundCard({ e }: { e: CampgroundIndexEntry }) {
           {e.p} · {e.pv}
         </p>
         <h3 className="mt-0.5 font-display text-lg leading-snug text-forest-900 group-hover:underline">{e.n}</h3>
+        {e.cl ? <p className="mt-1 inline-block bg-rust-100 px-1.5 py-0.5 text-[11px] font-medium uppercase tracking-wide text-rust-600">Reported closed</p> : null}
         <p className="mt-0.5 text-xs text-stone-500">{e.m.map((m) => ACCESS_LABEL[m]).join(" · ") || "Access type unknown"}</p>
         <div className="mt-2">
           <MiniFacts e={e} />

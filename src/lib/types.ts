@@ -120,6 +120,10 @@ export interface Campground {
   nearby: string[];
   sources: SourceRef[];
   notes?: string;
+  /** Internal methodology notes (admin only, not displayed publicly). */
+  researchNotes?: string;
+  /** Operational status reported by the managing agency at research time (not live). */
+  status?: "open" | "closed" | "unknown";
   photos: Photo[];
   /** 0..1 share of key facts that are confirmed/reported */
   completeness: number;
@@ -152,6 +156,7 @@ export interface CampgroundIndexEntry {
   ex: number; // firsthand experiences count
   lk: boolean; // lakeside
   c: number; // completeness
+  cl?: boolean; // reported closed at research time
   k: string; // extra search keywords (region, trailheads, nearby features)
 }
 

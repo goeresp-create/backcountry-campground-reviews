@@ -1,7 +1,86 @@
 [
  {
-  "type": "slug-collision",
-  "slug": "twin-lakes-campground",
-  "renamedTo": "waterton-lakes-twin-lakes-campground"
+  "type": "coordinates",
+  "slug": "jasper-big-bend",
+  "a": [
+   52.47694,
+   -117.65147,
+   "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/sugg-sentiers_trip-ideas/chaba"
+  ],
+  "b": [
+   52.484395,
+   -117.656818,
+   "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Facilities_Installations_Point_OpenData/FeatureServer/0/524"
+  ],
+  "km": 0.9,
+  "resolution": "official open data preferred"
+ },
+ {
+  "type": "official-point-near-existing",
+  "slug": "jasper-john-john-creek",
+  "officialName": "John-John",
+  "source": "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Facilities_Installations_Point_OpenData/FeatureServer/0/865"
+ },
+ {
+  "type": "coordinates",
+  "slug": "jasper-rocky-forks",
+  "a": [
+   52.84354,
+   -117.39369,
+   "https://pcweb2.azureedge.net/-/media/pn-np/ab/jasper/WET4/pdf/visit/depliants-brochures/ete-summer/Backcountry-Guide-ENG-2019.pdf"
+  ],
+  "b": [
+   52.831009,
+   -117.398894,
+   "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Facilities_Installations_Point_OpenData/FeatureServer/0/693"
+  ],
+  "km": 1.44,
+  "resolution": "official open data preferred"
+ },
+ {
+  "type": "official-point-near-existing",
+  "slug": "jasper-southesk",
+  "officialName": "Southesk River",
+  "source": "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Facilities_Installations_Point_OpenData/FeatureServer/0/584"
+ },
+ {
+  "type": "official-point-near-existing",
+  "slug": "jasper-timothy-slide-horse",
+  "officialName": "Timothy Slides Horse",
+  "source": "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Facilities_Installations_Point_OpenData/FeatureServer/0/795"
+ },
+ {
+  "type": "official-point-near-existing",
+  "slug": "banff-bow-river",
+  "officialName": "Bow River Canoe",
+  "source": "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Facilities_Installations_Point_OpenData/FeatureServer/0/179"
+ },
+ {
+  "type": "official-point-near-existing",
+  "slug": "jasper-willow-creek-hiker",
+  "officialName": "Willow Creek Horse",
+  "source": "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Facilities_Installations_Point_OpenData/FeatureServer/0/807"
+ },
+ {
+  "type": "official-point-near-existing",
+  "slug": "jasper-mccready-horse",
+  "officialName": "McCready",
+  "source": "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Accommodation_Hebergement_APCA_OpenOuvert/FeatureServer/0/5817"
+ },
+ {
+  "type": "coordinates",
+  "slug": "jasper-slide-creek",
+  "a": [
+   53.072271,
+   -117.641557,
+   "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Facilities_Installations_Point_OpenData/FeatureServer/0/549"
+  ],
+  "b": [
+   53.065432,
+   -117.619489,
+   "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/ArcGIS/rest/services/Accommodation_Hebergement_APCA_OpenOuvert/FeatureServer/0/4373"
+  ],
+  "km": 1.66,
+  "resolution": "official open data preferred"
  }
 ]
