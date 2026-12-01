@@ -38,7 +38,11 @@ export default function Home() {
           <div><dt className="text-xs uppercase tracking-wide text-stone-500">Campgrounds</dt><dd className="font-display text-3xl text-forest-900">{cov.total ?? 0}</dd></div>
           <div><dt className="text-xs uppercase tracking-wide text-stone-500">Parks</dt><dd className="font-display text-3xl text-forest-900">{parks.length}</dd></div>
           <div><dt className="text-xs uppercase tracking-wide text-stone-500">With food-storage info</dt><dd className="font-display text-3xl text-forest-900">{cov.withFoodStorage ?? 0}</dd></div>
-          <div><dt className="text-xs uppercase tracking-wide text-stone-500">With real photos</dt><dd className="font-display text-3xl text-forest-900">{cov.withPhotos ?? 0}</dd></div>
+          {cov.withPhotos ? (
+            <div><dt className="text-xs uppercase tracking-wide text-stone-500">With real photos</dt><dd className="font-display text-3xl text-forest-900">{cov.withPhotos}</dd></div>
+          ) : (
+            <div><dt className="text-xs uppercase tracking-wide text-stone-500">On the map</dt><dd className="font-display text-3xl text-forest-900">{cov.withCoordinates ?? 0}</dd></div>
+          )}
         </dl>
       </section>
 

@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tentpad: backcountry campsite field guide
 
-## Getting Started
+*"Know where you're sleeping before you go."* (Tentpad is a provisional working name; see DECISIONS.md.)
 
-First, run the development server:
+An independent directory of **designated backcountry campgrounds** in Alberta and British Columbia, built so it can later cover all of Canada. Each campground page answers practical questions within seconds: tent pads, food storage, cooking and fire facilities, toilets, water, access and booking. Every fact carries its source and a confidence label.
+
+## Quick start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+```
+```bash
+cp .env.example .env.local   # set ADMIN_PASSWORD (>=12 chars) and SESSION_SECRET (>=32 chars)
+```
+```bash
+npm run dev                  # builds data, then starts http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Admin dashboard: `/admin/` (password = `ADMIN_PASSWORD`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | What it does |
+|---|---|
+| `npm run data` | Merge research + official open data + manual overrides into `data/generated/` |
+| `npm run build` | Full build (Node server, community features) |
+| `npm run build:static` | Static export to `out/` (GitHub Pages etc.; community features disabled) |
+| `npm test` | Unit and data-integrity tests (vitest) |
+| `npm run lint` / `npm run typecheck` | ESLint / TypeScript |
+| `npx tsx scripts/ingest/official.ts [--refresh]` | Parks Canada + BC Parks open-data adapter |
+| `npx tsx scripts/report-coverage.ts` | Regenerate DATA_COVERAGE.md and DATA_SOURCES.csv |
 
-## Learn More
+## Architecture
 
-To learn more about Next.js, take a look at the following resources:
+```
+data/research/*.json      research workstreams (schema: data/research/SCHEMA.md)
+data/sources/official.json  Parks Canada layers + BC Parks API (scripts/ingest/official.ts)
+data/manual/*.json        manual and admin overrides
+        │  npm run data (scripts/build-data.ts): normalise → dedupe → official merge →
+        │  conflicts preserved → coverage measured
+        ▼
+data/generated/           campgrounds.json, index.json (client search/map), parks.json, coverage.json, conflicts.json
+        ▼
+Next.js App Router (src/app)   statically generated campground, park and region pages
+src/server/ (full mode only)   node:sqlite community DB, uploads (EXIF stripped), moderation, admin
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Pages:** `/`, `/campgrounds/`, `/campgrounds/[slug]/`, `/parks/`, `/parks/[slug]/`, `/regions/[province]/`, `/map/`, `/compare/`, `/saved/` (saved campgrounds and trip plans), `/contribute/`, `/admin/`, `/about/`, `/about/sources/`, `/legal/*`, `/contact/`, plus `sitemap.xml` and `robots.txt`.
+- **APIs** (`src/app/api/**/route.api.ts`): contributions (multipart photo upload), reviews, helpful votes, reports and takedowns, approved photo serving, and admin login, queue, moderation, overrides and export.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See DECISIONS.md for the reasoning, DEPLOYMENT.md for hosting, DATA_COVERAGE.md for measured coverage, and DATA_SOURCES.csv and PHOTO_PERMISSIONS.csv for licensing.

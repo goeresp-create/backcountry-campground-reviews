@@ -49,3 +49,4 @@ next-env.d.ts
 /data/raw/parks-canada/pc_backcountry_all_canada.geojson
 /data/raw/parks-canada/pc_untyped_ab_bc.geojson
 /data/raw/parks-canada/pc_components_bc_infra_ab_bc.geojson
+!.env.example
