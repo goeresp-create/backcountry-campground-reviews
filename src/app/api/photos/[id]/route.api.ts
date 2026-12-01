@@ -3,7 +3,7 @@ import { db } from "@/server/db";
 import { photoPath } from "@/server/community";
 import { isAdmin } from "@/server/security";
 
-export async function GET(_req: Request, ctx: RouteContext<"/api/photos/[id]">) {
+export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> }) {
   const { id } = await ctx.params;
   let p: string;
   try {

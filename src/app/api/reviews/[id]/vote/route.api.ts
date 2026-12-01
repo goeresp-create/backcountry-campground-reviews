@@ -1,7 +1,7 @@
 import { db, nowIso } from "@/server/db";
 import { clientHash, json, rateLimit, sameOrigin } from "@/server/security";
 
-export async function POST(req: Request, ctx: RouteContext<"/api/reviews/[id]/vote">) {
+export async function POST(req: Request, ctx: { params: Promise<{ id: string }> }) {
   if (!(await sameOrigin())) return json({ error: "Bad origin" }, 403);
   const { id } = await ctx.params;
   const body = (await req.json().catch(() => ({}))) as { visitor?: string };
