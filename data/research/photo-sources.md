@@ -9,9 +9,11 @@ Nobody has been contacted. Everything below comes from public pages and APIs.
   shelters) are scarce. Most openly licensed photos tagged with a campground name only show the
   lake or mountain next to it.
 - **Wikimedia Commons** has few genuine campground photos. The useful ones are: Kinney Lake
-  campground (5 files), Bowron Lake campsites (5 files), Egypt Lake shelter/campground, Elfin
-  Lakes shelter, Forks (Kananaskis), Chin Beach, Nels Bight, Guise Bay, Walbran Creek and
-  Tsusiat Falls. Commons licences are commercial-safe (CC BY / CC BY-SA / CC0 / PD), with
+  campground (5 files, taken during the July 2021 flood), Bowron Lake campsites (4 files,
+  verified from their descriptions only), Egypt Lake shelter/campground (uncertain), the Elfin
+  Lakes shelter, the Chin Beach emergency cabin and the Tsusiat Falls camp. The Forks
+  (Kananaskis), Nels Bight, Guise Bay, Walbran Creek and Chin Beach files show only nearby
+  scenery. Commons licences are commercial-safe (CC BY / CC BY-SA / CC0 / PD), with
   attribution required, and share-alike for BY-SA.
 - **Flickr** has more real campground photos, but most of them carry **NC** (non-commercial)
   licences: CC BY-NC, BY-NC-SA or BY-NC-ND. These are recorded with `commercialUse: false`. If the
@@ -106,8 +108,9 @@ The searches found no usable licensed photo (campground or scenery) for these ca
   Merlin Meadows, Numa Creek, Tumbling Creek, Eva Lake
 - **Jasper:** the Skyline Trail camps (Snowbowl, Curator, Tekarra, Little Shovel), Tonquin
   (Amethyst, Surprise Point) and Brazeau
-- **Kananaskis:** Point, Turbine Canyon, Three Isle, Ribbon Falls, Big Elbow. The only usable
-  photo is Forks, on Commons. Otherwise only the Alberta Parks all-rights-reserved photos exist.
+- **Kananaskis:** Point, Turbine Canyon, Three Isle, Ribbon Falls, Big Elbow. The only openly
+  licensed photos are scenery shots: Forks and Elbow Lake on Commons. Otherwise only the Alberta
+  Parks all-rights-reserved photos exist.
 - **Mount Robson:** Whitehorn
 - **Cathedral:** Alder Flats
 - **Strathcona:** Kwai Lake, Lake Helen Mackenzie, Bedwell Lake

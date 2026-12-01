@@ -9,7 +9,8 @@
  *  - Parks Canada "Accommodation" layer (types 12/13 backcountry) — OGL-Canada 2.0
  *  - Parks Canada national park boundaries — OGL-Canada 2.0 (park assignment)
  *  - BC Parks Data API park-features (Backcountry) — OGL-BC 2.0
- *  - OpenStreetMap tourism=camp_site (ODbL) — coordinates only, for BC Parks campgrounds without official points
+ *  - BC Recreation Sites and Trails (FTEN_REC_SITE_POINTS_SVW via openmaps.gov.bc.ca WFS) — OGL-BC 2.0.
+ *    Only trail- or boat-access sites with camp sites; operator personal fields are never requested or stored.
  *
  * Output: data/sources/official.json — consumed by scripts/build-data.ts. Deterministic given the raw files.
  */
@@ -40,6 +41,10 @@ async function refresh() {
   await get(`${PC_FACILITIES}/query?where=Facility_Type_Installation%3D3000&outFields=*&${ENVELOPE}`, path.join(RAW, "parks-canada/pc_facilities_backcountry_ab_bc.geojson"));
   await get(`${PC_ACCOM}/query?where=Accommodation_Type%20IN%20(12,13)&outFields=*&${ENVELOPE}`, path.join(RAW, "parks-canada/pc_backcountry_ab_bc.geojson"));
   await get(`${PC_BOUNDS}/query?where=1%3D1&outFields=parkname_e&maxAllowableOffset=0.002&${ENVELOPE}`, path.join(RAW, "parks-canada/pc_np_boundaries_ab_bc.geojson"));
+  // Explicit property list: never download operator personal names / phone numbers.
+  const props = ["FOREST_FILE_ID","PROJECT_NAME","NUM_CAMP_SITES","CLOSURE_DESCRIPTION","ACCESS_DESC1","SUB_ACCESS_DESC1","ACCESS_DESC2","SUB_ACCESS_DESC2","MORE_ACCESS_IND",
+    ...[1,2,3,4,5,6,7,8,9,10].map((i) => `STRUCTURE_DESC${i}`),"REC_DISTRICT_CODE_DESC","SHAPE"].join(",");
+  await get(`${RSTBC_WFS}&propertyName=${props}`, path.join(RAW, "bc-rstbc/rec_site_points.geojson"));
   await get(
     `${BCP_API}/park-features?filters[parkFeatureType][parkFeatureType][$eq]=Backcountry&filters[isActive][$eq]=true&populate[protectedArea][fields][0]=protectedAreaName&populate[protectedArea][fields][1]=orcs&populate[protectedArea][fields][2]=slug&populate[parkArea][fields][0]=parkAreaName&pagination[limit]=200`,
     path.join(RAW, "bc-parks/park_features_Backcountry_active_with_area.json"),
@@ -202,16 +207,64 @@ function bcParks(): BcParksFeature[] {
   }));
 }
 
+const RSTBC_WFS =
+  "https://openmaps.gov.bc.ca/geo/pub/wfs?service=WFS&version=2.0.0&request=GetFeature&typeName=pub:WHSE_FOREST_TENURE.FTEN_REC_SITE_POINTS_SVW&outputFormat=application/json&srsName=EPSG:4326&count=10000";
+export interface RecSite {
+  id: string;
+  name: string;
+  lat: number;
+  lon: number;
+  sites: number;
+  district: string;
+  structures: string[];
+  access: string[];
+  sourceUrl: string;
+  pageUrl: string;
+}
+
+function recSites(): RecSite[] {
+  const file = path.join(RAW, "bc-rstbc/rec_site_points.geojson");
+  if (!fs.existsSync(file)) return [];
+  const out: RecSite[] = [];
+  for (const f of readJson(file).features as any[]) {
+    const p = f.properties;
+    const access = [p.ACCESS_DESC1, p.SUB_ACCESS_DESC1, p.ACCESS_DESC2, p.SUB_ACCESS_DESC2].filter(Boolean).map(String);
+    const accessText = access.join(" | ");
+    if (!/trail|boat/i.test(accessText)) continue; // must be reached on foot or by water
+    if (/road|2 wheel|4 wheel|motorhome|vehicle/i.test(accessText)) continue; // exclude drive-in
+    if (p.MORE_ACCESS_IND === "Y") continue; // other access types not listed — could be drive-in
+    if (!(Number(p.NUM_CAMP_SITES) > 0)) continue; // camping sites only
+    if (p.CLOSURE_DESCRIPTION) continue;
+    if (/\bhut\b|cabin|lodge/i.test(String(p.PROJECT_NAME))) continue;
+    const [lon, lat] = f.geometry.coordinates as [number, number];
+    out.push({
+      id: String(p.FOREST_FILE_ID),
+      name: String(p.PROJECT_NAME).replace(/\s+/g, " ").trim(),
+      lat: +lat.toFixed(6),
+      lon: +lon.toFixed(6),
+      sites: Number(p.NUM_CAMP_SITES),
+      district: String(p.REC_DISTRICT_CODE_DESC || "").replace(/^Rec Dist - /, ""),
+      structures: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => p[`STRUCTURE_DESC${i}`]).filter(Boolean).map(String),
+      access,
+      sourceUrl: `https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#${p.FOREST_FILE_ID}`,
+      pageUrl: `https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=${p.FOREST_FILE_ID}&type=Site`,
+    });
+  }
+  return out;
+}
+
 async function main() {
   if (process.argv.includes("--refresh")) await refresh();
   const pc = parksCanada();
   const bc = bcParks();
+  const rec = recSites();
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
-  fs.writeFileSync(OUT, JSON.stringify({ generatedAt: new Date().toISOString().slice(0, 10), parksCanada: pc, bcParks: bc }, null, 1));
+  fs.writeFileSync(OUT, JSON.stringify({ generatedAt: new Date().toISOString().slice(0, 10), parksCanada: pc, bcParks: bc, recSites: rec }, null, 1));
   const byPark: Record<string, number> = {};
   pc.forEach((p) => (byPark[p.park] = (byPark[p.park] || 0) + 1));
   console.log(`✓ Parks Canada: ${pc.length} backcountry campground points`, byPark);
   console.log(`✓ BC Parks API: ${bc.length} backcountry features`);
+  console.log(`✓ BC Recreation Sites: ${rec.length} trail/boat-access camping sites`);
 }
 
 main();

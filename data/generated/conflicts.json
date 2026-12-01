@@ -82,5 +82,222 @@
   ],
   "km": 1.66,
   "resolution": "official open data preferred"
+ },
+ {
+  "type": "official-point-near-existing",
+  "slug": "rec-blackies-beach-3295",
+  "officialName": "Blackies Beach",
+  "source": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC6407&type=Site"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "banff-egypt-lake",
+  "sourceUrl": "https://www.flickr.com/photos/wrgenec/28888591044/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "berg-lake",
+  "sourceUrl": "https://www.flickr.com/photos/feffef/2784399141/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "berg-lake-rearguard",
+  "sourceUrl": "https://www.flickr.com/photos/jennifer_dodd/7577210290/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "berg-lake-marmot",
+  "sourceUrl": "https://www.flickr.com/photos/jennifer_dodd/7578413716/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Cribs Creek Campsite",
+  "sourceUrl": "https://www.flickr.com/photos/james_wheeler/49211113583/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "wct-tsusiat-falls",
+  "sourceUrl": "https://www.flickr.com/photos/james_wheeler/48958942533/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "wct-walbran-creek",
+  "sourceUrl": "https://www.flickr.com/photos/alejandroerickson/4780514760/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "lake-magog",
+  "sourceUrl": "https://www.flickr.com/photos/timdan2/7743762954/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "lake-magog",
+  "sourceUrl": "https://www.flickr.com/photos/totten/232920797/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "lake-magog",
+  "sourceUrl": "https://www.flickr.com/photos/timdan2/7743758462/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Taylor Meadows Campground",
+  "sourceUrl": "https://www.flickr.com/photos/syeo/2839541841/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "elfin-lakes",
+  "sourceUrl": "https://www.flickr.com/photos/canadianveggie/19808402813/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "berg-lake-kinney-lake",
+  "sourceUrl": "https://www.flickr.com/photos/jennifer_dodd/7578898306/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Lake O'Hara Campground",
+  "sourceUrl": "https://www.flickr.com/photos/ateabutnoe/1280369962/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "jasper-portal",
+  "sourceUrl": "https://www.flickr.com/photos/feffef/3111243483/"
+ },
+ {
+  "type": "photo-unmatched",
+  "campgroundName": "Bowron Lake Canoe Circuit campsites",
+  "park": "Bowron Lake Provincial Park",
+  "sourceUrl": "https://www.flickr.com/photos/hollywood_north/16099748487/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Nels Bight Campground",
+  "sourceUrl": "https://www.flickr.com/photos/brodieguy/6501154967/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "jdf-sombrio-beach",
+  "sourceUrl": "https://www.flickr.com/photos/bcgovphotos/16904632753/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "wedgemount-lake",
+  "sourceUrl": "https://www.flickr.com/photos/151217991@N05/36017017542/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Little Yoho Campground",
+  "sourceUrl": "https://www.flickr.com/photos/daveynin/36797221046/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Circlet Lake Campground",
+  "sourceUrl": "https://www.flickr.com/photos/msanseve/3871931475/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "strathcona-circlet-lake",
+  "sourceUrl": "https://www.flickr.com/photos/msanseve/3871935921/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "strathcona-circlet-lake",
+  "sourceUrl": "https://www.flickr.com/photos/26941526@N00/14532537629/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "wct-tsusiat-falls",
+  "sourceUrl": "https://www.flickr.com/photos/steynard/2979321470/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Tsusiat Falls Campsite",
+  "sourceUrl": "https://www.flickr.com/photos/labomatic/3986002517/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "wct-thrasher-cove",
+  "sourceUrl": "https://www.flickr.com/photos/rasudduth/2616548309/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "wct-thrasher-cove",
+  "sourceUrl": "https://www.flickr.com/photos/rasudduth/2617371316/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "wct-thrasher-cove",
+  "sourceUrl": "https://www.flickr.com/photos/rasudduth/2617371738/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Thrasher Cove Campsite",
+  "sourceUrl": "https://www.flickr.com/photos/h2oalchemist/2904645698/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Guise Bay Campground",
+  "sourceUrl": "https://www.flickr.com/photos/syeo/3687855480/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "wct-cribs-creek",
+  "sourceUrl": "https://www.flickr.com/photos/fixiewrek/6243082788/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Walbran Creek Campsite",
+  "sourceUrl": "https://www.flickr.com/photos/h2oalchemist/2911711383/"
+ },
+ {
+  "type": "photo-skipped-people",
+  "campgroundName": "Walbran Creek Campsite",
+  "sourceUrl": "https://www.flickr.com/photos/fixiewrek/6243101166/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "banff-shadow-lake",
+  "sourceUrl": "https://www.flickr.com/photos/totten/232598699/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "banff-shadow-lake",
+  "sourceUrl": "https://www.flickr.com/photos/totten/232600325/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "yoho-twin-falls",
+  "sourceUrl": "https://www.flickr.com/photos/97668927@N06/19863767362/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "hermit-meadows",
+  "sourceUrl": "https://www.flickr.com/photos/mike-warren/238994932/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "og-lake",
+  "sourceUrl": "https://www.flickr.com/photos/totten/232860529/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "og-lake",
+  "sourceUrl": "https://www.flickr.com/photos/totten/232978756/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "cathedral-quiniscoe-lake",
+  "sourceUrl": "https://www.flickr.com/photos/75975373@N07/7966071594/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "elfin-lakes",
+  "sourceUrl": "https://www.flickr.com/photos/canadianveggie/19806741724/"
+ },
+ {
+  "type": "photo-noncommercial-skipped",
+  "slug": "elfin-lakes",
+  "sourceUrl": "https://www.flickr.com/photos/canadianveggie/19808414763/"
  }
 ]

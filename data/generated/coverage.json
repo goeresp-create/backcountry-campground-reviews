@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-01T21:05:49.756Z",
- "total": 460,
+ "generatedAt": "2026-12-01T21:13:07.865Z",
+ "total": 531,
  "byProvince": {
   "AB": 192,
-  "BC": 268
+  "BC": 339
  },
- "withCoordinates": 425,
- "withHighConfidenceCoordinates": 264,
+ "withCoordinates": 496,
+ "withHighConfidenceCoordinates": 335,
  "withoutCoordinates": 35,
- "indexable": 428,
- "withPhotos": 0,
- "withoutPhotos": 460,
+ "indexable": 476,
+ "withPhotos": 8,
+ "withoutPhotos": 523,
  "missingPhotoByCategory": {
-  "general": 460,
-  "tent-pads": 460,
-  "food-storage": 460,
-  "cooking-area": 460,
-  "fire": 460,
-  "toilet": 460,
-  "water": 460,
-  "layout": 460,
-  "shelter": 460
+  "general": 528,
+  "tent-pads": 530,
+  "food-storage": 530,
+  "cooking-area": 531,
+  "fire": 530,
+  "toilet": 531,
+  "water": 531,
+  "layout": 530,
+  "shelter": 528
  },
- "photosTotal": 0,
- "photoMatched": 0,
- "withSiteCount": 306,
+ "photosTotal": 26,
+ "photoMatched": 26,
+ "withSiteCount": 377,
  "facts": {
   "tentPads": {
-   "known": 154,
-   "confirmed": 103,
+   "known": 171,
+   "confirmed": 120,
    "conflicting": 0
   },
   "tentPadSize": {
@@ -37,8 +37,8 @@
    "conflicting": 0
   },
   "bearStorage": {
-   "known": 350,
-   "confirmed": 293,
+   "known": 364,
+   "confirmed": 307,
    "conflicting": 5
   },
   "cookingArea": {
@@ -52,13 +52,13 @@
    "conflicting": 0
   },
   "picnicTables": {
-   "known": 55,
-   "confirmed": 39,
+   "known": 106,
+   "confirmed": 90,
    "conflicting": 0
   },
   "firePits": {
-   "known": 326,
-   "confirmed": 247,
+   "known": 377,
+   "confirmed": 298,
    "conflicting": 0
   },
   "firesNormallyAllowed": {
@@ -72,8 +72,8 @@
    "conflicting": 0
   },
   "toilets": {
-   "known": 427,
-   "confirmed": 399,
+   "known": 487,
+   "confirmed": 459,
    "conflicting": 1
   },
   "water": {
@@ -87,25 +87,27 @@
    "conflicting": 0
   },
   "shelterHut": {
-   "known": 30,
-   "confirmed": 25,
+   "known": 41,
+   "confirmed": 36,
    "conflicting": 0
   }
  },
- "withFoodStorage": 350,
- "withTentPads": 154,
- "withCooking": 209,
- "withFire": 376,
- "withToilets": 427,
+ "withFoodStorage": 364,
+ "withTentPads": 171,
+ "withCooking": 260,
+ "withFire": 427,
+ "withToilets": 487,
  "withWater": 355,
  "withBookingLink": 433,
- "withOfficialUrl": 459,
+ "withOfficialUrl": 530,
  "withExperiences": 69,
  "withTripReports": 78,
  "deepProfiles": 81,
- "richFacilityProfiles": 367,
- "avgCompleteness": 0.7,
- "conflicts": 9,
+ "richFacilityProfiles": 383,
+ "avgCompleteness": 0.67,
+ "conflicts": 3,
+ "fieldConflicts": 23,
+ "reviewItems": 52,
  "mergedDuplicates": 0,
  "byPark": [
   {
@@ -141,11 +143,19 @@
    "avgCompleteness": 0.51
   },
   {
+   "park": "BC Recreation Sites – Sunshine Coast/South Island",
+   "slug": "bc-recreation-sites-sunshine-coast-south-island",
+   "province": "BC",
+   "campgrounds": 23,
+   "withPhotos": 0,
+   "avgCompleteness": 0.5
+  },
+  {
    "park": "Pacific Rim National Park Reserve",
    "slug": "pacific-rim-national-park-reserve",
    "province": "BC",
    "campgrounds": 22,
-   "withPhotos": 0,
+   "withPhotos": 3,
    "avgCompleteness": 0.62
   },
   {
@@ -181,6 +191,14 @@
    "avgCompleteness": 0.66
   },
   {
+   "park": "BC Recreation Sites – Discovery Coast",
+   "slug": "bc-recreation-sites-discovery-coast",
+   "province": "BC",
+   "campgrounds": 12,
+   "withPhotos": 0,
+   "avgCompleteness": 0.51
+  },
+  {
    "park": "Cape Scott Park",
    "slug": "cape-scott-park",
    "province": "BC",
@@ -209,7 +227,7 @@
    "slug": "garibaldi-provincial-park",
    "province": "BC",
    "campgrounds": 10,
-   "withPhotos": 0,
+   "withPhotos": 2,
    "avgCompleteness": 0.86
   },
   {
@@ -249,7 +267,7 @@
    "slug": "mount-robson-provincial-park",
    "province": "BC",
    "campgrounds": 7,
-   "withPhotos": 0,
+   "withPhotos": 1,
    "avgCompleteness": 0.87
   },
   {
@@ -261,11 +279,27 @@
    "avgCompleteness": 0.88
   },
   {
+   "park": "BC Recreation Sites – Columbia-Shuswap",
+   "slug": "bc-recreation-sites-columbia-shuswap",
+   "province": "BC",
+   "campgrounds": 6,
+   "withPhotos": 0,
+   "avgCompleteness": 0.48
+  },
+  {
+   "park": "BC Recreation Sites – Kootenay-Boundary",
+   "slug": "bc-recreation-sites-kootenay-boundary",
+   "province": "BC",
+   "campgrounds": 6,
+   "withPhotos": 0,
+   "avgCompleteness": 0.47
+  },
+  {
    "park": "Juan de Fuca Park",
    "slug": "juan-de-fuca-park",
    "province": "BC",
    "campgrounds": 6,
-   "withPhotos": 0,
+   "withPhotos": 1,
    "avgCompleteness": 0.78
   },
   {
@@ -281,7 +315,7 @@
    "slug": "yoho-national-park",
    "province": "BC",
    "campgrounds": 6,
-   "withPhotos": 0,
+   "withPhotos": 1,
    "avgCompleteness": 0.88
   },
   {
@@ -317,12 +351,52 @@
    "avgCompleteness": 0.55
   },
   {
+   "park": "BC Recreation Sites – Cascades",
+   "slug": "bc-recreation-sites-cascades",
+   "province": "BC",
+   "campgrounds": 4,
+   "withPhotos": 0,
+   "avgCompleteness": 0.4
+  },
+  {
+   "park": "BC Recreation Sites – North Okanagan",
+   "slug": "bc-recreation-sites-north-okanagan",
+   "province": "BC",
+   "campgrounds": 4,
+   "withPhotos": 0,
+   "avgCompleteness": 0.33
+  },
+  {
+   "park": "BC Recreation Sites – Squamish",
+   "slug": "bc-recreation-sites-squamish",
+   "province": "BC",
+   "campgrounds": 4,
+   "withPhotos": 0,
+   "avgCompleteness": 0.53
+  },
+  {
    "park": "Bow Valley Provincial Park",
    "slug": "bow-valley-provincial-park",
    "province": "AB",
    "campgrounds": 3,
    "withPhotos": 0,
    "avgCompleteness": 0.83
+  },
+  {
+   "park": "BC Recreation Sites – Quesnel-Central Cariboo",
+   "slug": "bc-recreation-sites-quesnel-central-cariboo",
+   "province": "BC",
+   "campgrounds": 3,
+   "withPhotos": 0,
+   "avgCompleteness": 0.47
+  },
+  {
+   "park": "BC Recreation Sites – South Cariboo - Chilcotin - Central Coast",
+   "slug": "bc-recreation-sites-south-cariboo-chilcotin-central-coast",
+   "province": "BC",
+   "campgrounds": 3,
+   "withPhotos": 0,
+   "avgCompleteness": 0.33
   },
   {
    "park": "Cathedral Provincial Park",
@@ -339,6 +413,14 @@
    "campgrounds": 2,
    "withPhotos": 0,
    "avgCompleteness": 0.8
+  },
+  {
+   "park": "BC Recreation Sites – Vanderhoof-Ft. St. James",
+   "slug": "bc-recreation-sites-vanderhoof-ft-st-james",
+   "province": "BC",
+   "campgrounds": 2,
+   "withPhotos": 0,
+   "avgCompleteness": 0.35
   },
   {
    "park": "Bugaboo Provincial Park",
@@ -419,6 +501,38 @@
    "campgrounds": 1,
    "withPhotos": 0,
    "avgCompleteness": 0.8
+  },
+  {
+   "park": "BC Recreation Sites – Headwaters",
+   "slug": "bc-recreation-sites-headwaters",
+   "province": "BC",
+   "campgrounds": 1,
+   "withPhotos": 0,
+   "avgCompleteness": 0.4
+  },
+  {
+   "park": "BC Recreation Sites – Nadina-Skeena",
+   "slug": "bc-recreation-sites-nadina-skeena",
+   "province": "BC",
+   "campgrounds": 1,
+   "withPhotos": 0,
+   "avgCompleteness": 0.6
+  },
+  {
+   "park": "BC Recreation Sites – Peace - Ft. Nelson",
+   "slug": "bc-recreation-sites-peace-ft-nelson",
+   "province": "BC",
+   "campgrounds": 1,
+   "withPhotos": 0,
+   "avgCompleteness": 0.6
+  },
+  {
+   "park": "BC Recreation Sites – Sea to Sky",
+   "slug": "bc-recreation-sites-sea-to-sky",
+   "province": "BC",
+   "campgrounds": 1,
+   "withPhotos": 0,
+   "avgCompleteness": 0.5
   },
   {
    "park": "Height of the Rockies Provincial Park",

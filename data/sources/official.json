@@ -2604,5 +2604,1567 @@
    "orcs": 2,
    "sourceUrl": "https://bcparks.api.gov.bc.ca/api/park-features/z7a0z3f8mg66cf80n3u9dyhc"
   }
+ ],
+ "recSites": [
+  {
+   "id": "REC3295",
+   "name": "Blackies Beach",
+   "lat": 49.18358,
+   "lon": -125.070781,
+   "sites": 6,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Entrance Kiosk",
+    "Shelter (Cabins, Warming Huts)",
+    "Tent Pad"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized",
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3295",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3295&type=Site"
+  },
+  {
+   "id": "REC0303",
+   "name": "Mcnair Lake",
+   "lat": 50.228129,
+   "lon": -125.575577,
+   "sites": 2,
+   "district": "Discovery Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade",
+    "Barrier - Lock Block",
+    "Parking - Unimproved",
+    "Sign - Directional (Facility)",
+    "Sign - Directional (Facility)",
+    "Tent Pad"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0303",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0303&type=Site"
+  },
+  {
+   "id": "REC5896",
+   "name": "Big Cedar Tree",
+   "lat": 52.188222,
+   "lon": -126.87135,
+   "sites": 1,
+   "district": "South Cariboo - Chilcotin - Central Coast",
+   "structures": [],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC5896",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC5896&type=Site"
+  },
+  {
+   "id": "REC16067",
+   "name": "Lost Lake",
+   "lat": 52.417948,
+   "lon": -126.45927,
+   "sites": 2,
+   "district": "South Cariboo - Chilcotin - Central Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Multi-Use"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC16067",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC16067&type=Site"
+  },
+  {
+   "id": "REC0489",
+   "name": "Appleton Creek Site &Trail",
+   "lat": 49.954027,
+   "lon": -124.602467,
+   "sites": 3,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Bridge - Foot",
+    "Signs",
+    "Sign - Stop"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0489",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0489&type=Site"
+  },
+  {
+   "id": "REC0494",
+   "name": "Lang Creek Site",
+   "lat": 49.833742,
+   "lon": -124.434059,
+   "sites": 2,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Table - Log",
+    "Table - Wheelchair Accessible",
+    "Fire Ring",
+    "Bridge - Foot",
+    "Safety Barrier",
+    "Signs",
+    "Boardwalk",
+    "Trail"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0494",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0494&type=Site"
+  },
+  {
+   "id": "REC0300",
+   "name": "Seagull Bay",
+   "lat": 50.164431,
+   "lon": -125.486966,
+   "sites": 1,
+   "district": "Discovery Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Sign - Directional (Facility)",
+    "In-Site Road",
+    "Culvert"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0300",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0300&type=Site"
+  },
+  {
+   "id": "REC0175",
+   "name": "Long Point",
+   "lat": 50.013457,
+   "lon": -125.555422,
+   "sites": 6,
+   "district": "Discovery Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0175",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0175&type=Site"
+  },
+  {
+   "id": "REC0233",
+   "name": "Lizzie Lake",
+   "lat": 50.128953,
+   "lon": -122.387534,
+   "sites": 5,
+   "district": "Squamish",
+   "structures": [
+    "Boat Launch - Cartop (Unimproved)",
+    "Toilet - Wood",
+    "Fire Ring",
+    "Parking - Unimproved",
+    "Signs",
+    "Sign - Directional (Facility)"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0233",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0233&type=Site"
+  },
+  {
+   "id": "REC4530",
+   "name": "Garrison Lakes",
+   "lat": 49.219175,
+   "lon": -120.690508,
+   "sites": 1,
+   "district": "Cascades",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC4530",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC4530&type=Site"
+  },
+  {
+   "id": "REC4587",
+   "name": "Noel Lake",
+   "lat": 50.811132,
+   "lon": -122.797059,
+   "sites": 2,
+   "district": "Cascades",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Table - Log",
+    "Sign - 3 Blade",
+    "Boardwalk"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Multi-Use"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC4587",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC4587&type=Site"
+  },
+  {
+   "id": "REC4632",
+   "name": "Lost Lake",
+   "lat": 50.824698,
+   "lon": -122.800067,
+   "sites": 1,
+   "district": "Cascades",
+   "structures": [
+    "Table - Log",
+    "Sign - 3 Blade"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Multi-Use"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC4632",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC4632&type=Site"
+  },
+  {
+   "id": "REC4666",
+   "name": "Horseguard Camp",
+   "lat": 49.377307,
+   "lon": -120.942636,
+   "sites": 3,
+   "district": "Cascades",
+   "structures": [
+    "Toilet - Wood",
+    "Bear Cache",
+    "Signs",
+    "Entrance Kiosk",
+    "Bench"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC4666",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC4666&type=Site"
+  },
+  {
+   "id": "REC4516",
+   "name": "Ruth Lake",
+   "lat": 50.089048,
+   "lon": -119.140576,
+   "sites": 1,
+   "district": "North Okanagan",
+   "structures": [
+    "Fire Ring"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC4516",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC4516&type=Site"
+  },
+  {
+   "id": "REC2943",
+   "name": "Crater Lake",
+   "lat": 52.862497,
+   "lon": -123.693671,
+   "sites": 2,
+   "district": "Quesnel-Central Cariboo",
+   "structures": [
+    "Toilet - Wood",
+    "Fire Ring",
+    "Sign - 3 Blade"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Multi-Use"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC2943",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC2943&type=Site"
+  },
+  {
+   "id": "REC2984",
+   "name": "MACKILL LAKE",
+   "lat": 52.337268,
+   "lon": -123.294246,
+   "sites": 2,
+   "district": "South Cariboo - Chilcotin - Central Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Sign - 3 Blade"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC2984",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC2984&type=Site"
+  },
+  {
+   "id": "REC3020",
+   "name": "East Lake",
+   "lat": 49.812344,
+   "lon": -124.428895,
+   "sites": 1,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Table - Log",
+    "Fire Ring",
+    "Sign - Stop"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3020",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3020&type=Site"
+  },
+  {
+   "id": "REC3046",
+   "name": "Lak La More",
+   "lat": 50.172074,
+   "lon": -125.539437,
+   "sites": 2,
+   "district": "Discovery Coast",
+   "structures": [
+    "Fire Ring",
+    "Tent Pad"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3046",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3046&type=Site"
+  },
+  {
+   "id": "REC3067",
+   "name": "Mr.Canoehead",
+   "lat": 50.151251,
+   "lon": -125.561895,
+   "sites": 8,
+   "district": "Discovery Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Toilet - Wood",
+    "Table - Log",
+    "Dock Wharf",
+    "Fire Ring",
+    "Sign - 3 Blade",
+    "Bridge - Foot",
+    "Sign - Directional (Facility)",
+    "Bench",
+    "Boardwalk"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3067",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3067&type=Site"
+  },
+  {
+   "id": "REC5197",
+   "name": "Bowman Point",
+   "lat": 49.529872,
+   "lon": -118.152527,
+   "sites": 2,
+   "district": "Kootenay-Boundary",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade",
+    "Registration Box"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC5197",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC5197&type=Site"
+  },
+  {
+   "id": "REC5225",
+   "name": "Mccrae Lake",
+   "lat": 50.821122,
+   "lon": -117.934007,
+   "sites": 3,
+   "district": "Columbia-Shuswap",
+   "structures": [
+    "Toilet - Wood",
+    "Bear Cache",
+    "Fire Ring",
+    "Sign Shelter - Small",
+    "Sign - 3 Blade",
+    "Parking - Unsurfaced",
+    "Bridge - Foot",
+    "Tent Pad",
+    "Toilet - Metal"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC5225",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC5225&type=Site"
+  },
+  {
+   "id": "REC2556",
+   "name": "Cariboo Island North",
+   "lat": 52.499129,
+   "lon": -121.368022,
+   "sites": 2,
+   "district": "Quesnel-Central Cariboo",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC2556",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC2556&type=Site"
+  },
+  {
+   "id": "REC2557",
+   "name": "Cariboo Island South",
+   "lat": 52.490682,
+   "lon": -121.365698,
+   "sites": 2,
+   "district": "Quesnel-Central Cariboo",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC2557",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC2557&type=Site"
+  },
+  {
+   "id": "REC16198",
+   "name": "Brewster Point",
+   "lat": 50.111462,
+   "lon": -125.573003,
+   "sites": 3,
+   "district": "Discovery Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade",
+    "Bench",
+    "Tent Pad"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC16198",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC16198&type=Site"
+  },
+  {
+   "id": "REC6075",
+   "name": "Irvine Creek",
+   "lat": 49.60302,
+   "lon": -116.889282,
+   "sites": 3,
+   "district": "Kootenay-Boundary",
+   "structures": [],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC6075",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC6075&type=Site"
+  },
+  {
+   "id": "REC6407",
+   "name": "Blackies Beach",
+   "lat": 49.172148,
+   "lon": -125.060618,
+   "sites": 6,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Entrance Kiosk",
+    "Entrance Kiosk",
+    "Shelter (Cabins, Warming Huts)",
+    "Trail",
+    "Tent Pad"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized",
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC6407",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC6407&type=Site"
+  },
+  {
+   "id": "REC6604",
+   "name": "Stuart Island",
+   "lat": 50.404602,
+   "lon": -125.129445,
+   "sites": 2,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Table - Log",
+    "Dock Floating",
+    "Trail"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC6604",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC6604&type=Site"
+  },
+  {
+   "id": "REC0208",
+   "name": "Bald Mountain",
+   "lat": 48.835222,
+   "lon": -124.172277,
+   "sites": 4,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Fire Ring",
+    "Signs",
+    "Entrance Kiosk",
+    "Trail",
+    "Trail",
+    "Tent Pad"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0208",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0208&type=Site"
+  },
+  {
+   "id": "REC3016",
+   "name": "Middle Point",
+   "lat": 49.926231,
+   "lon": -124.337252,
+   "sites": 2,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Sign Shelter - Large",
+    "Bridge - Foot",
+    "Signs",
+    "Sign - Stop",
+    "Entrance Kiosk",
+    "Boardwalk",
+    "Corral - Firewood"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3016",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3016&type=Site"
+  },
+  {
+   "id": "REC3017",
+   "name": "Little Horseshoe Creek",
+   "lat": 49.92105,
+   "lon": -124.292891,
+   "sites": 2,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Dock Floating",
+    "Fire Ring",
+    "Bridge - Foot",
+    "Signs",
+    "Sign - Stop",
+    "Bench",
+    "Corral - Firewood"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3017",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3017&type=Site"
+  },
+  {
+   "id": "REC3019",
+   "name": "Nanton Ireland North",
+   "lat": 49.935259,
+   "lon": -124.333641,
+   "sites": 4,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Fire Ring",
+    "Signs",
+    "Sign - Stop",
+    "Corral - Firewood"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3019",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3019&type=Site"
+  },
+  {
+   "id": "REC3022",
+   "name": "North Dodd Lake",
+   "lat": 49.993442,
+   "lon": -124.280362,
+   "sites": 2,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Dock Floating",
+    "Fire Ring",
+    "Bridge - Foot",
+    "Signs",
+    "Sign - Stop"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3022",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3022&type=Site"
+  },
+  {
+   "id": "REC3023",
+   "name": "Chipmunk Peninsula (Dodd Lake)",
+   "lat": 49.942859,
+   "lon": -124.295523,
+   "sites": 3,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Bridge - Foot",
+    "Signs",
+    "Sign - Stop"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3023",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3023&type=Site"
+  },
+  {
+   "id": "REC3026",
+   "name": "Horseshoe Lake",
+   "lat": 49.882243,
+   "lon": -124.279507,
+   "sites": 4,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Bear Cache",
+    "Fire Ring",
+    "Sign Shelter - Large",
+    "Sign - 3 Blade",
+    "Bridge - Foot",
+    "Signs",
+    "Corral - Firewood"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3026",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3026&type=Site"
+  },
+  {
+   "id": "REC1249",
+   "name": "Bell Mountain Meadow",
+   "lat": 53.286909,
+   "lon": -120.328759,
+   "sites": 4,
+   "district": "Headwaters",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Entrance Kiosk"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Multi-Use"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC1249",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC1249&type=Site"
+  },
+  {
+   "id": "REC16192",
+   "name": "Bulkley River",
+   "lat": 54.600432,
+   "lon": -126.842831,
+   "sites": 10,
+   "district": "Nadina-Skeena",
+   "structures": [
+    "Toilet - Wood",
+    "Toilet - Wood",
+    "Table - Log",
+    "Bear Cache",
+    "Fire Ring",
+    "Fire Ring",
+    "Fire Ring",
+    "Fire Ring",
+    "Fire Ring",
+    "Fire Ring"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized",
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC16192",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC16192&type=Site"
+  },
+  {
+   "id": "REC169890",
+   "name": "Tantalus Landing Marine Site",
+   "lat": 49.676404,
+   "lon": -123.219774,
+   "sites": 7,
+   "district": "Squamish",
+   "structures": [
+    "Boat Launch - Gravel",
+    "Toilet - Wood",
+    "Table - Log",
+    "Bear Cache",
+    "Sign - 3 Blade",
+    "Registration Post",
+    "Signs",
+    "Sign - Directional (Facility)",
+    "Tent Pad"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC169890",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC169890&type=Site"
+  },
+  {
+   "id": "REC169894",
+   "name": "Zorro Bay Marine Site",
+   "lat": 49.602307,
+   "lon": -123.258551,
+   "sites": 9,
+   "district": "Squamish",
+   "structures": [
+    "Toilet - Wood",
+    "Stairs",
+    "Bear Cache",
+    "Bear Cache",
+    "Fire Ring",
+    "Sign - 3 Blade",
+    "Registration Post",
+    "Signs",
+    "Sign - Directional (Facility)",
+    "Tent Pad"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC169894",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC169894&type=Site"
+  },
+  {
+   "id": "REC169900",
+   "name": "Bain Creek",
+   "lat": 49.542485,
+   "lon": -123.430259,
+   "sites": 6,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Bear Cache",
+    "Sign - 3 Blade",
+    "Bridge - Foot",
+    "Registration Post",
+    "Signs",
+    "Sign - Directional (Facility)"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC169900",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC169900&type=Site"
+  },
+  {
+   "id": "REC169906",
+   "name": "Ramillies Channel Marine Site (Gambier Island)",
+   "lat": 49.505569,
+   "lon": -123.344713,
+   "sites": 5,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Bear Cache",
+    "Sign - 3 Blade",
+    "Registration Post",
+    "Signs",
+    "Sign - Directional (Facility)"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC169906",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC169906&type=Site"
+  },
+  {
+   "id": "REC169898",
+   "name": "Thornbrough Point Marine Site",
+   "lat": 49.555813,
+   "lon": -123.362461,
+   "sites": 5,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Bear Cache",
+    "Sign - 3 Blade",
+    "Bridge - Foot",
+    "Registration Post",
+    "Signs",
+    "Sign - Directional (Facility)",
+    "Boardwalk",
+    "Tent Pad"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC169898",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC169898&type=Site"
+  },
+  {
+   "id": "REC169896",
+   "name": "Islet View Marine Site",
+   "lat": 49.582383,
+   "lon": -123.296393,
+   "sites": 6,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Bear Cache",
+    "Sign - 3 Blade",
+    "Registration Post",
+    "Signs",
+    "Sign - Directional (Facility)"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC169896",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC169896&type=Site"
+  },
+  {
+   "id": "REC6565",
+   "name": "Beaver North",
+   "lat": 49.941464,
+   "lon": -124.287583,
+   "sites": 1,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC6565",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC6565&type=Site"
+  },
+  {
+   "id": "REC6566",
+   "name": "Beaver South",
+   "lat": 49.937279,
+   "lon": -124.281298,
+   "sites": 1,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Dock Floating",
+    "Fire Ring",
+    "Sign - 3 Blade",
+    "Signs"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC6566",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC6566&type=Site"
+  },
+  {
+   "id": "REC6567",
+   "name": "Little Horseshoe North",
+   "lat": 49.931988,
+   "lon": -124.276615,
+   "sites": 2,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Dock Floating",
+    "Fire Ring",
+    "Sign Shelter - Small",
+    "Sign - 3 Blade",
+    "Signs",
+    "Sign - Directional (Facility)"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC6567",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC6567&type=Site"
+  },
+  {
+   "id": "REC6609",
+   "name": "Lois Point",
+   "lat": 49.812267,
+   "lon": -124.288155,
+   "sites": 4,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade",
+    "Signs",
+    "Corral - Horse"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized",
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Multi-Use"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC6609",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC6609&type=Site"
+  },
+  {
+   "id": "REC0146",
+   "name": "Moore Bay",
+   "lat": 50.881237,
+   "lon": -126.537906,
+   "sites": 2,
+   "district": "Discovery Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Dock Floating",
+    "Dock Wharf",
+    "Fire Ring",
+    "Signs",
+    "Entrance Kiosk",
+    "Shelter (Cabins, Warming Huts)"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0146",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0146&type=Site"
+  },
+  {
+   "id": "REC5201",
+   "name": "Bonnington Steed (Traverse)",
+   "lat": 49.352463,
+   "lon": -117.452269,
+   "sites": 2,
+   "district": "Kootenay-Boundary",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Entrance Kiosk"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Multi-Use"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC5201",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC5201&type=Site"
+  },
+  {
+   "id": "REC0296",
+   "name": "Greenway Sound",
+   "lat": 50.835717,
+   "lon": -126.772374,
+   "sites": 2,
+   "district": "Discovery Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Dock Floating",
+    "Stairs",
+    "Fire Ring",
+    "Bridge - Foot",
+    "Signs",
+    "Signs",
+    "Boardwalk"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0296",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0296&type=Site"
+  },
+  {
+   "id": "REC0306",
+   "name": "Turnbull Cove",
+   "lat": 50.964531,
+   "lon": -126.836005,
+   "sites": 2,
+   "district": "Discovery Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Dock Floating"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0306",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0306&type=Site"
+  },
+  {
+   "id": "REC3030",
+   "name": "Cypress Harbour",
+   "lat": 50.828994,
+   "lon": -126.66502,
+   "sites": 5,
+   "district": "Discovery Coast",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Signs"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3030",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3030&type=Site"
+  },
+  {
+   "id": "REC3189",
+   "name": "Blinkhorn Peninsula",
+   "lat": 50.541779,
+   "lon": -126.785382,
+   "sites": 3,
+   "district": "Discovery Coast",
+   "structures": [
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade",
+    "Tent Pad",
+    "Toilet - Solar Composting"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3189",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3189&type=Site"
+  },
+  {
+   "id": "REC5978",
+   "name": "Kaikash Creek",
+   "lat": 50.516838,
+   "lon": -126.693695,
+   "sites": 10,
+   "district": "Discovery Coast",
+   "structures": [
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade",
+    "Tent Pad",
+    "Toilet - Solar Composting"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC5978",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC5978&type=Site"
+  },
+  {
+   "id": "REC0292",
+   "name": "Ireland Lake",
+   "lat": 49.940454,
+   "lon": -124.32297,
+   "sites": 1,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Boat Launch - Cartop (Unimproved)",
+    "Toilet - Wood",
+    "Table - Log",
+    "Dock Wharf",
+    "Fire Ring",
+    "Bridge - Foot",
+    "Signs",
+    "Tent Pad"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0292",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0292&type=Site"
+  },
+  {
+   "id": "REC0469",
+   "name": "Goat Lake",
+   "lat": 50.027532,
+   "lon": -124.292424,
+   "sites": 8,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Bear Cache",
+    "Fire Ring",
+    "Fire Ring",
+    "Sign Shelter - Small",
+    "Sign - 3 Blade",
+    "Bridge - Foot",
+    "Signs",
+    "Sign - Stop"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0469",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0469&type=Site"
+  },
+  {
+   "id": "REC3013",
+   "name": "Windsor Lake",
+   "lat": 50.018569,
+   "lon": -124.276619,
+   "sites": 2,
+   "district": "Sunshine Coast/South Island",
+   "structures": [
+    "Boat Launch - Cartop (Unimproved)",
+    "Toilet - Wood",
+    "Table - Log",
+    "Dock Wharf",
+    "Bear Cache",
+    "Fire Ring",
+    "Fire Ring",
+    "Sign Shelter - Large",
+    "Bridge - Foot",
+    "Signs"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC3013",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC3013&type=Site"
+  },
+  {
+   "id": "REC0237",
+   "name": "Tenquille Lake - Hawint",
+   "lat": 50.537044,
+   "lon": -122.926664,
+   "sites": 9,
+   "district": "Squamish",
+   "structures": [
+    "Toilet - Wood",
+    "Toilet - Wood",
+    "Toilet - Wood",
+    "Bear Cache",
+    "Bear Cache",
+    "Fire Ring",
+    "Sign Shelter - Small",
+    "Sign Shelter - Large",
+    "Sign - 3 Blade",
+    "Parking - Unimproved"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC0237",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC0237&type=Site"
+  },
+  {
+   "id": "REC1891",
+   "name": "Pement Lake",
+   "lat": 50.739374,
+   "lon": -119.543873,
+   "sites": 1,
+   "district": "Columbia-Shuswap",
+   "structures": [
+    "Boat Launch - Cartop (Unimproved)",
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC1891",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC1891&type=Site"
+  },
+  {
+   "id": "REC2197",
+   "name": "Octopus Creek",
+   "lat": 49.746577,
+   "lon": -118.113887,
+   "sites": 2,
+   "district": "Kootenay-Boundary",
+   "structures": [
+    "Boat Launch - Gravel",
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized",
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC2197",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC2197&type=Site"
+  },
+  {
+   "id": "REC1472",
+   "name": "Wright Lake",
+   "lat": 55.896983,
+   "lon": -122.502505,
+   "sites": 2,
+   "district": "Peace - Ft. Nelson",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Tent Pad"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Multi-Use"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC1472",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC1472&type=Site"
+  },
+  {
+   "id": "REC1764",
+   "name": "Cummins Lake",
+   "lat": 50.845238,
+   "lon": -118.731192,
+   "sites": 1,
+   "district": "Columbia-Shuswap",
+   "structures": [
+    "Boat Launch - Cartop (Unimproved)",
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC1764",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC1764&type=Site"
+  },
+  {
+   "id": "REC1781",
+   "name": "Bryden Lake",
+   "lat": 50.742287,
+   "lon": -119.53442,
+   "sites": 1,
+   "district": "Columbia-Shuswap",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC1781",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC1781&type=Site"
+  },
+  {
+   "id": "REC2292",
+   "name": "Next Creek Beach",
+   "lat": 49.301269,
+   "lon": -116.759987,
+   "sites": 4,
+   "district": "Kootenay-Boundary",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Signs",
+    "Entrance Kiosk",
+    "Tent Pad"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC2292",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC2292&type=Site"
+  },
+  {
+   "id": "REC1811",
+   "name": "Kate Lake",
+   "lat": 50.457057,
+   "lon": -118.404626,
+   "sites": 1,
+   "district": "North Okanagan",
+   "structures": [
+    "Fire Ring"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC1811",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC1811&type=Site"
+  },
+  {
+   "id": "REC1812",
+   "name": "Rottacker Lake",
+   "lat": 50.360423,
+   "lon": -118.32997,
+   "sites": 1,
+   "district": "North Okanagan",
+   "structures": [
+    "Boat Launch - Cartop (Unimproved)",
+    "Fire Ring"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC1812",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC1812&type=Site"
+  },
+  {
+   "id": "REC2426",
+   "name": "Fletcher Cr Falls",
+   "lat": 49.836345,
+   "lon": -116.89879,
+   "sites": 4,
+   "district": "Kootenay-Boundary",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Parking - Unimproved",
+    "Bridge - Foot",
+    "Safety Barrier",
+    "Signs",
+    "Sign - Stop",
+    "Entrance Kiosk",
+    "Bench"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized",
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC2426",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC2426&type=Site"
+  },
+  {
+   "id": "REC1865",
+   "name": "Cascade Beach",
+   "lat": 50.495021,
+   "lon": -118.718314,
+   "sites": 2,
+   "district": "North Okanagan",
+   "structures": [
+    "Boat Launch - Cartop (Unimproved)",
+    "Toilet - Wood",
+    "Fire Ring",
+    "Sign - 3 Blade"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC1865",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC1865&type=Site"
+  },
+  {
+   "id": "REC1269",
+   "name": "Battleship Bay",
+   "lat": 54.522788,
+   "lon": -124.408919,
+   "sites": 1,
+   "district": "Vanderhoof-Ft. St. James",
+   "structures": [
+    "Toilet - Wood",
+    "Table - Log",
+    "Fire Ring",
+    "Sign - 3 Blade",
+    "Signs"
+   ],
+   "access": [
+    "Boat-in (Motor or Canoe/Kayak)",
+    "Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC1269",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC1269&type=Site"
+  },
+  {
+   "id": "REC6140",
+   "name": "Chief Gray Lake",
+   "lat": 53.58974,
+   "lon": -124.766948,
+   "sites": 1,
+   "district": "Vanderhoof-Ft. St. James",
+   "structures": [],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC6140",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC6140&type=Site"
+  },
+  {
+   "id": "REC261206",
+   "name": "Mt Begbie Area",
+   "lat": 50.922276,
+   "lon": -118.210972,
+   "sites": 4,
+   "district": "Columbia-Shuswap",
+   "structures": [
+    "Toilet - Wood",
+    "Parking - Unsurfaced",
+    "Tent Pad"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC261206",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC261206&type=Site"
+  },
+  {
+   "id": "REC263353",
+   "name": "Mount Begbie Campground",
+   "lat": 50.898355,
+   "lon": -118.244282,
+   "sites": 3,
+   "district": "Columbia-Shuswap",
+   "structures": [
+    "Toilet - Wood",
+    "Sign Shelter - Large",
+    "Tent Pad"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC263353",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC263353&type=Site"
+  },
+  {
+   "id": "REC247285",
+   "name": "Watersprite Lake",
+   "lat": 49.730974,
+   "lon": -122.895985,
+   "sites": 17,
+   "district": "Sea to Sky",
+   "structures": [
+    "Toilet - Wood",
+    "Bear Cache",
+    "Sign Shelter - Small",
+    "Sign Shelter - Large",
+    "Shelter (Cabins, Warming Huts)",
+    "Tent Pad"
+   ],
+   "access": [
+    "Trail (Multi-use, Snowmobile, XC Ski, ATV, horse, mtn bike, hiking)",
+    "Non-Motorized"
+   ],
+   "sourceUrl": "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only#REC247285",
+   "pageUrl": "https://www.sitesandtrailsbc.ca/search/search-result.aspx?site=REC247285&type=Site"
+  }
  ]
 }

@@ -101,7 +101,8 @@ export default async function CampgroundPage({ params }: PageProps<"/campgrounds
   if (!c) notFound();
   const realPhotos = c.photos.filter((p) => p.category !== "scenery-near");
   const sceneryPhotos = c.photos.filter((p) => p.category === "scenery-near");
-  const hero = realPhotos[0];
+  // Hero must represent normal conditions: skip photos of floods/fires/closures and ND-licensed images.
+  const hero = realPhotos.find((p) => !p.noDerivatives && p.category !== "shelter" && !/flood|fire damage|burn|wildfire|washout|closure/i.test(p.depicts));
   const missingCats = PHOTO_SLOTS.filter((cat) => !c.photos.some((p) => p.category === cat));
   const nearby = nearbyCampgrounds(c);
   const provinceName = c.province === "AB" ? "Alberta" : "British Columbia";

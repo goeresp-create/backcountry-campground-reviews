@@ -97,7 +97,7 @@ function inCanadaWest(lat: number | null, lon: number | null) {
 }
 
 /** Research notes mix visitor-relevant info with internal method notes; only the former are shown publicly. */
-const INTERNAL = /schema|enum|\bUTM\b|WGS ?84|convert|grid reference|OSM (node|way)|overpass|nominatim|coordinate|coordSource|confidence|geocod|unnamed .*node|bbox|mirror|spot-check|this record|research(er)?\b|agent/i;
+const INTERNAL = /schema|enum|\bUTM\b|WGS ?84|convert|grid reference|OSM (node|way)|overpass|nominatim|coordinate|coordSource|confidence|geocod|unnamed .*node|bbox|mirror|spot-check|this record|research(er)?\b|agent|\bAPI\b|sub-area|stale/i;
 function splitNotes(text: string): { notes?: string; researchNotes?: string } {
   const sentences = text.replace(/\s+/g, " ").trim().split(/(?<=[.!?])\s+(?=[A-Z(])/).filter(Boolean);
   const pub = sentences.filter((x) => !INTERNAL.test(x));
@@ -489,6 +489,70 @@ function applyOfficial(merged: Campground[]) {
     });
     bcAdded++;
   }
+  // BC Recreation Sites and Trails (OGL-BC): trail/boat-access designated rec sites with camping
+  let recAdded = 0;
+  for (const r of j.recSites ?? []) {
+    const pt = { lat: r.lat, lon: r.lon } as Campground;
+    const existing = merged.find((x) => x.province === "BC" && x.lat !== null && (distKm(x, pt) < 0.3 || (nameMatches(x, r.name) && distKm(x, pt) < 2)));
+    if (existing) {
+      conflicts.push({ type: "official-point-near-existing", slug: existing.slug, officialName: r.name, source: r.pageUrl });
+      continue;
+    }
+    const st: string[] = r.structures;
+    const has = (re: RegExp) => st.some((x) => re.test(x));
+    const src = r.pageUrl;
+    const fact = (present: boolean, value: unknown, note: string): Fact =>
+      present ? { status: "confirmed", value, note, source: src } : { status: "unknown" };
+    const facts = Object.fromEntries(FACT_KEYS.map((k) => [k, { status: "unknown" }])) as Record<FactKey, Fact>;
+    facts.tentPads = fact(has(/tent pad|tent platform/i), has(/platform/i) ? "wooden-platform" : undefined, "Tent pad listed in the provincial structure inventory");
+    facts.bearStorage = fact(has(/bear|food cache|food locker/i), ["food-cache-building"].filter(() => has(/cache|locker/i)), "Bear-proof food storage listed in the provincial structure inventory");
+    if (facts.bearStorage.status === "confirmed" && Array.isArray(facts.bearStorage.value) && !facts.bearStorage.value.length) delete facts.bearStorage.value;
+    facts.toilets = fact(has(/toilet|outhouse/i), "outhouse", "Toilet listed in the provincial structure inventory");
+    facts.firePits = fact(has(/fire ring|fire pit/i), "per-site", "Fire ring listed in the provincial structure inventory. Fire bans may apply.");
+    if (facts.firePits.status === "confirmed") facts.firePits.value = undefined;
+    facts.picnicTables = fact(has(/table/i), true, "Table listed in the provincial structure inventory");
+    facts.shelterHut = fact(has(/shelter|cabin|hut/i), true, "Shelter listed in the provincial structure inventory");
+    const accessText = r.access.join(" ");
+    const name = r.name.replace(/\s+Site\b.*$/i, "").replace(/\s*&\s*Trail$/i, "");
+    merged.push({
+      slug: slugify(`rec ${name} ${r.id}`.replace(/rec(\d+)/i, "$1")),
+      name: `${name} Recreation Site`,
+      altNames: [r.id, r.name],
+      province: "BC",
+      park: `BC Recreation Sites – ${r.district}`,
+      parkSlug: slugify(`BC Recreation Sites – ${r.district}`),
+      parkType: "recreation-site",
+      region: r.district,
+      manager: "Recreation Sites and Trails BC",
+      officialCode: r.id,
+      lat: r.lat,
+      lon: r.lon,
+      coordSource: src,
+      coordConfidence: "high",
+      elevationM: null,
+      officialUrl: r.pageUrl,
+      reservation: { type: "unknown" },
+      access: { modes: [...(/trail/i.test(accessText) ? ["hike" as const] : []), ...(/boat/i.test(accessText) ? ["paddle" as const, "boat" as const] : [])], routes: [] },
+      sites: { count: r.sites, status: "confirmed", note: "Recreation Sites and Trails BC inventory", source: src },
+      facts,
+      experience: [],
+      tripReports: [],
+      nearby: [],
+      sources: [
+        { url: r.pageUrl, title: "Recreation Sites and Trails BC – site page", type: "official" },
+        { url: "https://catalogue.data.gov.bc.ca/dataset/recreation-sites-subset-information-purposes-only", title: "BC Data Catalogue – Recreation Sites (OGL-BC)", type: "open-data" },
+      ],
+      notes: "Listing from the Recreation Sites and Trails BC open dataset (trail or boat access only). Rec sites are usually first come, first served; check the site page for current status.",
+      photos: [],
+      completeness: 0,
+      indexable: false,
+      lakeside: false,
+      workstream: "rstbc-opendata",
+      checkedAt,
+    });
+    recAdded++;
+  }
+  console.log(`  official: BC Recreation Sites added ${recAdded}`);
   for (const c of merged) c.access.modes = c.access.modes.filter((m) => ALLOWED_MODES.has(m));
   console.log(`  official: Parks Canada matched ${matched}, added ${added}; BC Parks API matched ${bcMatched}, added ${bcAdded}`);
 }
@@ -586,6 +650,11 @@ function main() {
   photos.forEach((p, i) => {
     if (!p || !url(p.sourceUrl) || !(url(p.thumbUrl) || url(p.imageUrl))) return;
     if (p.verified === false) return;
+    // Privacy: skip photos whose description mentions identifiable people.
+    if (/\b(people|person|hikers?|campers?|man|woman|child|kids?|group of|friends|dinner)\b/i.test(String(p.depicts || ""))) {
+      conflicts.push({ type: "photo-skipped-people", campgroundName: p.campgroundName, sourceUrl: p.sourceUrl });
+      return;
+    }
     const target = normName(String(p.campgroundName || ""));
     const parkSlug = slugify(String(p.park || ""));
     const c =
@@ -611,6 +680,7 @@ function main() {
       category: cat,
       depicts: String(p.depicts || ""),
       origin: /wikimedia/.test(p.sourceUrl) ? "wikimedia" : /flickr/.test(p.sourceUrl) ? "flickr" : "government",
+      noDerivatives: p.noDerivatives === true || /\bND\b/.test(String(p.licence)),
     };
     // Only photos licensed for commercial reuse are displayed (site may become commercial).
     if (!photo.commercialUse) {
@@ -719,7 +789,9 @@ function main() {
     deepProfiles: count((c) => c.completeness >= 0.6 && (c.experience.length > 0 || c.tripReports.length > 0)),
     richFacilityProfiles: count((c) => c.completeness >= 0.6),
     avgCompleteness: merged.length ? +(merged.reduce((n, c) => n + c.completeness, 0) / merged.length).toFixed(2) : 0,
-    conflicts: conflicts.filter((x) => x.type !== "merged-duplicate").length,
+    conflicts: conflicts.filter((x) => ["fact", "coordinates", "sites"].includes(x.type)).length,
+    fieldConflicts: merged.reduce((n, c) => n + FACT_KEYS.filter((k) => c.facts[k].status === "conflicting").length + (c.sites.status === "conflicting" ? 1 : 0), 0),
+    reviewItems: conflicts.length,
     mergedDuplicates: conflicts.filter((x) => x.type === "merged-duplicate").length,
     byPark: [...parks.values()]
       .map((p) => ({

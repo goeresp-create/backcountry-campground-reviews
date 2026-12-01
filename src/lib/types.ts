@@ -90,6 +90,8 @@ export interface Photo {
   category: PhotoCategory;
   depicts: string;
   origin: "wikimedia" | "flickr" | "government" | "community";
+  /** Licence forbids derivatives: shown unmodified, never as a darkened hero background. */
+  noDerivatives?: boolean;
 }
 
 export interface Campground {

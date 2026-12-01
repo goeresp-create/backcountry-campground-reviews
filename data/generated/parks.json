@@ -54,6 +54,174 @@
   ]
  },
  {
+  "slug": "bc-recreation-sites-cascades",
+  "name": "BC Recreation Sites – Cascades",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 4,
+  "withPhotos": 0,
+  "regions": [
+   "Cascades"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-columbia-shuswap",
+  "name": "BC Recreation Sites – Columbia-Shuswap",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 6,
+  "withPhotos": 0,
+  "regions": [
+   "Columbia-Shuswap"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-discovery-coast",
+  "name": "BC Recreation Sites – Discovery Coast",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 12,
+  "withPhotos": 0,
+  "regions": [
+   "Discovery Coast"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-headwaters",
+  "name": "BC Recreation Sites – Headwaters",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 1,
+  "withPhotos": 0,
+  "regions": [
+   "Headwaters"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-kootenay-boundary",
+  "name": "BC Recreation Sites – Kootenay-Boundary",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 6,
+  "withPhotos": 0,
+  "regions": [
+   "Kootenay-Boundary"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-nadina-skeena",
+  "name": "BC Recreation Sites – Nadina-Skeena",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 1,
+  "withPhotos": 0,
+  "regions": [
+   "Nadina-Skeena"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-north-okanagan",
+  "name": "BC Recreation Sites – North Okanagan",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 4,
+  "withPhotos": 0,
+  "regions": [
+   "North Okanagan"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-peace-ft-nelson",
+  "name": "BC Recreation Sites – Peace - Ft. Nelson",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 1,
+  "withPhotos": 0,
+  "regions": [
+   "Peace - Ft. Nelson"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-quesnel-central-cariboo",
+  "name": "BC Recreation Sites – Quesnel-Central Cariboo",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 3,
+  "withPhotos": 0,
+  "regions": [
+   "Quesnel-Central Cariboo"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-sea-to-sky",
+  "name": "BC Recreation Sites – Sea to Sky",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 1,
+  "withPhotos": 0,
+  "regions": [
+   "Sea to Sky"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-south-cariboo-chilcotin-central-coast",
+  "name": "BC Recreation Sites – South Cariboo - Chilcotin - Central Coast",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 3,
+  "withPhotos": 0,
+  "regions": [
+   "South Cariboo - Chilcotin - Central Coast"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-squamish",
+  "name": "BC Recreation Sites – Squamish",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 4,
+  "withPhotos": 0,
+  "regions": [
+   "Squamish"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-sunshine-coast-south-island",
+  "name": "BC Recreation Sites – Sunshine Coast/South Island",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 23,
+  "withPhotos": 0,
+  "regions": [
+   "Sunshine Coast/South Island"
+  ]
+ },
+ {
+  "slug": "bc-recreation-sites-vanderhoof-ft-st-james",
+  "name": "BC Recreation Sites – Vanderhoof-Ft. St. James",
+  "province": "BC",
+  "parkType": "recreation-site",
+  "manager": "Recreation Sites and Trails BC",
+  "campgroundCount": 2,
+  "withPhotos": 0,
+  "regions": [
+   "Vanderhoof-Ft. St. James"
+  ]
+ },
+ {
   "slug": "bow-valley-provincial-park",
   "name": "Bow Valley Provincial Park",
   "province": "AB",
@@ -228,7 +396,7 @@
   "parkType": "provincial",
   "manager": "BC Parks",
   "campgroundCount": 10,
-  "withPhotos": 0,
+  "withPhotos": 2,
   "regions": [
    "Cheakamus Lake (Whistler)",
    "Diamond Head (Squamish)",
@@ -353,7 +521,7 @@
   "parkType": "provincial",
   "manager": "BC Parks",
   "campgroundCount": 6,
-  "withPhotos": 0,
+  "withPhotos": 1,
   "regions": [
    "Juan de Fuca Marine Trail"
   ]
@@ -435,7 +603,7 @@
   "parkType": "provincial",
   "manager": "BC Parks",
   "campgroundCount": 7,
-  "withPhotos": 0,
+  "withPhotos": 1,
   "regions": [
    "Berg Lake Trail"
   ]
@@ -447,7 +615,7 @@
   "parkType": "national",
   "manager": "Parks Canada",
   "campgroundCount": 22,
-  "withPhotos": 0,
+  "withPhotos": 3,
   "regions": [
    "West Coast Trail",
    "Broken Group Islands (Barkley Sound)",
@@ -603,7 +771,7 @@
   "parkType": "national",
   "manager": "Parks Canada",
   "campgroundCount": 6,
-  "withPhotos": 0,
+  "withPhotos": 1,
   "regions": [
    "Lake O'Hara",
    "Yoho Valley",

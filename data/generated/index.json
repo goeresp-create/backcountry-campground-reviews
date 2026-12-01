@@ -9323,6 +9323,2809 @@
   "k": "Akamina Pass (from Waterton Lakes NP) | Wall Lake | Forum Lake | Akamina Pass trailhead (Akamina Parkway, Waterton Lakes NP, AB)"
  },
  {
+  "s": "rec-garrison-lakes-4530",
+  "n": "Garrison Lakes Recreation Site",
+  "a": [
+   "REC4530",
+   "Garrison Lakes"
+  ],
+  "p": "BC Recreation Sites – Cascades",
+  "ps": "bc-recreation-sites-cascades",
+  "pv": "BC",
+  "r": "Cascades",
+  "lat": 49.219175,
+  "lon": -120.690508,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Cascades | REC4530"
+ },
+ {
+  "s": "rec-horseguard-camp-4666",
+  "n": "Horseguard Camp Recreation Site",
+  "a": [
+   "REC4666",
+   "Horseguard Camp"
+  ],
+  "p": "BC Recreation Sites – Cascades",
+  "ps": "bc-recreation-sites-cascades",
+  "pv": "BC",
+  "r": "Cascades",
+  "lat": 49.377307,
+  "lon": -120.942636,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 3,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Cascades | REC4666"
+ },
+ {
+  "s": "rec-lost-lake-4632",
+  "n": "Lost Lake Recreation Site",
+  "a": [
+   "REC4632",
+   "Lost Lake"
+  ],
+  "p": "BC Recreation Sites – Cascades",
+  "ps": "bc-recreation-sites-cascades",
+  "pv": "BC",
+  "r": "Cascades",
+  "lat": 50.824698,
+  "lon": -122.800067,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.3,
+  "k": "Cascades | REC4632"
+ },
+ {
+  "s": "rec-noel-lake-4587",
+  "n": "Noel Lake Recreation Site",
+  "a": [
+   "REC4587",
+   "Noel Lake"
+  ],
+  "p": "BC Recreation Sites – Cascades",
+  "ps": "bc-recreation-sites-cascades",
+  "pv": "BC",
+  "r": "Cascades",
+  "lat": 50.811132,
+  "lon": -122.797059,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Cascades | REC4587"
+ },
+ {
+  "s": "rec-bryden-lake-1781",
+  "n": "Bryden Lake Recreation Site",
+  "a": [
+   "REC1781",
+   "Bryden Lake"
+  ],
+  "p": "BC Recreation Sites – Columbia-Shuswap",
+  "ps": "bc-recreation-sites-columbia-shuswap",
+  "pv": "BC",
+  "r": "Columbia-Shuswap",
+  "lat": 50.742287,
+  "lon": -119.53442,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Columbia-Shuswap | REC1781"
+ },
+ {
+  "s": "rec-cummins-lake-1764",
+  "n": "Cummins Lake Recreation Site",
+  "a": [
+   "REC1764",
+   "Cummins Lake"
+  ],
+  "p": "BC Recreation Sites – Columbia-Shuswap",
+  "ps": "bc-recreation-sites-columbia-shuswap",
+  "pv": "BC",
+  "r": "Columbia-Shuswap",
+  "lat": 50.845238,
+  "lon": -118.731192,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Columbia-Shuswap | REC1764"
+ },
+ {
+  "s": "rec-mccrae-lake-5225",
+  "n": "Mccrae Lake Recreation Site",
+  "a": [
+   "REC5225",
+   "Mccrae Lake"
+  ],
+  "p": "BC Recreation Sites – Columbia-Shuswap",
+  "ps": "bc-recreation-sites-columbia-shuswap",
+  "pv": "BC",
+  "r": "Columbia-Shuswap",
+  "lat": 50.821122,
+  "lon": -117.934007,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 3,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Columbia-Shuswap | REC5225"
+ },
+ {
+  "s": "rec-mount-begbie-campground-263353",
+  "n": "Mount Begbie Campground Recreation Site",
+  "a": [
+   "REC263353",
+   "Mount Begbie Campground"
+  ],
+  "p": "BC Recreation Sites – Columbia-Shuswap",
+  "ps": "bc-recreation-sites-columbia-shuswap",
+  "pv": "BC",
+  "r": "Columbia-Shuswap",
+  "lat": 50.898355,
+  "lon": -118.244282,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 3,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Columbia-Shuswap | REC263353"
+ },
+ {
+  "s": "rec-mt-begbie-area-261206",
+  "n": "Mt Begbie Area Recreation Site",
+  "a": [
+   "REC261206",
+   "Mt Begbie Area"
+  ],
+  "p": "BC Recreation Sites – Columbia-Shuswap",
+  "ps": "bc-recreation-sites-columbia-shuswap",
+  "pv": "BC",
+  "r": "Columbia-Shuswap",
+  "lat": 50.922276,
+  "lon": -118.210972,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 4,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Columbia-Shuswap | REC261206"
+ },
+ {
+  "s": "rec-pement-lake-1891",
+  "n": "Pement Lake Recreation Site",
+  "a": [
+   "REC1891",
+   "Pement Lake"
+  ],
+  "p": "BC Recreation Sites – Columbia-Shuswap",
+  "ps": "bc-recreation-sites-columbia-shuswap",
+  "pv": "BC",
+  "r": "Columbia-Shuswap",
+  "lat": 50.739374,
+  "lon": -119.543873,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Columbia-Shuswap | REC1891"
+ },
+ {
+  "s": "rec-blinkhorn-peninsula-3189",
+  "n": "Blinkhorn Peninsula Recreation Site",
+  "a": [
+   "REC3189",
+   "Blinkhorn Peninsula"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.541779,
+  "lon": -126.785382,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 3,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Discovery Coast | REC3189"
+ },
+ {
+  "s": "rec-brewster-point-16198",
+  "n": "Brewster Point Recreation Site",
+  "a": [
+   "REC16198",
+   "Brewster Point"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.111462,
+  "lon": -125.573003,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 3,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Discovery Coast | REC16198"
+ },
+ {
+  "s": "rec-cypress-harbour-3030",
+  "n": "Cypress Harbour Recreation Site",
+  "a": [
+   "REC3030",
+   "Cypress Harbour"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.828994,
+  "lon": -126.66502,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 5,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Discovery Coast | REC3030"
+ },
+ {
+  "s": "rec-greenway-sound-0296",
+  "n": "Greenway Sound Recreation Site",
+  "a": [
+   "REC0296",
+   "Greenway Sound"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.835717,
+  "lon": -126.772374,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Discovery Coast | REC0296"
+ },
+ {
+  "s": "rec-kaikash-creek-5978",
+  "n": "Kaikash Creek Recreation Site",
+  "a": [
+   "REC5978",
+   "Kaikash Creek"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.516838,
+  "lon": -126.693695,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 10,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Discovery Coast | REC5978"
+ },
+ {
+  "s": "rec-lak-la-more-3046",
+  "n": "Lak La More Recreation Site",
+  "a": [
+   "REC3046",
+   "Lak La More"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.172074,
+  "lon": -125.539437,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "firePits": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Discovery Coast | REC3046"
+ },
+ {
+  "s": "rec-long-point-0175",
+  "n": "Long Point Recreation Site",
+  "a": [
+   "REC0175",
+   "Long Point"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.013457,
+  "lon": -125.555422,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 6,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Discovery Coast | REC0175"
+ },
+ {
+  "s": "rec-mcnair-lake-0303",
+  "n": "Mcnair Lake Recreation Site",
+  "a": [
+   "REC0303",
+   "Mcnair Lake"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.228129,
+  "lon": -125.575577,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Discovery Coast | REC0303"
+ },
+ {
+  "s": "rec-moore-bay-0146",
+  "n": "Moore Bay Recreation Site",
+  "a": [
+   "REC0146",
+   "Moore Bay"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.881237,
+  "lon": -126.537906,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Discovery Coast | REC0146"
+ },
+ {
+  "s": "rec-mr-canoehead-3067",
+  "n": "Mr.Canoehead Recreation Site",
+  "a": [
+   "REC3067",
+   "Mr.Canoehead"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.151251,
+  "lon": -125.561895,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 8,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Discovery Coast | REC3067"
+ },
+ {
+  "s": "rec-seagull-bay-0300",
+  "n": "Seagull Bay Recreation Site",
+  "a": [
+   "REC0300",
+   "Seagull Bay"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.164431,
+  "lon": -125.486966,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Discovery Coast | REC0300"
+ },
+ {
+  "s": "rec-turnbull-cove-0306",
+  "n": "Turnbull Cove Recreation Site",
+  "a": [
+   "REC0306",
+   "Turnbull Cove"
+  ],
+  "p": "BC Recreation Sites – Discovery Coast",
+  "ps": "bc-recreation-sites-discovery-coast",
+  "pv": "BC",
+  "r": "Discovery Coast",
+  "lat": 50.964531,
+  "lon": -126.836005,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.3,
+  "k": "Discovery Coast | REC0306"
+ },
+ {
+  "s": "rec-bell-mountain-meadow-1249",
+  "n": "Bell Mountain Meadow Recreation Site",
+  "a": [
+   "REC1249",
+   "Bell Mountain Meadow"
+  ],
+  "p": "BC Recreation Sites – Headwaters",
+  "ps": "bc-recreation-sites-headwaters",
+  "pv": "BC",
+  "r": "Headwaters",
+  "lat": 53.286909,
+  "lon": -120.328759,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 4,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Headwaters | REC1249"
+ },
+ {
+  "s": "rec-bonnington-steed-traverse-5201",
+  "n": "Bonnington Steed (Traverse) Recreation Site",
+  "a": [
+   "REC5201",
+   "Bonnington Steed (Traverse)"
+  ],
+  "p": "BC Recreation Sites – Kootenay-Boundary",
+  "ps": "bc-recreation-sites-kootenay-boundary",
+  "pv": "BC",
+  "r": "Kootenay-Boundary",
+  "lat": 49.352463,
+  "lon": -117.452269,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Kootenay-Boundary | REC5201"
+ },
+ {
+  "s": "rec-bowman-point-5197",
+  "n": "Bowman Point Recreation Site",
+  "a": [
+   "REC5197",
+   "Bowman Point"
+  ],
+  "p": "BC Recreation Sites – Kootenay-Boundary",
+  "ps": "bc-recreation-sites-kootenay-boundary",
+  "pv": "BC",
+  "r": "Kootenay-Boundary",
+  "lat": 49.529872,
+  "lon": -118.152527,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Kootenay-Boundary | REC5197"
+ },
+ {
+  "s": "rec-fletcher-cr-falls-2426",
+  "n": "Fletcher Cr Falls Recreation Site",
+  "a": [
+   "REC2426",
+   "Fletcher Cr Falls"
+  ],
+  "p": "BC Recreation Sites – Kootenay-Boundary",
+  "ps": "bc-recreation-sites-kootenay-boundary",
+  "pv": "BC",
+  "r": "Kootenay-Boundary",
+  "lat": 49.836345,
+  "lon": -116.89879,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 4,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Kootenay-Boundary | REC2426"
+ },
+ {
+  "s": "rec-irvine-creek-6075",
+  "n": "Irvine Creek Recreation Site",
+  "a": [
+   "REC6075",
+   "Irvine Creek"
+  ],
+  "p": "BC Recreation Sites – Kootenay-Boundary",
+  "ps": "bc-recreation-sites-kootenay-boundary",
+  "pv": "BC",
+  "r": "Kootenay-Boundary",
+  "lat": 49.60302,
+  "lon": -116.889282,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 3,
+  "f": {},
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.2,
+  "k": "Kootenay-Boundary | REC6075"
+ },
+ {
+  "s": "rec-next-creek-beach-2292",
+  "n": "Next Creek Beach Recreation Site",
+  "a": [
+   "REC2292",
+   "Next Creek Beach"
+  ],
+  "p": "BC Recreation Sites – Kootenay-Boundary",
+  "ps": "bc-recreation-sites-kootenay-boundary",
+  "pv": "BC",
+  "r": "Kootenay-Boundary",
+  "lat": 49.301269,
+  "lon": -116.759987,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 4,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Kootenay-Boundary | REC2292"
+ },
+ {
+  "s": "rec-octopus-creek-2197",
+  "n": "Octopus Creek Recreation Site",
+  "a": [
+   "REC2197",
+   "Octopus Creek"
+  ],
+  "p": "BC Recreation Sites – Kootenay-Boundary",
+  "ps": "bc-recreation-sites-kootenay-boundary",
+  "pv": "BC",
+  "r": "Kootenay-Boundary",
+  "lat": 49.746577,
+  "lon": -118.113887,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Kootenay-Boundary | REC2197"
+ },
+ {
+  "s": "rec-bulkley-river-16192",
+  "n": "Bulkley River Recreation Site",
+  "a": [
+   "REC16192",
+   "Bulkley River"
+  ],
+  "p": "BC Recreation Sites – Nadina-Skeena",
+  "ps": "bc-recreation-sites-nadina-skeena",
+  "pv": "BC",
+  "r": "Nadina-Skeena",
+  "lat": 54.600432,
+  "lon": -126.842831,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 10,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Nadina-Skeena | REC16192"
+ },
+ {
+  "s": "rec-cascade-beach-1865",
+  "n": "Cascade Beach Recreation Site",
+  "a": [
+   "REC1865",
+   "Cascade Beach"
+  ],
+  "p": "BC Recreation Sites – North Okanagan",
+  "ps": "bc-recreation-sites-north-okanagan",
+  "pv": "BC",
+  "r": "North Okanagan",
+  "lat": 50.495021,
+  "lon": -118.718314,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "North Okanagan | REC1865"
+ },
+ {
+  "s": "rec-kate-lake-1811",
+  "n": "Kate Lake Recreation Site",
+  "a": [
+   "REC1811",
+   "Kate Lake"
+  ],
+  "p": "BC Recreation Sites – North Okanagan",
+  "ps": "bc-recreation-sites-north-okanagan",
+  "pv": "BC",
+  "r": "North Okanagan",
+  "lat": 50.457057,
+  "lon": -118.404626,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "firePits": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.3,
+  "k": "North Okanagan | REC1811"
+ },
+ {
+  "s": "rec-rottacker-lake-1812",
+  "n": "Rottacker Lake Recreation Site",
+  "a": [
+   "REC1812",
+   "Rottacker Lake"
+  ],
+  "p": "BC Recreation Sites – North Okanagan",
+  "ps": "bc-recreation-sites-north-okanagan",
+  "pv": "BC",
+  "r": "North Okanagan",
+  "lat": 50.360423,
+  "lon": -118.32997,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "firePits": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.3,
+  "k": "North Okanagan | REC1812"
+ },
+ {
+  "s": "rec-ruth-lake-4516",
+  "n": "Ruth Lake Recreation Site",
+  "a": [
+   "REC4516",
+   "Ruth Lake"
+  ],
+  "p": "BC Recreation Sites – North Okanagan",
+  "ps": "bc-recreation-sites-north-okanagan",
+  "pv": "BC",
+  "r": "North Okanagan",
+  "lat": 50.089048,
+  "lon": -119.140576,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "firePits": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.3,
+  "k": "North Okanagan | REC4516"
+ },
+ {
+  "s": "rec-wright-lake-1472",
+  "n": "Wright Lake Recreation Site",
+  "a": [
+   "REC1472",
+   "Wright Lake"
+  ],
+  "p": "BC Recreation Sites – Peace - Ft. Nelson",
+  "ps": "bc-recreation-sites-peace-ft-nelson",
+  "pv": "BC",
+  "r": "Peace - Ft. Nelson",
+  "lat": 55.896983,
+  "lon": -122.502505,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Peace - Ft. Nelson | REC1472"
+ },
+ {
+  "s": "rec-cariboo-island-north-2556",
+  "n": "Cariboo Island North Recreation Site",
+  "a": [
+   "REC2556",
+   "Cariboo Island North"
+  ],
+  "p": "BC Recreation Sites – Quesnel-Central Cariboo",
+  "ps": "bc-recreation-sites-quesnel-central-cariboo",
+  "pv": "BC",
+  "r": "Quesnel-Central Cariboo",
+  "lat": 52.499129,
+  "lon": -121.368022,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Quesnel-Central Cariboo | REC2556"
+ },
+ {
+  "s": "rec-cariboo-island-south-2557",
+  "n": "Cariboo Island South Recreation Site",
+  "a": [
+   "REC2557",
+   "Cariboo Island South"
+  ],
+  "p": "BC Recreation Sites – Quesnel-Central Cariboo",
+  "ps": "bc-recreation-sites-quesnel-central-cariboo",
+  "pv": "BC",
+  "r": "Quesnel-Central Cariboo",
+  "lat": 52.490682,
+  "lon": -121.365698,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Quesnel-Central Cariboo | REC2557"
+ },
+ {
+  "s": "rec-crater-lake-2943",
+  "n": "Crater Lake Recreation Site",
+  "a": [
+   "REC2943",
+   "Crater Lake"
+  ],
+  "p": "BC Recreation Sites – Quesnel-Central Cariboo",
+  "ps": "bc-recreation-sites-quesnel-central-cariboo",
+  "pv": "BC",
+  "r": "Quesnel-Central Cariboo",
+  "lat": 52.862497,
+  "lon": -123.693671,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Quesnel-Central Cariboo | REC2943"
+ },
+ {
+  "s": "rec-watersprite-lake-247285",
+  "n": "Watersprite Lake Recreation Site",
+  "a": [
+   "REC247285",
+   "Watersprite Lake"
+  ],
+  "p": "BC Recreation Sites – Sea to Sky",
+  "ps": "bc-recreation-sites-sea-to-sky",
+  "pv": "BC",
+  "r": "Sea to Sky",
+  "lat": 49.730974,
+  "lon": -122.895985,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 17,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sea to Sky | REC247285"
+ },
+ {
+  "s": "rec-big-cedar-tree-5896",
+  "n": "Big Cedar Tree Recreation Site",
+  "a": [
+   "REC5896",
+   "Big Cedar Tree"
+  ],
+  "p": "BC Recreation Sites – South Cariboo - Chilcotin - Central Coast",
+  "ps": "bc-recreation-sites-south-cariboo-chilcotin-central-coast",
+  "pv": "BC",
+  "r": "South Cariboo - Chilcotin - Central Coast",
+  "lat": 52.188222,
+  "lon": -126.87135,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {},
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.2,
+  "k": "South Cariboo - Chilcotin - Central Coast | REC5896"
+ },
+ {
+  "s": "rec-lost-lake-16067",
+  "n": "Lost Lake Recreation Site",
+  "a": [
+   "REC16067",
+   "Lost Lake"
+  ],
+  "p": "BC Recreation Sites – South Cariboo - Chilcotin - Central Coast",
+  "ps": "bc-recreation-sites-south-cariboo-chilcotin-central-coast",
+  "pv": "BC",
+  "r": "South Cariboo - Chilcotin - Central Coast",
+  "lat": 52.417948,
+  "lon": -126.45927,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "South Cariboo - Chilcotin - Central Coast | REC16067"
+ },
+ {
+  "s": "rec-mackill-lake-2984",
+  "n": "MACKILL LAKE Recreation Site",
+  "a": [
+   "REC2984",
+   "MACKILL LAKE"
+  ],
+  "p": "BC Recreation Sites – South Cariboo - Chilcotin - Central Coast",
+  "ps": "bc-recreation-sites-south-cariboo-chilcotin-central-coast",
+  "pv": "BC",
+  "r": "South Cariboo - Chilcotin - Central Coast",
+  "lat": 52.337268,
+  "lon": -123.294246,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "South Cariboo - Chilcotin - Central Coast | REC2984"
+ },
+ {
+  "s": "rec-lizzie-lake-0233",
+  "n": "Lizzie Lake Recreation Site",
+  "a": [
+   "REC0233",
+   "Lizzie Lake"
+  ],
+  "p": "BC Recreation Sites – Squamish",
+  "ps": "bc-recreation-sites-squamish",
+  "pv": "BC",
+  "r": "Squamish",
+  "lat": 50.128953,
+  "lon": -122.387534,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 5,
+  "f": {
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Squamish | REC0233"
+ },
+ {
+  "s": "rec-tantalus-landing-marine-169890",
+  "n": "Tantalus Landing Marine Recreation Site",
+  "a": [
+   "REC169890",
+   "Tantalus Landing Marine Site"
+  ],
+  "p": "BC Recreation Sites – Squamish",
+  "ps": "bc-recreation-sites-squamish",
+  "pv": "BC",
+  "r": "Squamish",
+  "lat": 49.676404,
+  "lon": -123.219774,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 7,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Squamish | REC169890"
+ },
+ {
+  "s": "rec-tenquille-lake-hawint-0237",
+  "n": "Tenquille Lake - Hawint Recreation Site",
+  "a": [
+   "REC0237",
+   "Tenquille Lake - Hawint"
+  ],
+  "p": "BC Recreation Sites – Squamish",
+  "ps": "bc-recreation-sites-squamish",
+  "pv": "BC",
+  "r": "Squamish",
+  "lat": 50.537044,
+  "lon": -122.926664,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 9,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Squamish | REC0237"
+ },
+ {
+  "s": "rec-zorro-bay-marine-169894",
+  "n": "Zorro Bay Marine Recreation Site",
+  "a": [
+   "REC169894",
+   "Zorro Bay Marine Site"
+  ],
+  "p": "BC Recreation Sites – Squamish",
+  "ps": "bc-recreation-sites-squamish",
+  "pv": "BC",
+  "r": "Squamish",
+  "lat": 49.602307,
+  "lon": -123.258551,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 9,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Squamish | REC169894"
+ },
+ {
+  "s": "rec-appleton-creek-0489",
+  "n": "Appleton Creek Recreation Site",
+  "a": [
+   "REC0489",
+   "Appleton Creek Site &Trail"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.954027,
+  "lon": -124.602467,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 3,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Sunshine Coast/South Island | REC0489"
+ },
+ {
+  "s": "rec-bain-creek-169900",
+  "n": "Bain Creek Recreation Site",
+  "a": [
+   "REC169900",
+   "Bain Creek"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.542485,
+  "lon": -123.430259,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 6,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC169900"
+ },
+ {
+  "s": "rec-bald-mountain-0208",
+  "n": "Bald Mountain Recreation Site",
+  "a": [
+   "REC0208",
+   "Bald Mountain"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 48.835222,
+  "lon": -124.172277,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 4,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC0208"
+ },
+ {
+  "s": "rec-beaver-north-6565",
+  "n": "Beaver North Recreation Site",
+  "a": [
+   "REC6565",
+   "Beaver North"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.941464,
+  "lon": -124.287583,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC6565"
+ },
+ {
+  "s": "rec-beaver-south-6566",
+  "n": "Beaver South Recreation Site",
+  "a": [
+   "REC6566",
+   "Beaver South"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.937279,
+  "lon": -124.281298,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC6566"
+ },
+ {
+  "s": "rec-blackies-beach-3295",
+  "n": "Blackies Beach Recreation Site",
+  "a": [
+   "REC3295",
+   "Blackies Beach"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.18358,
+  "lon": -125.070781,
+  "m": [
+   "hike",
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 6,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Sunshine Coast/South Island | REC3295"
+ },
+ {
+  "s": "rec-chipmunk-peninsula-dodd-lake-3023",
+  "n": "Chipmunk Peninsula (Dodd Lake) Recreation Site",
+  "a": [
+   "REC3023",
+   "Chipmunk Peninsula (Dodd Lake)"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.942859,
+  "lon": -124.295523,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 3,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC3023"
+ },
+ {
+  "s": "rec-east-lake-3020",
+  "n": "East Lake Recreation Site",
+  "a": [
+   "REC3020",
+   "East Lake"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.812344,
+  "lon": -124.428895,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Sunshine Coast/South Island | REC3020"
+ },
+ {
+  "s": "rec-goat-lake-0469",
+  "n": "Goat Lake Recreation Site",
+  "a": [
+   "REC0469",
+   "Goat Lake"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 50.027532,
+  "lon": -124.292424,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 8,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Sunshine Coast/South Island | REC0469"
+ },
+ {
+  "s": "rec-horseshoe-lake-3026",
+  "n": "Horseshoe Lake Recreation Site",
+  "a": [
+   "REC3026",
+   "Horseshoe Lake"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.882243,
+  "lon": -124.279507,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 4,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Sunshine Coast/South Island | REC3026"
+ },
+ {
+  "s": "rec-ireland-lake-0292",
+  "n": "Ireland Lake Recreation Site",
+  "a": [
+   "REC0292",
+   "Ireland Lake"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.940454,
+  "lon": -124.32297,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Sunshine Coast/South Island | REC0292"
+ },
+ {
+  "s": "rec-islet-view-marine-169896",
+  "n": "Islet View Marine Recreation Site",
+  "a": [
+   "REC169896",
+   "Islet View Marine Site"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.582383,
+  "lon": -123.296393,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 6,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Sunshine Coast/South Island | REC169896"
+ },
+ {
+  "s": "rec-lang-creek-0494",
+  "n": "Lang Creek Recreation Site",
+  "a": [
+   "REC0494",
+   "Lang Creek Site"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.833742,
+  "lon": -124.434059,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.4,
+  "k": "Sunshine Coast/South Island | REC0494"
+ },
+ {
+  "s": "rec-little-horseshoe-creek-3017",
+  "n": "Little Horseshoe Creek Recreation Site",
+  "a": [
+   "REC3017",
+   "Little Horseshoe Creek"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.92105,
+  "lon": -124.292891,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC3017"
+ },
+ {
+  "s": "rec-little-horseshoe-north-6567",
+  "n": "Little Horseshoe North Recreation Site",
+  "a": [
+   "REC6567",
+   "Little Horseshoe North"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.931988,
+  "lon": -124.276615,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC6567"
+ },
+ {
+  "s": "rec-lois-point-6609",
+  "n": "Lois Point Recreation Site",
+  "a": [
+   "REC6609",
+   "Lois Point"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.812267,
+  "lon": -124.288155,
+  "m": [
+   "hike",
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 4,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC6609"
+ },
+ {
+  "s": "rec-middle-point-3016",
+  "n": "Middle Point Recreation Site",
+  "a": [
+   "REC3016",
+   "Middle Point"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.926231,
+  "lon": -124.337252,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC3016"
+ },
+ {
+  "s": "rec-nanton-ireland-north-3019",
+  "n": "Nanton Ireland North Recreation Site",
+  "a": [
+   "REC3019",
+   "Nanton Ireland North"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.935259,
+  "lon": -124.333641,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 4,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC3019"
+ },
+ {
+  "s": "rec-north-dodd-lake-3022",
+  "n": "North Dodd Lake Recreation Site",
+  "a": [
+   "REC3022",
+   "North Dodd Lake"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.993442,
+  "lon": -124.280362,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC3022"
+ },
+ {
+  "s": "rec-ramillies-channel-marine-169906",
+  "n": "Ramillies Channel Marine Recreation Site",
+  "a": [
+   "REC169906",
+   "Ramillies Channel Marine Site (Gambier Island)"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.505569,
+  "lon": -123.344713,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 5,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Sunshine Coast/South Island | REC169906"
+ },
+ {
+  "s": "rec-stuart-island-6604",
+  "n": "Stuart Island Recreation Site",
+  "a": [
+   "REC6604",
+   "Stuart Island"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 50.404602,
+  "lon": -125.129445,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.3,
+  "k": "Sunshine Coast/South Island | REC6604"
+ },
+ {
+  "s": "rec-thornbrough-point-marine-169898",
+  "n": "Thornbrough Point Marine Recreation Site",
+  "a": [
+   "REC169898",
+   "Thornbrough Point Marine Site"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 49.555813,
+  "lon": -123.362461,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 5,
+  "f": {
+   "tentPads": {
+    "s": "confirmed"
+   },
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Sunshine Coast/South Island | REC169898"
+ },
+ {
+  "s": "rec-windsor-lake-3013",
+  "n": "Windsor Lake Recreation Site",
+  "a": [
+   "REC3013",
+   "Windsor Lake"
+  ],
+  "p": "BC Recreation Sites – Sunshine Coast/South Island",
+  "ps": "bc-recreation-sites-sunshine-coast-south-island",
+  "pv": "BC",
+  "r": "Sunshine Coast/South Island",
+  "lat": 50.018569,
+  "lon": -124.276619,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 2,
+  "f": {
+   "bearStorage": {
+    "s": "confirmed",
+    "v": [
+     "food-cache-building"
+    ]
+   },
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   },
+   "shelterHut": {
+    "s": "confirmed",
+    "v": true
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.6,
+  "k": "Sunshine Coast/South Island | REC3013"
+ },
+ {
+  "s": "rec-battleship-bay-1269",
+  "n": "Battleship Bay Recreation Site",
+  "a": [
+   "REC1269",
+   "Battleship Bay"
+  ],
+  "p": "BC Recreation Sites – Vanderhoof-Ft. St. James",
+  "ps": "bc-recreation-sites-vanderhoof-ft-st-james",
+  "pv": "BC",
+  "r": "Vanderhoof-Ft. St. James",
+  "lat": 54.522788,
+  "lon": -124.408919,
+  "m": [
+   "paddle",
+   "boat"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {
+   "picnicTables": {
+    "s": "confirmed",
+    "v": true
+   },
+   "firePits": {
+    "s": "confirmed"
+   },
+   "toilets": {
+    "s": "confirmed",
+    "v": "outhouse"
+   }
+  },
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.5,
+  "k": "Vanderhoof-Ft. St. James | REC1269"
+ },
+ {
+  "s": "rec-chief-gray-lake-6140",
+  "n": "Chief Gray Lake Recreation Site",
+  "a": [
+   "REC6140",
+   "Chief Gray Lake"
+  ],
+  "p": "BC Recreation Sites – Vanderhoof-Ft. St. James",
+  "ps": "bc-recreation-sites-vanderhoof-ft-st-james",
+  "pv": "BC",
+  "r": "Vanderhoof-Ft. St. James",
+  "lat": 53.58974,
+  "lon": -124.766948,
+  "m": [
+   "hike"
+  ],
+  "d": null,
+  "e": null,
+  "rt": "unknown",
+  "sc": 1,
+  "f": {},
+  "ph": 0,
+  "ex": 0,
+  "lk": false,
+  "c": 0.2,
+  "k": "Vanderhoof-Ft. St. James | REC6140"
+ },
+ {
   "s": "bowron-site-1",
   "n": "Bowron Lake Canoe Circuit Campsite 1",
   "a": [
@@ -14389,7 +17192,8 @@
     "v": true
    }
   },
-  "ph": 0,
+  "ph": 3,
+  "th": "https://live.staticflickr.com/65535/54253558471_e7016a32ac_b.jpg",
   "ex": 2,
   "lk": true,
   "c": 1,
@@ -14776,7 +17580,8 @@
     "v": "stream"
    }
   },
-  "ph": 0,
+  "ph": 1,
+  "th": "https://live.staticflickr.com/3488/3904191776_73ac3bba96_b.jpg",
   "ex": 0,
   "lk": false,
   "c": 1,
@@ -16146,7 +18951,8 @@
     "v": false
    }
   },
-  "ph": 0,
+  "ph": 1,
+  "th": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Chin_Beach_Emergency_Cabin_-_panoramio.jpg/1920px-Chin_Beach_Emergency_Cabin_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "ex": 2,
   "lk": false,
   "c": 0.8,
@@ -17500,7 +20306,8 @@
     "v": "lake"
    }
   },
-  "ph": 0,
+  "ph": 5,
+  "th": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kinney_campground_info.jpg/1920px-Kinney_campground_info.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "ex": 4,
   "lk": true,
   "c": 0.9,
@@ -17936,7 +20743,8 @@
     "v": "stream"
    }
   },
-  "ph": 0,
+  "ph": 1,
+  "th": "https://live.staticflickr.com/3046/3011507723_0dd7cdbbc4_b.jpg",
   "ex": 2,
   "lk": false,
   "c": 0.7,
@@ -18318,7 +21126,8 @@
     "v": "stream"
    }
   },
-  "ph": 0,
+  "ph": 1,
+  "th": "https://live.staticflickr.com/4007/4707903881_ba2e776219_b.jpg",
   "ex": 2,
   "lk": false,
   "c": 0.7,
@@ -18512,7 +21321,8 @@
     "v": "stream"
    }
   },
-  "ph": 0,
+  "ph": 1,
+  "th": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Tsusiat_Falls_camp._West_Coast_Trail%2C_Vancouver_Island%2C_BC%2C_Canada_%286404544569%29.jpg/1920px-Tsusiat_Falls_camp._West_Coast_Trail%2C_Vancouver_Island%2C_BC%2C_Canada_%286404544569%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "ex": 2,
   "lk": false,
   "c": 0.7,
@@ -22063,7 +24873,8 @@
     "v": true
    }
   },
-  "ph": 0,
+  "ph": 1,
+  "th": "https://live.staticflickr.com/4348/36587743320_784642d5aa_b.jpg",
   "ex": 3,
   "lk": false,
   "c": 0.9,
