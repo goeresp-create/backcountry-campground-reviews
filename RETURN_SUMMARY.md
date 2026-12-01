@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Public URL** | **Not live yet.** Creating the public GitHub repository (needed for free GitHub Pages hosting) was blocked by the session's permission guard, so nothing has been published. Three commands publish it — see *Decisions required* #1. |
+| **Public URL** | **https://goeresp-create.github.io/backcountry-campground-reviews/**. Live and verified on 2026-12-01: the homepage, directory, campground pages, park pages, map, sitemap.xml and robots.txt all return 200, and the browser shows no console errors. This is the static directory; community features need option B in DEPLOYMENT.md. |
 | **Deployment status** | Production builds pass in both modes. The static export (`npm run build:static`: 531 campground pages, all park and region pages, and a sitemap of 541 URLs) was tested locally under the exact GitHub Pages base path. The deploy workflow `.github/workflows/pages.yml` is committed and ready. |
 | **Local** | `npm run dev` → http://localhost:3000 (full mode, including contributions and admin) |
 | **Screenshots** | `docs/screenshots/`: home, directory with filters, campground page (Lake O'Hara), map, mobile campground page and "at a glance" tiles |
@@ -80,7 +80,8 @@
 
 ## Decisions required from you
 
-1. **Publish the site (GitHub Pages).**
+1. ~~**Publish the site (GitHub Pages).**~~ **Done**: published at the URL above. Source repo: https://github.com/goeresp-create/backcountry-campground-reviews (public). Every push to `main` redeploys.
+   Original notes:
    - *Blocked:* creating a public repository and enabling Pages under your GitHub account.
    - *Why it needs you:* it publishes your code and dataset publicly under your account, and the session's guard blocked it.
    - *Recommendation:* publish now. The repo contains no secrets (checked), and the dataset licence is documented.

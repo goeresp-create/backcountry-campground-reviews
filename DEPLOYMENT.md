@@ -8,7 +8,7 @@ What you get: every campground, park and region page, search, filters, map, comp
 
 The workflow `.github/workflows/pages.yml` is ready. It runs tests, then `npm run build:static` with the right base path, then deploys.
 
-**Status: blocked.** The autonomous session couldn't create a public GitHub repository, because the permission classifier blocked it as an outward publication. To deploy, run these from the project folder:
+**Status: live** at https://goeresp-create.github.io/backcountry-campground-reviews/ (published 2026-12-01). Every push to `main` redeploys. For reference, it was set up with:
 
 ```bash
 gh repo create backcountry-campground-reviews --public --source . --remote origin --push
