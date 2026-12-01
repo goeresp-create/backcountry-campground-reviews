@@ -364,7 +364,7 @@ function applyOfficial(merged: Campground[]) {
     const pk = parkKey(p.park);
     const candidates = merged.filter((c) => c.province === p.province && parkKey(c.park) === pk);
     const pt = { lat: p.lat, lon: p.lon } as Campground;
-    const c =
+    const c: Campground | undefined =
       (p.code && candidates.find((x) => x.officialCode && x.officialCode.toLowerCase() === p.code.toLowerCase())) ||
       candidates.find((x) => nameMatches(x, p.name) && (x.lat === null || distKm(x, pt) < 3)) ||
       candidates.find((x) => nameMatches(x, p.name) && x.lat === null);
